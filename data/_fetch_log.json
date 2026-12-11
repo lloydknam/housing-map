@@ -1,103 +1,33 @@
 {
- "run": "2026-12-10T23:41:02+09:00",
+ "run": "2026-12-12T00:30:56+09:00",
  "metrics": {
   "permit": {
-   "status": "ok",
-   "regions": 16,
-   "months": [
-    "2007-01",
-    "2026-10"
-   ],
-   "latest_sums": {
-    "2026-07": 25717,
-    "2026-08": 21607,
-    "2026-09": 25938,
-    "2026-10": 28005
-   }
+   "status": "error",
+   "error": "<urlopen error timed out>"
   },
   "start": {
-   "status": "ok",
-   "regions": 16,
-   "months": [
-    "2011-01",
-    "2026-10"
-   ],
-   "latest_sums": {
-    "2026-07": 20378,
-    "2026-08": 18013,
-    "2026-09": 16046,
-    "2026-10": 24920
-   }
+   "status": "error",
+   "error": "<urlopen error timed out>"
   },
   "sale": {
-   "status": "ok",
-   "regions": 16,
-   "months": [
-    "2013-01",
-    "2026-10"
-   ],
-   "latest_sums": {
-    "2026-07": 18833,
-    "2026-08": 17295,
-    "2026-09": 19751,
-    "2026-10": 28545
-   }
+   "status": "error",
+   "error": "<urlopen error timed out>"
   },
   "complete": {
-   "status": "ok",
-   "regions": 16,
-   "months": [
-    "2010-07",
-    "2026-10"
-   ],
-   "latest_sums": {
-    "2026-07": 31778,
-    "2026-08": 15151,
-    "2026-09": 18449,
-    "2026-10": 15074
-   }
+   "status": "error",
+   "error": "<urlopen error timed out>"
   },
   "unsold": {
-   "status": "ok",
-   "regions": 16,
-   "months": [
-    "2005-12",
-    "2026-10"
-   ],
-   "latest_sums": {
-    "2026-07": 68217,
-    "2026-08": 69134,
-    "2026-09": 65941,
-    "2026-10": 67412
-   }
+   "status": "error",
+   "error": "<urlopen error timed out>"
   },
   "unsold_post": {
-   "status": "ok",
-   "regions": 16,
-   "months": [
-    "2007-01",
-    "2026-10"
-   ],
-   "latest_sums": {
-    "2026-07": 29152,
-    "2026-08": 28080,
-    "2026-09": 27549,
-    "2026-10": 27545
-   }
+   "status": "error",
+   "error": "<urlopen error timed out>"
   },
   "price": {
-   "status": "ok",
-   "regions": 17,
-   "months": [
-    "2006-11",
-    "2026-09"
-   ],
-   "latest_sums": {
-    "2026-06": 100,
-    "2026-07": 100.7109694369,
-    "2026-08": 101.0372140576,
-    "2026-09": 101.5618697643
-   }
+   "status": "error",
+   "error": "<urlopen error timed out>"
   }
  }
 }
