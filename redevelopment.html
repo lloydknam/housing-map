@@ -45,6 +45,10 @@
   .bar-fill { background: var(--bar); height: 100%; border-radius: 6px; }
   .bar-row .n { text-align: right; font-variant-numeric: tabular-nums; color: var(--ink2); }
   .bar-fill.hi { background: var(--bar-hi); }
+  .bar-row.clickable { cursor: pointer; }
+  .bar-row.clickable:hover .bar-fill { filter: brightness(1.25); }
+  .bar-row.sel label, .bar-row.sel .n { color: #fff; font-weight: 700; }
+  .bar-row.sel .bar-fill { box-shadow: 0 0 0 2px rgba(255,255,255,.7) inset; }
   .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
   select, input { font: inherit; font-size: 14px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--ink); }
   input { flex: 1; min-width: 180px; }
@@ -232,7 +236,7 @@
     return td;
   }
 
-  function renderBars(container, entries, maxHighlight) {
+  function renderBars(container, entries, maxHighlight, onPick) {
     container.textContent = '';
     var max = entries.length ? entries[0][1] : 1;
     entries.forEach(function (e, i) {
@@ -249,6 +253,12 @@
       var n = document.createElement('div');
       n.className = 'n';
       n.textContent = fmt(e[1]);
+      row.dataset.label = e[0];
+      if (onPick) {
+        row.classList.add('clickable');
+        row.title = e[0] + ' 구역만 지도에 표시';
+        row.addEventListener('click', function () { onPick(e[0]); });
+      }
       row.appendChild(label); row.appendChild(track); row.appendChild(n);
       container.appendChild(row);
     });
@@ -265,8 +275,15 @@
     });
   }
 
+  function markGuBar(name) {
+    document.querySelectorAll('#guBars .bar-row').forEach(function (row) {
+      row.classList.toggle('sel', !!name && row.dataset.label === name);
+    });
+  }
+
   function renderTable() {
     var rows = filteredRows();
+    markGuBar(el('fGu').value);
     var tbody = el('tbody');
     tbody.textContent = '';
     var LIMIT = 300;
@@ -484,11 +501,13 @@
   }
 
   // 자치구 클릭: 그 구만 보기(다시 누르면 전체). 구역 목록·단계 상자·지도가 함께 바뀐다.
-  function selectGu(name, layer, map) {
+  // 자치구 선택(지도 영역 또는 막대 차트). 같은 구를 다시 누르면 전체로 돌아간다.
+  function selectGu(name) {
     var sel = el('fGu');
     sel.value = (sel.value === name) ? '' : name;
-    if (sel.value) map.fitBounds(layer.getBounds(), { padding: [20, 20] });
-    else map.fitBounds(state.fullBounds, { padding: [10, 10] });
+    var lyr = state.guLayers && state.guLayers[sel.value];
+    if (sel.value && lyr) state.map.fitBounds(lyr.getBounds(), { padding: [20, 20] });
+    else if (state.fullBounds) state.map.fitBounds(state.fullBounds, { padding: [10, 10] });
     renderTable();
   }
 
@@ -522,6 +541,8 @@
     state.stagesShown = stages;
 
     var map = L.map('map', { zoomControl: true, scrollWheelZoom: false, minZoom: 9, maxZoom: 16, attributionControl: true });
+    state.map = map;
+    state.guLayers = {};
     map.getContainer().classList.add('crowd-tiles');
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
       maxZoom: 19,
@@ -541,11 +562,12 @@
     var guLayer = L.geoJSON(gu, {
       style: { color: '#3a4a63', weight: 1.2, opacity: 0.6, fillColor: '#3a4a63', fillOpacity: 0 },
       onEachFeature: function (f, layer) {
+        state.guLayers[f.properties.SIG_KOR_NM] = layer;
         layer.on('mouseover', function () { layer.setStyle({ fillOpacity: 0.08 }); });
         layer.on('mouseout', function () { layer.setStyle({ fillOpacity: 0 }); });
         layer.on('click', function (ev) {
           if (ev.originalEvent) ev.originalEvent.stopPropagation();
-          selectGu(f.properties.SIG_KOR_NM, layer, map);
+          selectGu(f.properties.SIG_KOR_NM);
         });
       },
     }).addTo(map);
@@ -610,7 +632,7 @@
     el('baseMonth2').textContent = d.base_month || '미기재';
     el('notice').textContent = d.notice;
 
-    renderBars(el('guBars'), Object.entries(d.by_gu), 3);
+    renderBars(el('guBars'), Object.entries(d.by_gu), 3, selectGu);
 
     var gus = Object.keys(d.by_gu).sort();
     gus.forEach(function (g) {
