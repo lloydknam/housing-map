@@ -165,16 +165,10 @@
     <div class="map-note" id="mapNote"></div>
   </section>
 
-  <div class="grid2">
-    <section class="card">
-      <h2>자치구별 구역 수</h2>
-      <div id="guBars"></div>
-    </section>
-    <section class="card">
-      <h2>추진단계별 구역 수</h2>
-      <div id="stageBars"></div>
-    </section>
-  </div>
+  <section class="card">
+    <h2>자치구별 구역 수</h2>
+    <div id="guBars"></div>
+  </section>
 
   <section class="card">
     <h2>구역 목록</h2>
@@ -617,13 +611,6 @@
     el('notice').textContent = d.notice;
 
     renderBars(el('guBars'), Object.entries(d.by_gu), 3);
-
-    var stageCounts = {};
-    d.rows.forEach(function (r) { stageCounts[r.stage] = (stageCounts[r.stage] || 0) + 1; });
-    var stageEntries = d.stage_order
-      .filter(function (s) { return stageCounts[s]; })
-      .map(function (s) { return [s, stageCounts[s]]; });
-    renderBars(el('stageBars'), stageEntries, 0);
 
     var gus = Object.keys(d.by_gu).sort();
     gus.forEach(function (g) {
