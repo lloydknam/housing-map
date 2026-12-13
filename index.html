@@ -60,6 +60,20 @@
   .sub { color: var(--ink2); font-size: 16px; margin: 10px 0 0; max-width: 560px; }
   .source-pill { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: var(--panel);
     box-shadow: var(--shadow); font-size: 13px; color: var(--ink2); font-weight: 500; }
+  .redev-cta { display: inline-flex; align-items: center; gap: 12px; padding: 10px 16px 10px 10px; border-radius: 18px; text-decoration: none;
+    background: linear-gradient(135deg, var(--accent), #6a4dff); color: #fff; box-shadow: 0 10px 26px -10px rgba(47,107,255,.65);
+    transition: transform .15s ease, box-shadow .15s ease; }
+  .redev-cta:hover, .redev-cta:focus-visible { transform: translateY(-2px); box-shadow: 0 14px 30px -10px rgba(47,107,255,.8); }
+  .redev-cta:focus-visible { outline: 3px solid color-mix(in srgb, var(--accent) 45%, transparent); outline-offset: 3px; }
+  .redev-ico { width: 42px; height: 42px; border-radius: 12px; background: rgba(255,255,255,.18); display: grid; place-items: center; flex: none; }
+  .redev-txt { display: flex; flex-direction: column; line-height: 1.25; }
+  .redev-txt b { font-size: 15px; font-weight: 800; letter-spacing: -0.02em; }
+  .redev-txt small { font-size: 12px; opacity: .85; }
+  .redev-new { font-size: 10.5px; font-weight: 800; letter-spacing: .04em; padding: 2px 7px; border-radius: 999px; background: #ffd43b; color: #3b2a00; }
+  .redev-arrow { font-size: 18px; font-weight: 700; transition: transform .15s ease; }
+  .redev-cta:hover .redev-arrow { transform: translateX(3px); }
+  @media (prefers-reduced-motion: reduce) { .redev-cta, .redev-arrow { transition: none; } }
+  @media (max-width: 640px) { .redev-cta { width: 100%; } .redev-arrow { margin-left: auto; } }
   .source-pill i { width: 8px; height: 8px; border-radius: 50%; background: #1fd39a; box-shadow: 0 0 0 4px color-mix(in srgb, #1fd39a 22%, transparent); }
 
   .controls { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: center; margin-bottom: 14px; }
@@ -266,7 +280,17 @@
       </div>
     </div>
     <span class="source-pill"><i></i>국토교통부 월간 주택통계 · KOSIS</span>
-    <a class="source-pill" href="redevelopment.html">서울 도시정비사업 현황 →</a>
+    <a class="redev-cta" href="redevelopment.html" aria-label="서울 도시정비사업 지도 보기">
+      <span class="redev-ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 21h18"/><path d="M5 21V10l5-3v14"/><path d="M10 21V4l9 4v13"/>
+          <path d="M13 11h3M13 14h3M13 17h3M7 13h1M7 16h1"/>
+        </svg>
+      </span>
+      <span class="redev-txt"><b>서울 도시정비사업 지도</b><small>재개발·재건축 구역을 지도로 보기</small></span>
+      <span class="redev-new">NEW</span>
+      <span class="redev-arrow" aria-hidden="true">→</span>
+    </a>
   </header>
 
   <div class="controls">
