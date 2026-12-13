@@ -368,7 +368,11 @@
     el('dSub').textContent = r.gu + ' ' + (r.dong || '');
     var badge = el('dStage');
     badge.textContent = '현재 단계 · ' + r.stage;
-    badge.style.background = state.color ? state.color(r.stage) : 'var(--accent)';
+    var bg = state.color ? state.color(r.stage) : '#2f6bff';
+    badge.style.background = bg;
+    // 배경이 밝으면 진한 글자, 어두우면 흰 글자 (WCAG 대비 기준: 상대휘도 0.4 경계)
+    var c = d3.rgb(bg), lum = (0.2126 * c.r + 0.7152 * c.g + 0.0722 * c.b) / 255;
+    badge.style.color = lum > 0.6 ? '#0e1a2b' : '#ffffff';
     var body = el('dBody');
     body.textContent = '';
 
