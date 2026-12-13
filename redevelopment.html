@@ -20,7 +20,16 @@
   body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Pretendard Variable", Pretendard, system-ui, sans-serif; line-height: 1.5; }
   a { color: var(--accent-text); }
   .wrap { max-width: 1080px; margin: 0 auto; padding: 24px 16px 56px; }
-  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 18px; }
+  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 18px; margin-bottom: 18px; }
+  .brand { display: flex; align-items: center; gap: 16px; }
+  .brand img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; flex: none; border: 4px solid var(--panel); box-shadow: var(--shadow); }
+  .brand .sub { margin: 4px 0 0; font-size: 13.5px; color: var(--ink2); }
+  .lockup { display: inline-block; background: #fff8e8; border-radius: 16px; padding: 7px 14px; line-height: 0; box-shadow: var(--shadow); }
+  .lockup img { display: block; height: 48px; width: auto; border: 0; border-radius: 0; box-shadow: none; }
+  .credit { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+  .brand-note { font-size: 11px; color: var(--muted); }
+  footer a { color: inherit; }
+  @media (max-width: 560px) { .brand img { width: 56px; height: 56px; border-width: 3px; } .brand { gap: 12px; } .lockup img { height: 40px; } }
   h1 { font-size: 26px; margin: 0; letter-spacing: -0.02em; }
   .back { font-size: 14px; }
   .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 18px; box-shadow: var(--shadow); margin-bottom: 16px; }
@@ -68,7 +77,13 @@
 <body>
 <div class="wrap">
   <header>
-    <h1>서울 도시정비사업 현황</h1>
+    <div class="brand">
+      <img src="assets/clerk.jpg?v=2" alt="클사무관" width="72" height="72">
+      <div>
+        <h1>서울 도시정비사업 현황</h1>
+        <p class="sub">클사무관의 주택공급 지도 · 서울 재개발·재건축 구역을 지도와 표로 봅니다.</p>
+      </div>
+    </div>
     <a class="back" href="index.html">← 주택공급 지도로</a>
   </header>
 
@@ -126,6 +141,10 @@
   </section>
 
   <footer>
+    <div class="credit">
+      <a class="lockup" href="https://github.com/lloydknam" target="_blank" rel="noopener"><img src="assets/brand/lockup-light.svg" alt="Lloyd's Balcony Lab · with claude · GitHub(@lloydknam)" height="48"></a>
+      <div class="brand-note">*아직 실험 중</div>
+    </div>
     출처: 서울특별시 도시정비사업 통계 (서울 열린데이터광장 OA-22856, 공공데이터포털 15097425 동일 제목 데이터).<br>
     <span id="notice"></span><br>
     데이터 기준: <span id="baseMonth2"></span>. 이 페이지는 참고용이며, 개별 구역의 정확한 사항은 구역별 고시문을 확인하세요.
