@@ -71,6 +71,10 @@
   .zoom { position: absolute; right: 8px; top: 8px; display: flex; flex-direction: column; gap: 4px; z-index: 1; }
   .zbtn { width: 34px; height: 34px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); font: inherit; font-size: 17px; font-weight: 700; cursor: pointer; box-shadow: var(--shadow); }
   .zbtn.r { font-size: 12px; }
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; margin-bottom: 10px; background: var(--bg); }
+  .segb { font: inherit; font-size: 13.5px; font-weight: 700; padding: 7px 16px; border: 0; background: transparent; color: var(--ink2); cursor: pointer; }
+  .segb + .segb { border-left: 1px solid var(--line); }
+  .segb[aria-pressed="true"] { background: var(--accent); color: #fff; }
   .hint { font-size: 13px; color: var(--muted); margin: -6px 0 12px; }
   .stages { display: grid; grid-template-columns: repeat(auto-fit, minmax(112px, 1fr)); gap: 8px; margin-bottom: 4px; }
   .sbox { text-align: left; font: inherit; color: var(--ink); background: var(--bg); border: 1.5px solid var(--line); border-radius: 12px; padding: 9px 11px; cursor: pointer; transition: border-color .15s, background .15s, transform .15s; position: relative; }
@@ -148,6 +152,11 @@
   <section class="card">
     <h2>정비구역 지도</h2>
     <p class="hint">단계 상자를 누르면 그 단계의 지구만 지도에 표시됩니다. 지구(점)를 누르면 상세 정보가 열립니다.</p>
+    <div class="seg" id="kindSeg" role="group" aria-label="사업 구분 선택">
+      <button type="button" class="segb" data-k="" aria-pressed="true">전체</button>
+      <button type="button" class="segb" data-k="재개발" aria-pressed="false">재개발</button>
+      <button type="button" class="segb" data-k="재건축" aria-pressed="false">재건축</button>
+    </div>
     <div class="stages" id="stageBoxes" role="group" aria-label="추진단계 선택"></div>
     <div class="legend" id="legend"></div>
     <div class="map-wrap">
@@ -216,7 +225,8 @@
 <script>
 (function () {
   var DATA_URL = 'data/redevelopment.json';
-  var state = { rows: [], stageOrder: [], pts: null, color: null };
+  var state = { rows: [], stageOrder: [], pts: null, color: null, kind: '' };
+  function kindOf(r) { return (r.biz_type || '').indexOf('재건축') >= 0 ? '재건축' : '재개발'; }
 
   function el(id) { return document.getElementById(id); }
   function fmt(n) { return (Number(n) || 0).toLocaleString('ko-KR'); }
@@ -253,6 +263,7 @@
   function filteredRows(ignoreStage) {
     var gu = el('fGu').value, stage = ignoreStage ? '' : el('fStage').value, q = el('fQ').value.trim();
     return state.rows.filter(function (r) {
+      if (state.kind && kindOf(r) !== state.kind) return false;
       if (gu && r.gu !== gu) return false;
       if (stage && r.stage !== stage) return false;
       if (q && (r.name + ' ' + r.addr).indexOf(q) === -1) return false;
@@ -409,6 +420,19 @@
     body.scrollTop = 0;
   }
 
+  (function wireKind() {
+    document.querySelectorAll('#kindSeg .segb').forEach(function (b) {
+      b.addEventListener('click', function () {
+        state.kind = b.dataset.k;
+        document.querySelectorAll('#kindSeg .segb').forEach(function (x) {
+          x.setAttribute('aria-pressed', String(x === b));
+        });
+        el('fStage').value = '';
+        renderTable();
+      });
+    });
+  })();
+
   (function wireDialog() {
     var dlg = el('detail');
     el('dClose').addEventListener('click', function () { dlg.close ? dlg.close() : dlg.removeAttribute('open'); });
@@ -454,6 +478,7 @@
     state.markers.forEach(function (m) {
       var r = m._row;
       if (stage && r.stage !== stage) return;           // 단계 선택 시 그 단계만
+      if (state.kind && kindOf(r) !== state.kind) return; // 사업 구분 선택 시 그 구분만
       var on = keep.has(r);                              // 자치구·검색 불일치는 흐리게
       m.setStyle({ fillOpacity: on ? 0.72 : 0.12, opacity: on ? 0.9 : 0.2 });
       paintSphere(m);
@@ -522,6 +547,7 @@
       });
       m._row = r;
       m._si = stages.indexOf(r.stage);
+      if (kindOf(r) === '재건축') m.options.dashArray = '3 2';   // 재건축은 점선 테두리
       m.bindTooltip(r.name + ' · ' + r.stage, { direction: 'top', opacity: 0.95 });
       m.on('click', function () { openDetail(r); });
       return m;
@@ -544,7 +570,7 @@
 
     var lg = el('legend');
     var size = document.createElement('span');
-    size.textContent = '점 색: 추진단계(구역지정 빨강 → 착공 초록) · 점 면적: 공급 세대에 비례';
+    size.textContent = '점 색: 추진단계(구역지정 빨강 → 착공 초록) · 점 면적: 공급 세대에 비례 · 재건축은 점선 테두리';
     lg.appendChild(size);
 
     el('mapNote').textContent = '※ ' + d.location_note + ' 동 색이 진할수록 그 법정동에 구역이 많습니다. 바탕지도: OpenStreetMap. 경계: 서울시 법정동 경계(2015, southkorea/seoul-maps).';
