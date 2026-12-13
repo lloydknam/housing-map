@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>서울 도시정비사업 현황 · 클사무관의 주택공급 지도</title>
+<meta name="description" content="서울시 재개발·재건축 정비사업 구역의 자치구별 수, 추진단계, 구역 목록을 보여주는 대시보드">
+<link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root {
+    --bg: #f4f8ff; --panel: #ffffff; --ink: #0e1a2b; --ink2: #3a4a63; --muted: #6a7890; --line: #e3ebf7;
+    --accent: #2f6bff; --accent-text: #1f55f0; --bar: #8fb4ff; --bar-hi: #1f55f0; --shadow: 0 14px 40px -14px rgba(47,107,255,.28);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0b1424; --panel: #121e33; --ink: #eef3fb; --ink2: #b9c6dc; --muted: #8b9bb5; --line: #22324d;
+      --accent: #5b8cff; --accent-text: #8fb4ff; --bar: #2f5fc4; --bar-hi: #8fb4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Pretendard Variable", Pretendard, system-ui, sans-serif; line-height: 1.5; }
+  a { color: var(--accent-text); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 24px 16px 56px; }
+  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 18px; }
+  h1 { font-size: 26px; margin: 0; letter-spacing: -0.02em; }
+  .back { font-size: 14px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 18px; box-shadow: var(--shadow); margin-bottom: 16px; }
+  h2 { font-size: 17px; margin: 0 0 12px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
+  .kpi .k { font-size: 13px; color: var(--muted); }
+  .kpi .v { font-size: 30px; font-weight: 800; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 760px) { .grid2 { grid-template-columns: 1fr; } }
+  .bar-row { display: grid; grid-template-columns: 72px 1fr 48px; align-items: center; gap: 8px; font-size: 13px; margin: 5px 0; }
+  .bar-track { background: var(--line); border-radius: 6px; height: 14px; overflow: hidden; }
+  .bar-fill { background: var(--bar); height: 100%; border-radius: 6px; }
+  .bar-row .n { text-align: right; font-variant-numeric: tabular-nums; color: var(--ink2); }
+  .bar-fill.hi { background: var(--bar-hi); }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+  select, input { font: inherit; font-size: 14px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--ink); }
+  input { flex: 1; min-width: 180px; }
+  .meta { font-size: 13px; color: var(--muted); margin: 6px 0; }
+  .tbl-wrap { overflow-x: auto; max-height: 520px; overflow-y: auto; border: 1px solid var(--line); border-radius: 12px; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { padding: 7px 9px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+  th { position: sticky; top: 0; background: var(--panel); color: var(--ink2); font-weight: 700; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .tag { display: inline-block; padding: 2px 8px; border-radius: 999px; background: var(--line); font-size: 12px; }
+  footer { font-size: 12.5px; color: var(--muted); margin-top: 24px; line-height: 1.7; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>서울 도시정비사업 현황</h1>
+    <a class="back" href="index.html">← 주택공급 지도로</a>
+  </header>
+
+  <section class="card">
+    <div class="kpis">
+      <div class="kpi"><div class="k">정비사업 구역 수</div><div class="v" id="kCount">–</div></div>
+      <div class="kpi"><div class="k">자치구 수</div><div class="v" id="kGu">–</div></div>
+      <div class="kpi"><div class="k">민간 시행</div><div class="v" id="kPrivate">–</div></div>
+      <div class="kpi"><div class="k">예정 공급 세대 (총합계)</div><div class="v" id="kSupply">–</div></div>
+    </div>
+    <div class="meta" id="baseMeta"></div>
+  </section>
+
+  <div class="grid2">
+    <section class="card">
+      <h2>자치구별 구역 수</h2>
+      <div id="guBars"></div>
+    </section>
+    <section class="card">
+      <h2>추진단계별 구역 수</h2>
+      <div id="stageBars"></div>
+    </section>
+  </div>
+
+  <section class="card">
+    <h2>구역 목록</h2>
+    <div class="filters">
+      <select id="fGu"><option value="">전체 자치구</option></select>
+      <select id="fStage"><option value="">전체 단계</option></select>
+      <input id="fQ" type="search" placeholder="구역명 또는 주소 검색">
+    </div>
+    <div class="meta" id="listMeta"></div>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>자치구</th><th>구역명</th><th>주소</th><th>사업유형</th><th>시행</th>
+            <th>추진단계</th><th>구역지정일</th><th class="num">기존 가구</th><th class="num">공급 세대</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    출처: 서울특별시 도시정비사업 통계 (서울 열린데이터광장 OA-22856, 공공데이터포털 15097425 동일 제목 데이터).<br>
+    <span id="notice"></span><br>
+    데이터 기준: <span id="baseMonth2"></span>. 이 페이지는 참고용이며, 개별 구역의 정확한 사항은 구역별 고시문을 확인하세요.
+  </footer>
+</div>
+
+<script>
+(function () {
+  var DATA_URL = 'data/redevelopment.json';
+  var state = { rows: [], stageOrder: [] };
+
+  function el(id) { return document.getElementById(id); }
+  function fmt(n) { return (Number(n) || 0).toLocaleString('ko-KR'); }
+
+  function cell(text, cls) {
+    var td = document.createElement('td');
+    if (cls) td.className = cls;
+    td.textContent = text == null ? '' : String(text);
+    return td;
+  }
+
+  function renderBars(container, entries, maxHighlight) {
+    container.textContent = '';
+    var max = entries.length ? entries[0][1] : 1;
+    entries.forEach(function (e, i) {
+      var row = document.createElement('div');
+      row.className = 'bar-row';
+      var label = document.createElement('div');
+      label.textContent = e[0];
+      var track = document.createElement('div');
+      track.className = 'bar-track';
+      var fill = document.createElement('div');
+      fill.className = 'bar-fill' + (i < maxHighlight ? ' hi' : '');
+      fill.style.width = (e[1] / max * 100).toFixed(1) + '%';
+      track.appendChild(fill);
+      var n = document.createElement('div');
+      n.className = 'n';
+      n.textContent = fmt(e[1]);
+      row.appendChild(label); row.appendChild(track); row.appendChild(n);
+      container.appendChild(row);
+    });
+  }
+
+  function filteredRows() {
+    var gu = el('fGu').value, stage = el('fStage').value, q = el('fQ').value.trim();
+    return state.rows.filter(function (r) {
+      if (gu && r.gu !== gu) return false;
+      if (stage && r.stage !== stage) return false;
+      if (q && (r.name + ' ' + r.addr).indexOf(q) === -1) return false;
+      return true;
+    });
+  }
+
+  function renderTable() {
+    var rows = filteredRows();
+    var tbody = el('tbody');
+    tbody.textContent = '';
+    var LIMIT = 300;
+    rows.slice(0, LIMIT).forEach(function (r) {
+      var tr = document.createElement('tr');
+      tr.appendChild(cell(r.gu));
+      tr.appendChild(cell(r.name));
+      tr.appendChild(cell(r.addr));
+      tr.appendChild(cell(r.biz_type));
+      tr.appendChild(cell(r.owner));
+      var st = document.createElement('td');
+      var tag = document.createElement('span');
+      tag.className = 'tag';
+      tag.textContent = r.stage;
+      st.appendChild(tag);
+      tr.appendChild(st);
+      tr.appendChild(cell(r.zone_date || '–'));
+      tr.appendChild(cell(fmt(r.old_households), 'num'));
+      tr.appendChild(cell(fmt(r.supply_total), 'num'));
+      tbody.appendChild(tr);
+    });
+    var msg = '검색 결과 ' + fmt(rows.length) + '건';
+    if (rows.length > LIMIT) msg += ' (상위 ' + LIMIT + '건 표시, 필터로 좁혀 주세요)';
+    el('listMeta').textContent = msg;
+  }
+
+  function init(d) {
+    state.rows = d.rows;
+    state.stageOrder = d.stage_order;
+
+    el('kCount').textContent = fmt(d.count);
+    el('kGu').textContent = fmt(Object.keys(d.by_gu).length);
+    var priv = d.rows.filter(function (r) { return r.owner === '민간'; }).length;
+    el('kPrivate').textContent = fmt(priv);
+    var supply = d.rows.reduce(function (s, r) { return s + r.supply_total; }, 0);
+    el('kSupply').textContent = fmt(supply);
+
+    el('baseMeta').textContent = '기준: ' + (d.base_month || '미기재') + ' 말 현재';
+    el('baseMonth2').textContent = d.base_month || '미기재';
+    el('notice').textContent = d.notice;
+
+    renderBars(el('guBars'), Object.entries(d.by_gu), 3);
+
+    var stageCounts = {};
+    d.rows.forEach(function (r) { stageCounts[r.stage] = (stageCounts[r.stage] || 0) + 1; });
+    var stageEntries = d.stage_order
+      .filter(function (s) { return stageCounts[s]; })
+      .map(function (s) { return [s, stageCounts[s]]; });
+    renderBars(el('stageBars'), stageEntries, 0);
+
+    var gus = Object.keys(d.by_gu).sort();
+    gus.forEach(function (g) {
+      var o = document.createElement('option'); o.value = g; o.textContent = g; el('fGu').appendChild(o);
+    });
+    d.stage_order.forEach(function (s) {
+      if (!stageCounts[s]) return;
+      var o = document.createElement('option'); o.value = s; o.textContent = s; el('fStage').appendChild(o);
+    });
+
+    ['fGu', 'fStage'].forEach(function (id) { el(id).addEventListener('change', renderTable); });
+    el('fQ').addEventListener('input', renderTable);
+    renderTable();
+  }
+
+  fetch(DATA_URL).then(function (res) {
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    return res.json();
+  }).then(init).catch(function (err) {
+    el('listMeta').textContent = '데이터를 불러오지 못했습니다: ' + err.message;
+  });
+})();
+</script>
+</body>
+</html>
