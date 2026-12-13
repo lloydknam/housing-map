@@ -6,6 +6,7 @@
 <title>서울 도시정비사업 현황 · 클사무관의 주택공급 지도</title>
 <meta name="description" content="서울시 재개발·재건축 정비사업 구역의 자치구별 수, 추진단계, 구역 목록을 보여주는 대시보드">
 <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
   :root {
@@ -56,14 +57,13 @@
   .tag { display: inline-block; padding: 2px 8px; border-radius: 999px; background: var(--line); font-size: 12px; }
   footer { font-size: 12.5px; color: var(--muted); margin-top: 24px; line-height: 1.7; }
   .map-wrap { position: relative; }
-  #map { width: 100%; height: auto; display: block; touch-action: manipulation; }
-  #map path, #map circle { vector-effect: non-scaling-stroke; }
-  #map .gu { fill: none; stroke: var(--ink2); stroke-width: 1.1; stroke-opacity: .55; pointer-events: none; }
-  #map .dong { stroke: var(--panel); stroke-width: .5; }
-  #map .gu-label { font-weight: 700; fill: var(--ink2); text-anchor: middle; pointer-events: none; paint-order: stroke; stroke: var(--panel); stroke-width: 3px; }
-  #map .pt { stroke: var(--panel); stroke-width: 1; cursor: pointer; transition: opacity .15s; }
-  #map .pt.dim { opacity: .12; pointer-events: none; }
-  #map .pt.sel { stroke: var(--ink); stroke-width: 2.2; }
+  #map { width: 100%; height: 620px; border-radius: 12px; background: #f4f8ff; touch-action: pan-x pan-y; }
+  /* 바탕지도는 핫플 지도(eodigallae)와 같은 OSM 타일 + 같은 톤 보정 */
+  #map.crowd-tiles .leaflet-tile-pane { filter: saturate(.55) brightness(1.12) contrast(.88); }
+  #map .gu-lbl { font-size: 12px; font-weight: 800; color: #1d2a3f; white-space: nowrap; text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff; pointer-events: none; text-align: center; transform: translate(-50%, -50%); }
+  #map .leaflet-interactive.pt { cursor: pointer; }
+  #map .leaflet-tooltip { font-size: 12.5px; font-family: inherit; border-radius: 8px; }
+  @media (max-width: 640px) { #map { height: 460px; } }
   .legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12.5px; color: var(--ink2); margin: 10px 0 4px; }
   .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
   .tip { position: absolute; pointer-events: none; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; font-size: 12.5px; box-shadow: var(--shadow); max-width: 240px; display: none; z-index: 2; }
@@ -84,7 +84,6 @@
   .sbox .ss { font-size: 11.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
   .sbox .sbar { height: 4px; border-radius: 3px; background: var(--line); margin-top: 6px; overflow: hidden; }
   .sbox .sbar span { display: block; height: 100%; border-radius: 3px; }
-  #map .pt.off { display: none; }
   tbody tr { cursor: pointer; }
   tbody tr:hover td { background: color-mix(in srgb, var(--accent) 7%, transparent); }
   dialog#detail { border: 1px solid var(--line); border-radius: 18px; padding: 0; width: min(560px, calc(100vw - 24px)); max-height: min(86vh, 760px); background: var(--panel); color: var(--ink); box-shadow: 0 30px 80px -20px rgba(0,0,0,.45); }
@@ -152,9 +151,7 @@
     <div class="stages" id="stageBoxes" role="group" aria-label="추진단계 선택"></div>
     <div class="legend" id="legend"></div>
     <div class="map-wrap">
-      <svg id="map" role="img" aria-label="서울 정비구역 위치 지도"></svg>
-      <div class="tip" id="tip"></div>
-      <div class="zoom"><button class="zbtn" data-z="in" aria-label="확대">+</button><button class="zbtn" data-z="out" aria-label="축소">−</button><button class="zbtn r" data-z="reset" aria-label="원래 크기">↺</button></div>
+      <div id="map" role="region" aria-label="서울 정비구역 위치 지도"></div>
     </div>
     <div class="map-note" id="mapNote"></div>
   </section>
@@ -214,6 +211,7 @@
   </footer>
 </div>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script>
 (function () {
@@ -291,13 +289,7 @@
     var msg = '검색 결과 ' + fmt(rows.length) + '건';
     if (rows.length > LIMIT) msg += ' (상위 ' + LIMIT + '건 표시, 필터로 좁혀 주세요)';
     el('listMeta').textContent = msg;
-    if (state.pts) {
-      // 단계 선택 → 그 단계 지구만 표시, 자치구·검색 → 나머지는 흐리게
-      var stage = el('fStage').value;
-      var keep = new Set(rows);
-      state.pts.classed('off', function (r) { return stage && r.stage !== stage; })
-        .classed('dim', function (r) { return !keep.has(r); });
-    }
+    applyPoints(rows);
     renderStageBoxes(filteredRows(true));
   }
 
@@ -411,7 +403,7 @@
     note.textContent = '날짜가 없는 항목은 원본에 기재되지 않은 것입니다. 지도 위치는 법정동 단위 근사입니다. ' + state.notice;
     body.appendChild(note);
 
-    if (state.pts) state.pts.classed('sel', function (x) { return x === r; });
+    highlight(r);
     el('tip').style.display = 'none';
     if (typeof dlg.showModal === 'function') { if (!dlg.open) dlg.showModal(); } else { dlg.setAttribute('open', ''); }
     body.scrollTop = 0;
@@ -423,117 +415,139 @@
     dlg.addEventListener('click', function (ev) { if (ev.target === dlg) dlg.close(); }); // 바깥(배경) 누르면 닫기
   })();
 
-  // d3 구면 투영은 외곽 링이 시계 방향이어야 한다. 반대면 뒤집는다.
-  function rewind(fc) {
-    fc.features.forEach(function (f) {
-      if (d3.geoArea(f) > 2 * Math.PI) {
-        var polys = f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates;
-        polys.forEach(function (p) { p.forEach(function (ring) { ring.reverse(); }); });
-      }
+  // ---------- 지도 (Leaflet + OpenStreetMap) ----------
+  // 입체 구: 단계별 방사형 그라데이션(왼쪽 위 하이라이트 → 본색 → 어두운 가장자리)
+  function ensureSphereDefs(svgEl, stages, color) {
+    if (svgEl.querySelector('defs[data-sphere]')) return;
+    var ns = 'http://www.w3.org/2000/svg';
+    var defs = document.createElementNS(ns, 'defs');
+    defs.setAttribute('data-sphere', '1');
+    stages.forEach(function (st, i) {
+      var base = d3.color(color(st));
+      var g = document.createElementNS(ns, 'radialGradient');
+      g.setAttribute('id', 'sph' + i);
+      g.setAttribute('cx', '35%'); g.setAttribute('cy', '30%'); g.setAttribute('r', '75%');
+      [[0, base.brighter(1.1).copy({ opacity: 1 }), 1],
+       [0.45, base, 1],
+       [1, base.darker(0.9), 1]].forEach(function (x) {
+        var stop = document.createElementNS(ns, 'stop');
+        stop.setAttribute('offset', (x[0] * 100) + '%');
+        stop.setAttribute('stop-color', x[1].formatHex());
+        stop.setAttribute('stop-opacity', x[2]);
+        g.appendChild(stop);
+      });
+      defs.appendChild(g);
     });
-    return fc;
+    svgEl.insertBefore(defs, svgEl.firstChild);
+  }
+
+  function paintSphere(m) {
+    var node = m.getElement && m.getElement();
+    if (node && m._si != null) node.setAttribute('fill', 'url(#sph' + m._si + ')');
+  }
+
+  function applyPoints(rows) {
+    if (!state.markers || !state.group) return;
+    var stage = el('fStage').value;
+    var keep = new Set(rows);
+    state.group.clearLayers();
+    state.markers.forEach(function (m) {
+      var r = m._row;
+      if (stage && r.stage !== stage) return;           // 단계 선택 시 그 단계만
+      var on = keep.has(r);                              // 자치구·검색 불일치는 흐리게
+      m.setStyle({ fillOpacity: on ? 0.72 : 0.12, opacity: on ? 0.9 : 0.2 });
+      paintSphere(m);
+      state.group.addLayer(m);
+    });
+  }
+
+  function highlight(r) {
+    if (!state.markers) return;
+    state.markers.forEach(function (m) {
+      var on = m._row === r;
+      m.setStyle({ weight: on ? 3 : 1, color: on ? '#0e1a2b' : '#ffffff' });
+      paintSphere(m);
+      if (on) m.bringToFront();
+    });
   }
 
   function drawMap(d, gu, dong) {
-    var W = 900, H = 720;
-    // 화면이 좁으면 viewBox 단위 크기를 키워 실제 픽셀 크기를 비슷하게 맞춘다
-    var px = document.getElementById('map').getBoundingClientRect().width || W;
-    var f = Math.min(2, Math.max(1, (W / px) * 0.55));
-    var labelSize = 11 * f;
-    // 점 면적이 공급 세대수에 비례하도록 반지름은 √세대 기준으로 계산 (면적 ∝ 세대)
     var maxHH = d3.max(d.rows, function (r) { return r.supply_total; }) || 1;
-    var rScale = d3.scaleSqrt().domain([0, maxHH]).range([3.5 * f, 20 * f]);
-    function baseR(r) { return r.supply_total > 0 ? rScale(r.supply_total) : 3 * f; }
-    var root = d3.select('#map').attr('viewBox', '0 0 ' + W + ' ' + H);
-    var svg = root.append('g');
-    var proj = d3.geoMercator().fitExtent([[8, 8], [W - 8, H - 8]], gu);
-    var path = d3.geoPath(proj);
+    var rScale = d3.scaleSqrt().domain([0, maxHH]).range([4, 22]);   // 면적 ∝ 공급 세대
+    function radiusOf(r) { return r.supply_total > 0 ? rScale(r.supply_total) : 3; }
 
     var counts = {};
     d.rows.forEach(function (r) { if (r.dong_cd) counts[r.dong_cd] = (counts[r.dong_cd] || 0) + 1; });
     var maxC = d3.max(Object.values(counts)) || 1;
-    var css = getComputedStyle(document.documentElement);
-    var empty = css.getPropertyValue('--line').trim() || '#e3ebf7';
-    var dongFill = d3.scaleSequential([0, maxC], d3.interpolateRgb(empty, matchMedia('(prefers-color-scheme: dark)').matches ? '#3d63b8' : '#9fbef5'));
-
-    svg.append('g').selectAll('path').data(dong.features).join('path')
-      .attr('class', 'dong').attr('d', path)
-      .attr('fill', function (f) { var c = counts[f.properties.EMD_CD]; return c ? dongFill(c) : empty; });
-    svg.append('g').selectAll('path').data(gu.features).join('path')
-      .attr('class', 'gu').attr('d', path);
+    var shade = d3.scaleSequential([0, maxC], d3.interpolateBlues);
 
     var stages = d.stage_order.filter(function (s) { return d.rows.some(function (r) { return r.stage === s; }); });
-    // 구역지정(빨강) → 착공(초록): RdYlGn을 뒤집어 진행 순서대로 스펙트럼 중간색을 배정
     var n = stages.length;
+    // 구역지정(빨강) → 착공(초록): RdYlGn을 뒤집어 진행 순서대로 스펙트럼 중간색 배정
     var color = d3.scaleOrdinal(stages, stages.map(function (_, i) {
       return d3.interpolateRdYlGn(n === 1 ? 1 : i / (n - 1));
     }));
     state.color = color;
-
-    var located = d.rows.filter(function (r) { return r.lon != null; });
-    var tip = el('tip'), wrap = document.querySelector('.map-wrap');
-    function showTip(ev, r) {
-      tip.textContent = '';
-      var b = document.createElement('b'); b.textContent = r.name; tip.appendChild(b);
-      [r.gu + ' ' + (r.dong || ''), r.biz_type + ' · ' + r.owner, '추진단계: ' + r.stage,
-       '공급 세대: ' + (r.supply_total ? fmt(r.supply_total) : '미정')].forEach(function (t) {
-        var div = document.createElement('div'); div.textContent = t; tip.appendChild(div);
-      });
-      var box = wrap.getBoundingClientRect();
-      var x = ev.clientX - box.left + 12, y = ev.clientY - box.top + 12;
-      tip.style.display = 'block';
-      if (x + tip.offsetWidth > box.width) x = Math.max(4, ev.clientX - box.left - tip.offsetWidth - 12);
-      tip.style.left = x + 'px'; tip.style.top = y + 'px';
-    }
-    state.pts = svg.append('g').selectAll('circle').data(located).join('circle')
-      .attr('class', 'pt')
-      .attr('cx', function (r) { return proj([r.lon, r.lat])[0]; })
-      .attr('cy', function (r) { return proj([r.lon, r.lat])[1]; })
-      .attr('r', function (r) { return baseR(r); })
-      .attr('fill', function (r) { return color(r.stage); })
-      .on('mousemove', showTip)
-      .on('mouseleave', function () { tip.style.display = 'none'; })
-      .on('click', function (ev, r) {
-        ev.stopPropagation();
-        openDetail(r);
-      });
-    root.on('click', function () { tip.style.display = 'none'; state.pts.classed('sel', false); });
-
-    svg.append('g').selectAll('text').data(gu.features).join('text')
-      .attr('class', 'gu-label').attr('font-size', labelSize)
-      .attr('transform', function (f) { return 'translate(' + path.centroid(f) + ')'; })
-      .text(function (f) { return f.properties.SIG_KOR_NM; });
-
     state.stagesShown = stages;
+
+    var map = L.map('map', { zoomControl: true, scrollWheelZoom: false, minZoom: 9, maxZoom: 16, attributionControl: true });
+    map.getContainer().classList.add('crowd-tiles');
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 기여자',
+    }).addTo(map);
+
+    // 법정동: 구역이 있는 동만 옅게 채움 (바탕지도가 잘 보이도록)
+    L.geoJSON(dong, {
+      interactive: false,
+      style: function (f) {
+        var c = counts[f.properties.EMD_CD];
+        return { color: '#ffffff', weight: 0.6, opacity: 0.7,
+                 fillColor: c ? shade(c) : '#ffffff', fillOpacity: c ? 0.28 : 0 };
+      },
+    }).addTo(map);
+    // 자치구 경계와 이름
+    L.geoJSON(gu, { interactive: false, style: { color: '#3a4a63', weight: 1.2, opacity: 0.6, fillOpacity: 0 } }).addTo(map);
+    gu.features.forEach(function (f) {
+      var c = L.geoJSON(f).getBounds().getCenter();
+      L.marker(c, { interactive: false, icon: L.divIcon({ className: 'gu-lbl', html: f.properties.SIG_KOR_NM, iconSize: null }) }).addTo(map);
+    });
+
+    state.group = L.layerGroup().addTo(map);
+    var located = d.rows.filter(function (r) { return r.lon != null; });
+    state.markers = located.map(function (r) {
+      var m = L.circleMarker([r.lat, r.lon], {
+        radius: radiusOf(r), color: '#ffffff', weight: 1,
+        fillColor: color(r.stage), fillOpacity: 0.72,
+      });
+      m._row = r;
+      m._si = stages.indexOf(r.stage);
+      m.bindTooltip(r.name + ' · ' + r.stage, { direction: 'top', opacity: 0.95 });
+      m.on('click', function () { openDetail(r); });
+      return m;
+    });
+    // 점 렌더러(SVG)에 그라데이션을 넣고 점을 그린다
+    // 그라데이션 정의는 지도 밖의 숨은 SVG에 둔다(Leaflet이 렌더러 SVG를 다시 그려도 사라지지 않게)
+    var defsHost = document.getElementById('sphere-defs');
+    if (!defsHost) {
+      defsHost = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      defsHost.setAttribute('id', 'sphere-defs');
+      defsHost.setAttribute('width', '0'); defsHost.setAttribute('height', '0');
+      defsHost.setAttribute('style', 'position:absolute;width:0;height:0;overflow:hidden');
+      document.body.appendChild(defsHost);
+    }
+    state.markers.forEach(function (m) { m.on('add', function () { paintSphere(m); }); });
+    ensureSphereDefs(defsHost, stages, color);
+    applyPoints(d.rows);
+
+    map.fitBounds(L.geoJSON(gu).getBounds(), { padding: [10, 10] });
+
     var lg = el('legend');
     var size = document.createElement('span');
     size.textContent = '점 색: 추진단계(구역지정 빨강 → 착공 초록) · 점 면적: 공급 세대에 비례';
     lg.appendChild(size);
 
-    // 확대: 버튼, 두 손가락 핀치, Ctrl/⌘+휠. 한 손가락 스크롤은 페이지 스크롤로 남겨 둔다.
-    var labels = svg.selectAll('.gu-label');
-    var zoom = d3.zoom().scaleExtent([1, 8]).translateExtent([[0, 0], [W, H]])
-      .filter(function (ev) {
-        if (ev.type === 'wheel') return ev.ctrlKey || ev.metaKey;
-        if (ev.type === 'touchstart') return ev.touches.length > 1;
-        return !ev.button && ev.type !== 'dblclick';
-      })
-      .on('zoom', function (ev) {
-        var k = ev.transform.k;
-        svg.attr('transform', ev.transform);
-        state.pts.attr('r', function (r) { return baseR(r) / Math.sqrt(k); });
-        labels.attr('font-size', labelSize / k);
-        tip.style.display = 'none';
-      });
-    root.call(zoom);
-    d3.selectAll('.zbtn').on('click', function (ev) {
-      ev.stopPropagation();
-      var a = this.dataset.z;
-      if (a === 'reset') root.transition().duration(300).call(zoom.transform, d3.zoomIdentity);
-      else root.transition().duration(250).call(zoom.scaleBy, a === 'in' ? 1.8 : 1 / 1.8);
-    });
-
-    el('mapNote').textContent = '※ ' + d.location_note + ' 동 색이 진할수록 그 법정동에 구역이 많습니다. 확대는 +/− 버튼이나 두 손가락(PC는 Ctrl+휠). 경계: 서울시 법정동 경계(2015, southkorea/seoul-maps).';
+    el('mapNote').textContent = '※ ' + d.location_note + ' 동 색이 진할수록 그 법정동에 구역이 많습니다. 바탕지도: OpenStreetMap. 경계: 서울시 법정동 경계(2015, southkorea/seoul-maps).';
   }
 
   function init(d) {
@@ -585,7 +599,7 @@
 
   Promise.all([getJSON(DATA_URL), getJSON('data/seoul_gu.geo.json'), getJSON('data/seoul_dong.geo.json')])
   .then(function (all) {
-    drawMap(all[0], rewind(all[1]), rewind(all[2]));
+    drawMap(all[0], all[1], all[2]);
     init(all[0]);
   }).catch(function (err) {
     el('listMeta').textContent = '데이터를 불러오지 못했습니다: ' + err.message;
