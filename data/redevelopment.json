@@ -14,6 +14,56 @@
   "착공",
   "준공"
  ],
+ "date_labels": [
+  [
+   "zone_first",
+   "구역지정(최초)"
+  ],
+  [
+   "zone_final",
+   "구역지정(변경·최종)"
+  ],
+  [
+   "committee",
+   "추진위원회 승인"
+  ],
+  [
+   "union",
+   "조합설립인가(사업시행자 지정)"
+  ],
+  [
+   "review",
+   "건축심의"
+  ],
+  [
+   "permit_first",
+   "사업시행인가(최초)"
+  ],
+  [
+   "permit_final",
+   "사업시행인가(변경·최종)"
+  ],
+  [
+   "disposal_first",
+   "관리처분계획인가(최초)"
+  ],
+  [
+   "disposal_final",
+   "관리처분계획인가(변경·최종)"
+  ],
+  [
+   "move_start",
+   "이주 시작"
+  ],
+  [
+   "move_end",
+   "이주 종료"
+  ],
+  [
+   "start",
+   "착공"
+  ]
+ ],
  "count": 496,
  "located": 496,
  "by_gu": {
@@ -61,6 +111,11 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2010-12-30",
+    "zone_final": "2024-11-21",
+    "review": "2026-03-26"
+   },
    "lon": 126.98113,
    "lat": 37.57372,
    "dong_cd": "11110124"
@@ -82,6 +137,11 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2010-12-30",
+    "zone_final": "2025-03-28",
+    "permit_first": "2026-03-06"
+   },
    "lon": 126.98018,
    "lat": 37.5741,
    "dong_cd": "11110124"
@@ -103,6 +163,11 @@
    "supply_total": 128,
    "supply_sale": 64,
    "supply_rent": 64,
+   "dates": {
+    "zone_first": "1983-09-30",
+    "zone_final": "2025-12-04",
+    "union": "2021-08-27"
+   },
    "lon": 126.97391,
    "lat": 37.57023,
    "dong_cd": "11110120"
@@ -124,6 +189,18 @@
    "supply_total": 199,
    "supply_sale": 199,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2000-06-01",
+    "zone_final": "2024-08-16",
+    "union": "2003-07-07",
+    "permit_first": "2018-10-19",
+    "permit_final": "2025-02-19",
+    "disposal_first": "2022-02-26",
+    "disposal_final": "2025-10-10",
+    "move_start": "2022-11-19",
+    "move_end": "2023-02-01",
+    "start": "2026-04-09"
+   },
    "lon": 126.96185,
    "lat": 37.60256,
    "dong_cd": "11110186"
@@ -145,6 +222,10 @@
    "supply_total": 199,
    "supply_sale": 0,
    "supply_rent": 199,
+   "dates": {
+    "zone_first": "2009-10-01",
+    "zone_final": "2012-05-24"
+   },
    "lon": 127.00769,
    "lat": 37.57196,
    "dong_cd": "11110164"
@@ -166,6 +247,14 @@
    "supply_total": 456,
    "supply_sale": 378,
    "supply_rent": 78,
+   "dates": {
+    "zone_first": "2009-11-19",
+    "zone_final": "2013-10-28",
+    "committee": "2003-11-21",
+    "union": "2010-07-19",
+    "review": "2011-11-10",
+    "permit_first": "2012-09-21"
+   },
    "lon": 126.96608,
    "lat": 37.57536,
    "dong_cd": "11110115"
@@ -187,6 +276,15 @@
    "supply_total": 228,
    "supply_sale": 150,
    "supply_rent": 78,
+   "dates": {
+    "zone_first": "2003-11-18",
+    "zone_final": "2006-04-13",
+    "committee": "2007-12-13",
+    "union": "2024-06-21",
+    "review": "2023-11-13",
+    "permit_first": "2024-06-21",
+    "disposal_first": "2025-05-23"
+   },
    "lon": 126.96445,
    "lat": 37.56857,
    "dong_cd": "11110176"
@@ -208,6 +306,16 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2004-02-05",
+    "zone_final": "2014-03-27",
+    "review": "2018-11-27",
+    "permit_first": "2018-06-29",
+    "permit_final": "2021-12-17",
+    "disposal_first": "2020-02-28",
+    "move_start": "2021-11-01",
+    "move_end": "2021-12-31"
+   },
    "lon": 126.99831,
    "lat": 37.56964,
    "dong_cd": "11110158"
@@ -229,6 +337,20 @@
    "supply_total": 199,
    "supply_sale": 199,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2006-02-23",
+    "zone_final": "2006-02-01",
+    "committee": "2006-09-01",
+    "union": "2008-03-27",
+    "review": "2021-11-01",
+    "permit_first": "2011-04-25",
+    "permit_final": "2026-04-09",
+    "disposal_first": "2020-02-01",
+    "disposal_final": "2025-04-18",
+    "move_start": "2020-08-01",
+    "move_end": "2021-05-01",
+    "start": "2022-11-30"
+   },
    "lon": 126.95775,
    "lat": 37.57032,
    "dong_cd": "11410108"
@@ -250,6 +372,12 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "1978-09-26",
+    "zone_final": "2024-11-14",
+    "review": "2025-06-19",
+    "permit_first": "2026-05-08"
+   },
    "lon": 126.98325,
    "lat": 37.57133,
    "dong_cd": "11110127"
@@ -271,6 +399,13 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2024-04-11",
+    "zone_final": "2025-02-06",
+    "review": "2025-05-15",
+    "permit_first": "2025-08-22",
+    "disposal_first": "2026-05-15"
+   },
    "lon": 126.99094,
    "lat": 37.56906,
    "dong_cd": "11110155"
@@ -292,6 +427,13 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2024-04-11",
+    "zone_final": "2024-02-06",
+    "review": "2025-04-24",
+    "permit_first": "2025-09-26",
+    "disposal_first": "2026-04-24"
+   },
    "lon": 126.99004,
    "lat": 37.56942,
    "dong_cd": "11110155"
@@ -313,6 +455,10 @@
    "supply_total": 376,
    "supply_sale": 55,
    "supply_rent": 321,
+   "dates": {
+    "zone_first": "2011-05-06",
+    "zone_final": "2025-09-11"
+   },
    "lon": 126.97173,
    "lat": 37.57538,
    "dong_cd": "11110114"
@@ -334,6 +480,13 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "1983-09-06",
+    "zone_final": "2025-01-02",
+    "review": "2024-11-29",
+    "permit_first": "2025-04-08",
+    "permit_final": "2025-04-08"
+   },
    "lon": 126.98039,
    "lat": 37.56954,
    "dong_cd": "11110123"
@@ -355,6 +508,12 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2010-12-30",
+    "zone_final": "2025-01-17",
+    "review": "2024-01-09",
+    "permit_first": "2025-02-14"
+   },
    "lon": 126.98079,
    "lat": 37.57298,
    "dong_cd": "11110124"
@@ -376,6 +535,9 @@
    "supply_total": 974,
    "supply_sale": 804,
    "supply_rent": 170,
+   "dates": {
+    "zone_first": "2024-12-19"
+   },
    "lon": 127.01898,
    "lat": 37.57556,
    "dong_cd": "11110175"
@@ -397,6 +559,11 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2022-04-28",
+    "zone_final": "2026-03-12",
+    "union": "2022-10-07"
+   },
    "lon": 127.01328,
    "lat": 37.57543,
    "dong_cd": "11110174"
@@ -418,6 +585,9 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2022-04-28"
+   },
    "lon": 127.0114,
    "lat": 37.57619,
    "dong_cd": "11110174"
@@ -439,6 +609,11 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2007-04-30",
+    "zone_final": "2022-04-28",
+    "committee": "2017-07-04"
+   },
    "lon": 127.01261,
    "lat": 37.57397,
    "dong_cd": "11110174"
@@ -460,6 +635,9 @@
    "supply_total": 2667,
    "supply_sale": 2342,
    "supply_rent": 325,
+   "dates": {
+    "zone_first": "2025-11-13"
+   },
    "lon": 127.01378,
    "lat": 37.5768,
    "dong_cd": "11110174"
@@ -481,6 +659,9 @@
    "supply_total": 1034,
    "supply_sale": 879,
    "supply_rent": 155,
+   "dates": {
+    "zone_first": "2024-12-19"
+   },
    "lon": 127.01476,
    "lat": 37.57426,
    "dong_cd": "11110174"
@@ -502,6 +683,9 @@
    "supply_total": 1875,
    "supply_sale": 1646,
    "supply_rent": 229,
+   "dates": {
+    "zone_first": "2025-11-13"
+   },
    "lon": 127.01001,
    "lat": 37.57509,
    "dong_cd": "11110174"
@@ -523,6 +707,10 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2024-04-18",
+    "zone_final": "2024-04-18"
+   },
    "lon": 127.00535,
    "lat": 37.56496,
    "dong_cd": "11140145"
@@ -544,6 +732,15 @@
    "supply_total": 299,
    "supply_sale": 0,
    "supply_rent": 299,
+   "dates": {
+    "zone_first": "1977-06-29",
+    "zone_final": "2025-02-27",
+    "union": "2022-06-22",
+    "review": "2025-05-15",
+    "permit_first": "2022-06-22",
+    "permit_final": "2025-11-21",
+    "disposal_first": "2026-05-27"
+   },
    "lon": 126.97764,
    "lat": 37.55814,
    "dong_cd": "11140112"
@@ -565,6 +762,10 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2025-05-29",
+    "zone_final": "2025-05-29"
+   },
    "lon": 126.9761,
    "lat": 37.55697,
    "dong_cd": "11140118"
@@ -586,6 +787,18 @@
    "supply_total": 299,
    "supply_sale": 205,
    "supply_rent": 94,
+   "dates": {
+    "zone_first": "1979-09-21",
+    "zone_final": "2023-12-28",
+    "committee": "2025-10-01",
+    "union": "2022-08-24",
+    "review": "2024-04-18",
+    "permit_first": "2022-08-24",
+    "permit_final": "2024-11-15",
+    "disposal_first": "2023-08-30",
+    "disposal_final": "2025-12-10",
+    "start": "2026-03-26"
+   },
    "lon": 126.96543,
    "lat": 37.55955,
    "dong_cd": "11140171"
@@ -607,6 +820,20 @@
    "supply_total": 102,
    "supply_sale": 63,
    "supply_rent": 39,
+   "dates": {
+    "zone_first": "1979-09-21",
+    "zone_final": "2025-12-11",
+    "committee": "2025-10-01",
+    "union": "2022-07-22",
+    "review": "2022-03-16",
+    "permit_first": "2022-07-22",
+    "permit_final": "2023-11-03",
+    "disposal_first": "2023-06-20",
+    "disposal_final": "2023-06-20",
+    "move_start": "2020-07-01",
+    "move_end": "2022-10-01",
+    "start": "2024-01-12"
+   },
    "lon": 126.97138,
    "lat": 37.56254,
    "dong_cd": "11140168"
@@ -628,6 +855,20 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "1983-09-30",
+    "zone_final": "2025-04-02",
+    "committee": "2025-10-01",
+    "union": "2024-06-03",
+    "review": "2024-03-04",
+    "permit_first": "2024-06-03",
+    "permit_final": "2025-04-30",
+    "disposal_first": "2025-02-12",
+    "disposal_final": "2025-02-12",
+    "move_start": "2024-07-01",
+    "move_end": "2024-12-21",
+    "start": "2025-07-30"
+   },
    "lon": 126.9852,
    "lat": 37.5664,
    "dong_cd": "11140105"
@@ -649,6 +890,15 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "1983-09-30",
+    "zone_final": "2020-11-26",
+    "union": "2023-09-20",
+    "review": "2023-01-18",
+    "permit_first": "2023-09-20",
+    "permit_final": "2023-09-20",
+    "disposal_first": "2025-07-23"
+   },
    "lon": 126.98652,
    "lat": 37.56586,
    "dong_cd": "11140105"
@@ -670,6 +920,11 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "1973-09-06",
+    "zone_final": "2022-08-25",
+    "review": "2023-03-07"
+   },
    "lon": 126.98121,
    "lat": 37.56793,
    "dong_cd": "11140102"
@@ -691,6 +946,15 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "1973-09-06",
+    "zone_final": "2024-08-07",
+    "union": "2024-11-20",
+    "review": "2024-03-26",
+    "permit_first": "2024-11-20",
+    "permit_final": "2024-11-20",
+    "disposal_first": "2025-09-17"
+   },
    "lon": 126.98103,
    "lat": 37.566,
    "dong_cd": "11140104"
@@ -712,6 +976,19 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "1973-09-06",
+    "zone_final": "2023-09-21",
+    "union": "2024-06-19",
+    "review": "2024-01-23",
+    "permit_first": "2024-06-19",
+    "permit_final": "2024-06-19",
+    "disposal_first": "2024-11-22",
+    "disposal_final": "2024-11-22",
+    "move_start": "2024-11-22",
+    "move_end": "2024-12-31",
+    "start": "2025-08-25"
+   },
    "lon": 126.98008,
    "lat": 37.56639,
    "dong_cd": "11140104"
@@ -733,6 +1010,11 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2017-08-24",
+    "zone_final": "2025-03-20",
+    "review": "2025-12-04"
+   },
    "lon": 126.97279,
    "lat": 37.55912,
    "dong_cd": "11140119"
@@ -754,6 +1036,14 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2017-08-24",
+    "zone_final": "2024-08-07",
+    "review": "2024-09-13",
+    "permit_first": "2025-06-25",
+    "permit_final": "2025-06-25",
+    "disposal_first": "2026-02-04"
+   },
    "lon": 126.97541,
    "lat": 37.55529,
    "dong_cd": "11140118"
@@ -775,6 +1065,20 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "1973-09-06",
+    "zone_final": "2024-06-20",
+    "committee": "2025-10-01",
+    "union": "2022-07-27",
+    "review": "2024-09-13",
+    "permit_first": "2022-07-27",
+    "permit_final": "2022-07-16",
+    "disposal_first": "2022-12-28",
+    "disposal_final": "2022-12-28",
+    "move_start": "2021-03-01",
+    "move_end": "2022-06-01",
+    "start": "2025-11-07"
+   },
    "lon": 126.96997,
    "lat": 37.56311,
    "dong_cd": "11140168"
@@ -796,6 +1100,20 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "1973-09-06",
+    "zone_final": "2021-12-30",
+    "committee": "2025-10-01",
+    "union": "2022-09-21",
+    "review": "2024-08-20",
+    "permit_first": "2022-09-21",
+    "permit_final": "2024-11-15",
+    "disposal_first": "2024-03-20",
+    "disposal_final": "2024-03-20",
+    "move_start": "2020-07-01",
+    "move_end": "2022-04-01",
+    "start": "2025-01-15"
+   },
    "lon": 126.97443,
    "lat": 37.56304,
    "dong_cd": "11140166"
@@ -817,6 +1135,20 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "1973-09-06",
+    "zone_final": "2023-09-14",
+    "committee": "2025-10-01",
+    "union": "2023-02-08",
+    "review": "2024-04-18",
+    "permit_first": "2023-02-08",
+    "permit_final": "2024-11-15",
+    "disposal_first": "2025-03-12",
+    "disposal_final": "2025-03-12",
+    "move_start": "2024-08-01",
+    "move_end": "2024-11-10",
+    "start": "2025-03-31"
+   },
    "lon": 126.97319,
    "lat": 37.56354,
    "dong_cd": "11140166"
@@ -838,6 +1170,20 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2009-03-19",
+    "zone_final": "2023-12-07",
+    "committee": "2025-10-01",
+    "union": "2017-04-26",
+    "review": "2024-03-26",
+    "permit_first": "2017-04-26",
+    "permit_final": "2025-02-12",
+    "disposal_first": "2021-07-07",
+    "disposal_final": "2025-06-25",
+    "move_start": "2022-06-20",
+    "move_end": "2023-12-31",
+    "start": "2025-03-20"
+   },
    "lon": 126.99248,
    "lat": 37.56811,
    "dong_cd": "11140156"
@@ -859,6 +1205,14 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2009-03-19",
+    "zone_final": "2023-12-07",
+    "union": "2021-11-17",
+    "review": "2024-03-26",
+    "permit_first": "2021-11-17",
+    "permit_final": "2025-06-18"
+   },
    "lon": 126.99271,
    "lat": 37.5668,
    "dong_cd": "11140155"
@@ -880,6 +1234,18 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2009-03-19",
+    "zone_final": "2023-10-26",
+    "union": "2020-09-16",
+    "review": "2024-02-13",
+    "permit_first": "2020-09-16",
+    "permit_final": "2024-06-19",
+    "disposal_first": "2024-12-13",
+    "disposal_final": "2024-12-13",
+    "move_start": "2025-03-01",
+    "move_end": "2025-08-31"
+   },
    "lon": 126.996,
    "lat": 37.56771,
    "dong_cd": "11140157"
@@ -901,6 +1267,11 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2006-10-26",
+    "zone_final": "2025-07-24",
+    "committee": "2025-10-01"
+   },
    "lon": 126.9943,
    "lat": 37.56469,
    "dong_cd": "11140160"
@@ -922,6 +1293,20 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2009-03-19",
+    "zone_final": "2025-04-24",
+    "committee": "2025-10-01",
+    "union": "2017-11-17",
+    "review": "2024-03-26",
+    "permit_first": "2017-11-17",
+    "permit_final": "2025-06-25",
+    "disposal_first": "2020-10-21",
+    "disposal_final": "2021-05-20",
+    "move_start": "2020-12-01",
+    "move_end": "2021-05-25",
+    "start": "2021-07-02"
+   },
    "lon": 126.99783,
    "lat": 37.56643,
    "dong_cd": "11140150"
@@ -943,6 +1328,14 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2009-03-19",
+    "zone_final": "2024-01-25",
+    "union": "2022-09-23",
+    "review": "2021-09-15",
+    "permit_first": "2022-09-23",
+    "permit_final": "2022-09-23"
+   },
    "lon": 126.99574,
    "lat": 37.56227,
    "dong_cd": "11140132"
@@ -964,6 +1357,19 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2010-08-26",
+    "zone_final": "2025-02-19",
+    "union": "2020-11-18",
+    "review": "2024-10-31",
+    "permit_first": "2020-11-18",
+    "permit_final": "2025-04-25",
+    "disposal_first": "2022-06-29",
+    "disposal_final": "2023-11-01",
+    "move_start": "2022-06-01",
+    "move_end": "2024-06-01",
+    "start": "2024-07-05"
+   },
    "lon": 126.99322,
    "lat": 37.56781,
    "dong_cd": "11140156"
@@ -985,6 +1391,11 @@
    "supply_total": 1423,
    "supply_sale": 1107,
    "supply_rent": 316,
+   "dates": {
+    "zone_first": "2023-06-22",
+    "zone_final": "2023-06-22",
+    "union": "2023-12-27"
+   },
    "lon": 127.01408,
    "lat": 37.5543,
    "dong_cd": "11140162"
@@ -1006,6 +1417,19 @@
    "supply_total": 1159,
    "supply_sale": 983,
    "supply_rent": 176,
+   "dates": {
+    "zone_first": "2007-05-25",
+    "zone_final": "2023-06-07",
+    "committee": "2004-12-30",
+    "union": "2016-12-12",
+    "review": "2017-12-19",
+    "permit_first": "2018-12-05",
+    "permit_final": "2026-03-04",
+    "disposal_first": "2024-05-31",
+    "disposal_final": "2024-05-31",
+    "move_start": "2024-11-01",
+    "move_end": "2025-12-31"
+   },
    "lon": 127.01572,
    "lat": 37.5579,
    "dong_cd": "11140162"
@@ -1027,6 +1451,13 @@
    "supply_total": 504,
    "supply_sale": 432,
    "supply_rent": 72,
+   "dates": {
+    "zone_first": "2010-11-04",
+    "zone_final": "2022-11-09",
+    "committee": "2005-01-24",
+    "union": "2018-04-20",
+    "review": "2020-11-18"
+   },
    "lon": 127.01107,
    "lat": 37.5598,
    "dong_cd": "11140162"
@@ -1048,6 +1479,17 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "1978-09-26",
+    "zone_final": "2024-08-29",
+    "union": "2023-03-22",
+    "review": "2025-01-16",
+    "permit_first": "2023-03-22",
+    "permit_final": "2025-06-30",
+    "disposal_first": "2025-10-22",
+    "move_start": "2025-11-13",
+    "start": "2026-05-27"
+   },
    "lon": 126.97581,
    "lat": 37.55615,
    "dong_cd": "11140118"
@@ -1069,6 +1511,18 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "1978-09-26",
+    "zone_final": "2024-12-18",
+    "union": "2024-12-24",
+    "review": "2024-07-16",
+    "permit_first": "2024-12-24",
+    "permit_final": "2024-12-24",
+    "disposal_first": "2025-03-19",
+    "disposal_final": "2025-03-19",
+    "move_start": "2025-02-03",
+    "move_end": "2025-04-11"
+   },
    "lon": 126.97469,
    "lat": 37.55661,
    "dong_cd": "11140118"
@@ -1090,6 +1544,15 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "1978-09-26",
+    "zone_final": "2025-04-23",
+    "union": "2025-04-30",
+    "review": "2024-12-23",
+    "permit_first": "2025-04-30",
+    "permit_final": "2025-04-30",
+    "disposal_first": "2025-10-24"
+   },
    "lon": 126.97387,
    "lat": 37.55595,
    "dong_cd": "11140118"
@@ -1111,6 +1574,10 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "1977-06-29",
+    "zone_final": "2024-12-05"
+   },
    "lon": 126.98427,
    "lat": 37.56809,
    "dong_cd": "11140107"
@@ -1132,6 +1599,20 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2016-10-06",
+    "zone_final": "2023-07-20",
+    "committee": "2025-10-01",
+    "union": "2023-09-27",
+    "review": "2023-07-11",
+    "permit_first": "2023-09-27",
+    "permit_final": "2025-10-01",
+    "disposal_first": "2024-03-11",
+    "disposal_final": "2024-03-11",
+    "move_start": "2023-03-01",
+    "move_end": "2024-02-01",
+    "start": "2025-08-22"
+   },
    "lon": 126.98911,
    "lat": 37.56776,
    "dong_cd": "11140110"
@@ -1153,6 +1634,18 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2016-10-06",
+    "zone_final": "2024-09-25",
+    "committee": "2025-10-01",
+    "union": "2024-02-28",
+    "review": "2023-11-13",
+    "permit_first": "2024-02-28",
+    "permit_final": "2024-02-28",
+    "disposal_first": "2024-09-27",
+    "disposal_final": "2024-09-27",
+    "start": "2026-03-20"
+   },
    "lon": 126.99229,
    "lat": 37.5658,
    "dong_cd": "11140155"
@@ -1174,6 +1667,20 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2016-10-06",
+    "zone_final": "2021-01-28",
+    "committee": "2025-10-01",
+    "union": "2021-09-01",
+    "review": "2021-04-28",
+    "permit_first": "2021-09-01",
+    "permit_final": "2025-01-02",
+    "disposal_first": "2022-06-15",
+    "disposal_final": "2022-06-15",
+    "move_start": "2022-11-30",
+    "move_end": "2023-06-30",
+    "start": "2023-09-27"
+   },
    "lon": 126.99186,
    "lat": 37.56659,
    "dong_cd": "11140155"
@@ -1195,6 +1702,11 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2016-10-06",
+    "committee": "2025-10-01",
+    "review": "2025-12-15"
+   },
    "lon": 126.99137,
    "lat": 37.56619,
    "dong_cd": "11140155"
@@ -1216,6 +1728,20 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2016-10-06",
+    "zone_final": "2020-11-26",
+    "committee": "2025-10-01",
+    "union": "2021-06-16",
+    "review": "2020-12-16",
+    "permit_first": "2021-03-03",
+    "permit_final": "2021-06-16",
+    "disposal_first": "2022-04-06",
+    "disposal_final": "2022-04-06",
+    "move_start": "2022-05-01",
+    "move_end": "2022-12-31",
+    "start": "2023-04-06"
+   },
    "lon": 126.98982,
    "lat": 37.56747,
    "dong_cd": "11140110"
@@ -1237,6 +1763,20 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2016-10-06",
+    "zone_final": "2024-08-16",
+    "committee": "2025-10-01",
+    "union": "2022-12-21",
+    "review": "2024-10-11",
+    "permit_first": "2022-12-21",
+    "permit_final": "2025-02-12",
+    "disposal_first": "2023-09-13",
+    "disposal_final": "2025-03-26",
+    "move_start": "2023-10-01",
+    "move_end": "2023-12-31",
+    "start": "2025-04-15"
+   },
    "lon": 126.99253,
    "lat": 37.56631,
    "dong_cd": "11140155"
@@ -1258,6 +1798,11 @@
    "supply_total": 791,
    "supply_sale": 600,
    "supply_rent": 191,
+   "dates": {
+    "zone_first": "2023-09-14",
+    "zone_final": "2023-09-14",
+    "union": "2024-12-19"
+   },
    "lon": 126.96717,
    "lat": 37.55884,
    "dong_cd": "11140171"
@@ -1279,6 +1824,15 @@
    "supply_total": 1441,
    "supply_sale": 1303,
    "supply_rent": 138,
+   "dates": {
+    "zone_first": "2018-03-15",
+    "zone_final": "2023-09-07",
+    "committee": "2003-12-26",
+    "union": "2017-06-05",
+    "review": "2019-09-10",
+    "permit_first": "2021-09-24",
+    "disposal_first": "2022-12-02"
+   },
    "lon": 126.9696,
    "lat": 37.52059,
    "dong_cd": "11170129"
@@ -1300,6 +1854,9 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "committee": "2007-04-23"
+   },
    "lon": 126.98066,
    "lat": 37.54991,
    "dong_cd": "11170101"
@@ -1321,6 +1878,13 @@
    "supply_total": 329,
    "supply_sale": 277,
    "supply_rent": 52,
+   "dates": {
+    "zone_first": "2018-03-15",
+    "zone_final": "2023-04-28",
+    "union": "2003-05-10",
+    "review": "2019-03-12",
+    "permit_first": "2020-06-05"
+   },
    "lon": 126.96416,
    "lat": 37.5192,
    "dong_cd": "11170129"
@@ -1342,6 +1906,12 @@
    "supply_total": 318,
    "supply_sale": 260,
    "supply_rent": 58,
+   "dates": {
+    "zone_first": "2023-09-07",
+    "zone_final": "2024-11-14",
+    "committee": "2006-05-23",
+    "union": "2008-12-09"
+   },
    "lon": 126.96693,
    "lat": 37.51412,
    "dong_cd": "11170129"
@@ -1363,6 +1933,10 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2026-06-18",
+    "committee": "2009-12-30"
+   },
    "lon": 126.99255,
    "lat": 37.53853,
    "dong_cd": "11170130"
@@ -1384,6 +1958,9 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "committee": "2007-02-23"
+   },
    "lon": 126.96845,
    "lat": 37.51745,
    "dong_cd": "11170129"
@@ -1405,6 +1982,11 @@
    "supply_total": 1903,
    "supply_sale": 1644,
    "supply_rent": 259,
+   "dates": {
+    "committee": "2017-10-13",
+    "union": "2021-01-07",
+    "permit_first": "2020-05-29"
+   },
    "lon": 126.99133,
    "lat": 37.51863,
    "dong_cd": "11170133"
@@ -1426,6 +2008,10 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_final": "2016-01-12",
+    "committee": "2005-07-12"
+   },
    "lon": 126.97184,
    "lat": 37.51479,
    "dong_cd": "11170129"
@@ -1447,6 +2033,11 @@
    "supply_total": 209,
    "supply_sale": 185,
    "supply_rent": 24,
+   "dates": {
+    "zone_final": "1976-08-21",
+    "committee": "1993-04-12",
+    "union": "1993-04-12"
+   },
    "lon": 126.96099,
    "lat": 37.51667,
    "dong_cd": "11170129"
@@ -1468,6 +2059,12 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "1978-11-30",
+    "zone_final": "2025-02-27",
+    "permit_first": "1985-12-26",
+    "disposal_first": "2020-09-25"
+   },
    "lon": 126.9725,
    "lat": 37.55207,
    "dong_cd": "11170107"
@@ -1489,6 +2086,11 @@
    "supply_total": 324,
    "supply_sale": 295,
    "supply_rent": 29,
+   "dates": {
+    "zone_first": "2015-07-01",
+    "zone_final": "2023-01-20",
+    "permit_first": "2021-12-31"
+   },
    "lon": 126.96974,
    "lat": 37.53157,
    "dong_cd": "11170125"
@@ -1510,6 +2112,11 @@
    "supply_total": 340,
    "supply_sale": 314,
    "supply_rent": 26,
+   "dates": {
+    "zone_first": "2015-07-01",
+    "zone_final": "2023-11-10",
+    "permit_first": "2020-12-10"
+   },
    "lon": 126.96727,
    "lat": 37.53258,
    "dong_cd": "11170125"
@@ -1531,6 +2138,12 @@
    "supply_total": 777,
    "supply_sale": 678,
    "supply_rent": 99,
+   "dates": {
+    "zone_first": "2018-04-05",
+    "zone_final": "2018-04-05",
+    "committee": "2018-11-21",
+    "union": "2021-08-30"
+   },
    "lon": 126.96037,
    "lat": 37.52902,
    "dong_cd": "11170128"
@@ -1552,6 +2165,10 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2006-01-19",
+    "committee": "2018-07-13"
+   },
    "lon": 126.96365,
    "lat": 37.52769,
    "dong_cd": "11170128"
@@ -1573,6 +2190,10 @@
    "supply_total": 128,
    "supply_sale": 128,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2018-04-05",
+    "union": "2022-08-10"
+   },
    "lon": 126.96249,
    "lat": 37.52514,
    "dong_cd": "11170128"
@@ -1594,6 +2215,11 @@
    "supply_total": 565,
    "supply_sale": 456,
    "supply_rent": 109,
+   "dates": {
+    "zone_first": "2022-08-18",
+    "committee": "2022-10-19",
+    "union": "2023-04-14"
+   },
    "lon": 126.97237,
    "lat": 37.54534,
    "dong_cd": "11170104"
@@ -1615,6 +2241,17 @@
    "supply_total": 1279,
    "supply_sale": 1134,
    "supply_rent": 145,
+   "dates": {
+    "zone_first": "2017-09-07",
+    "zone_final": "2017-09-07",
+    "committee": "2019-02-12",
+    "union": "2020-12-01",
+    "review": "2022-12-20",
+    "permit_first": "2023-10-12",
+    "disposal_first": "2025-09-29",
+    "move_start": "2026-01-08",
+    "move_end": "2026-05-07"
+   },
    "lon": 127.05956,
    "lat": 37.48249,
    "dong_cd": "11680103"
@@ -1636,6 +2273,10 @@
    "supply_total": 2691,
    "supply_sale": 2103,
    "supply_rent": 588,
+   "dates": {
+    "zone_first": "2025-04-10",
+    "committee": "2025-11-28"
+   },
    "lon": 126.96686,
    "lat": 37.55218,
    "dong_cd": "11170108"
@@ -1657,6 +2298,11 @@
    "supply_total": 697,
    "supply_sale": 581,
    "supply_rent": 116,
+   "dates": {
+    "zone_first": "2022-07-14",
+    "committee": "2005-08-12",
+    "union": "2023-02-17"
+   },
    "lon": 126.96626,
    "lat": 37.54602,
    "dong_cd": "11170110"
@@ -1678,6 +2324,10 @@
    "supply_total": 1905,
    "supply_sale": 1498,
    "supply_rent": 407,
+   "dates": {
+    "zone_first": "2024-10-31",
+    "union": "2026-06-23"
+   },
    "lon": 126.96745,
    "lat": 37.5488,
    "dong_cd": "11170109"
@@ -1699,6 +2349,13 @@
    "supply_total": 406,
    "supply_sale": 362,
    "supply_rent": 44,
+   "dates": {
+    "zone_first": "2011-10-13",
+    "zone_final": "2011-10-13",
+    "committee": "2012-05-10",
+    "union": "2012-10-18",
+    "review": "2013-10-15"
+   },
    "lon": 126.97384,
    "lat": 37.53605,
    "dong_cd": "11170124"
@@ -1720,6 +2377,9 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2026-05-15"
+   },
    "lon": 126.97204,
    "lat": 37.53678,
    "dong_cd": "11170124"
@@ -1741,6 +2401,17 @@
    "supply_total": 1537,
    "supply_sale": 1299,
    "supply_rent": 238,
+   "dates": {
+    "zone_first": "2009-10-01",
+    "zone_final": "2009-10-01",
+    "committee": "2010-06-28",
+    "union": "2012-06-01",
+    "review": "2020-08-11",
+    "permit_first": "2021-11-26",
+    "disposal_first": "2025-07-25",
+    "move_start": "2026-01-23",
+    "move_end": "2026-07-31"
+   },
    "lon": 127.00231,
    "lat": 37.52688,
    "dong_cd": "11170136"
@@ -1762,6 +2433,19 @@
    "supply_total": 5970,
    "supply_sale": 4950,
    "supply_rent": 1020,
+   "dates": {
+    "zone_first": "2009-10-01",
+    "zone_final": "2009-10-01",
+    "committee": "2010-08-01",
+    "union": "2012-09-04",
+    "review": "2017-10-24",
+    "permit_first": "2019-03-29",
+    "permit_final": "2024-09-13",
+    "disposal_first": "2023-06-23",
+    "disposal_final": "2023-09-15",
+    "move_start": "2023-10-30",
+    "move_end": "2025-07-01"
+   },
    "lon": 127.00519,
    "lat": 37.53754,
    "dong_cd": "11170131"
@@ -1783,6 +2467,14 @@
    "supply_total": 2331,
    "supply_sale": 1981,
    "supply_rent": 350,
+   "dates": {
+    "zone_first": "2009-10-01",
+    "zone_final": "2009-10-01",
+    "committee": "2010-09-29",
+    "union": "2015-01-06",
+    "review": "2024-05-28",
+    "permit_first": "2025-11-14"
+   },
    "lon": 126.9992,
    "lat": 37.52815,
    "dong_cd": "11170136"
@@ -1804,6 +2496,14 @@
    "supply_total": 2592,
    "supply_sale": 2202,
    "supply_rent": 390,
+   "dates": {
+    "zone_first": "2009-10-01",
+    "zone_final": "2009-10-01",
+    "committee": "2010-06-15",
+    "union": "2012-08-22",
+    "review": "2024-04-09",
+    "permit_first": "2026-04-30"
+   },
    "lon": 126.99518,
    "lat": 37.52447,
    "dong_cd": "11170132"
@@ -1825,6 +2525,12 @@
    "supply_total": 3014,
    "supply_sale": 2475,
    "supply_rent": 539,
+   "dates": {
+    "zone_first": "2009-04-23",
+    "zone_final": "2025-03-27",
+    "committee": "2009-10-27",
+    "union": "2017-07-18"
+   },
    "lon": 127.03995,
    "lat": 37.54556,
    "dong_cd": "11200114"
@@ -1846,6 +2552,12 @@
    "supply_total": 2609,
    "supply_sale": 2114,
    "supply_rent": 495,
+   "dates": {
+    "zone_first": "2009-04-23",
+    "zone_final": "2025-03-27",
+    "committee": "2009-10-27",
+    "union": "2020-03-06"
+   },
    "lon": 127.05854,
    "lat": 37.54087,
    "dong_cd": "11200115"
@@ -1867,6 +2579,12 @@
    "supply_total": 2213,
    "supply_sale": 1772,
    "supply_rent": 441,
+   "dates": {
+    "zone_first": "2009-04-23",
+    "zone_final": "2025-03-27",
+    "committee": "2009-10-27",
+    "union": "2019-02-27"
+   },
    "lon": 127.05402,
    "lat": 37.54272,
    "dong_cd": "11200115"
@@ -1888,6 +2606,13 @@
    "supply_total": 1439,
    "supply_sale": 1172,
    "supply_rent": 267,
+   "dates": {
+    "zone_first": "2009-04-23",
+    "zone_final": "2025-03-27",
+    "committee": "2009-10-22",
+    "union": "2016-07-25",
+    "review": "2026-05-21"
+   },
    "lon": 127.05694,
    "lat": 37.53736,
    "dong_cd": "11200115"
@@ -1909,6 +2634,18 @@
    "supply_total": 595,
    "supply_sale": 475,
    "supply_rent": 120,
+   "dates": {
+    "zone_first": "2007-07-12",
+    "zone_final": "2007-07-12",
+    "committee": "2005-09-30",
+    "union": "2008-04-21",
+    "review": "2008-02-25",
+    "permit_first": "2009-12-17",
+    "permit_final": "2024-01-04",
+    "disposal_first": "2024-04-11",
+    "move_start": "2024-08-29",
+    "move_end": "2025-08-30"
+   },
    "lon": 127.02124,
    "lat": 37.55293,
    "dong_cd": "11200110"
@@ -1930,6 +2667,16 @@
    "supply_total": 525,
    "supply_sale": 525,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2011-10-27",
+    "zone_final": "2023-03-23",
+    "committee": "2006-08-29",
+    "union": "2016-04-22",
+    "review": "2021-07-27",
+    "permit_first": "2023-04-20",
+    "permit_final": "2023-04-20",
+    "disposal_first": "2026-04-09"
+   },
    "lon": 127.03395,
    "lat": 37.55093,
    "dong_cd": "11200108"
@@ -1951,6 +2698,15 @@
    "supply_total": 790,
    "supply_sale": 787,
    "supply_rent": 3,
+   "dates": {
+    "zone_first": "2017-02-16",
+    "zone_final": "2017-02-16",
+    "committee": "2003-12-26",
+    "union": "2018-05-18",
+    "review": "2019-05-28",
+    "permit_first": "2020-05-21",
+    "permit_final": "2020-05-21"
+   },
    "lon": 127.02066,
    "lat": 37.54078,
    "dong_cd": "11200113"
@@ -1972,6 +2728,20 @@
    "supply_total": 287,
    "supply_sale": 260,
    "supply_rent": 27,
+   "dates": {
+    "zone_first": "2016-09-08",
+    "zone_final": "2021-01-07",
+    "committee": "2004-01-26",
+    "union": "2019-03-14",
+    "review": "2020-08-04",
+    "permit_first": "2021-07-22",
+    "permit_final": "2024-03-07",
+    "disposal_first": "2022-09-29",
+    "disposal_final": "2024-11-28",
+    "move_start": "2023-01-20",
+    "move_end": "2023-05-30",
+    "start": "2024-10-23"
+   },
    "lon": 127.04322,
    "lat": 37.53958,
    "dong_cd": "11200114"
@@ -1993,6 +2763,13 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2018-01-11",
+    "zone_final": "2018-01-11",
+    "committee": "2018-05-15",
+    "union": "2020-03-23",
+    "review": "2023-02-14"
+   },
    "lon": 127.05839,
    "lat": 37.56149,
    "dong_cd": "11200122"
@@ -2014,6 +2791,13 @@
    "supply_total": 322,
    "supply_sale": 272,
    "supply_rent": 50,
+   "dates": {
+    "zone_first": "2008-06-05",
+    "zone_final": "2022-10-20",
+    "committee": "2004-01-15",
+    "union": "2020-08-06",
+    "review": "2021-03-09"
+   },
    "lon": 127.045,
    "lat": 37.5435,
    "dong_cd": "11200114"
@@ -2035,6 +2819,11 @@
    "supply_total": 1219,
    "supply_sale": 999,
    "supply_rent": 220,
+   "dates": {
+    "zone_first": "2023-09-07",
+    "zone_final": "2023-09-07",
+    "union": "2024-10-18"
+   },
    "lon": 127.01964,
    "lat": 37.54979,
    "dong_cd": "11200111"
@@ -2056,6 +2845,10 @@
    "supply_total": 262,
    "supply_sale": 222,
    "supply_rent": 40,
+   "dates": {
+    "zone_first": "2025-08-28",
+    "committee": "2026-03-19"
+   },
    "lon": 127.0386,
    "lat": 37.5689,
    "dong_cd": "11200105"
@@ -2077,6 +2870,12 @@
    "supply_total": 996,
    "supply_sale": 915,
    "supply_rent": 81,
+   "dates": {
+    "zone_first": "2022-06-23",
+    "zone_final": "2022-06-23",
+    "committee": "2023-02-20",
+    "union": "2023-12-22"
+   },
    "lon": 127.04238,
    "lat": 37.56736,
    "dong_cd": "11200105"
@@ -2098,6 +2897,9 @@
    "supply_total": 526,
    "supply_sale": 452,
    "supply_rent": 74,
+   "dates": {
+    "zone_first": "2026-06-25"
+   },
    "lon": 127.04761,
    "lat": 37.5589,
    "dong_cd": "11200106"
@@ -2119,6 +2921,11 @@
    "supply_total": 631,
    "supply_sale": 477,
    "supply_rent": 154,
+   "dates": {
+    "zone_first": "2024-02-15",
+    "zone_final": "2024-02-15",
+    "committee": "2024-03-25"
+   },
    "lon": 127.03595,
    "lat": 37.55767,
    "dong_cd": "11200107"
@@ -2140,6 +2947,9 @@
    "supply_total": 2049,
    "supply_sale": 1670,
    "supply_rent": 379,
+   "dates": {
+    "zone_first": "2026-04-30"
+   },
    "lon": 127.10473,
    "lat": 37.54784,
    "dong_cd": "11215104"
@@ -2161,6 +2971,11 @@
    "supply_total": 339,
    "supply_sale": 322,
    "supply_rent": 17,
+   "dates": {
+    "zone_first": "2022-06-02",
+    "zone_final": "2022-06-02",
+    "union": "2026-04-17"
+   },
    "lon": 127.08464,
    "lat": 37.56653,
    "dong_cd": "11215101"
@@ -2182,6 +2997,9 @@
    "supply_total": 2999,
    "supply_sale": 2447,
    "supply_rent": 552,
+   "dates": {
+    "zone_first": "2025-07-03"
+   },
    "lon": 127.07849,
    "lat": 37.53579,
    "dong_cd": "11215105"
@@ -2203,6 +3021,10 @@
    "supply_total": 925,
    "supply_sale": 616,
    "supply_rent": 309,
+   "dates": {
+    "zone_first": "2018-01-18",
+    "zone_final": "2026-02-26"
+   },
    "lon": 127.07141,
    "lat": 37.53398,
    "dong_cd": "11215105"
@@ -2224,6 +3046,12 @@
    "supply_total": 917,
    "supply_sale": 874,
    "supply_rent": 43,
+   "dates": {
+    "zone_first": "2018-08-30",
+    "zone_final": "2025-07-17",
+    "committee": "2008-02-05",
+    "union": "2021-10-03"
+   },
    "lon": 127.077,
    "lat": 37.5317,
    "dong_cd": "11215105"
@@ -2245,6 +3073,10 @@
    "supply_total": 859,
    "supply_sale": 652,
    "supply_rent": 207,
+   "dates": {
+    "zone_first": "2024-05-30",
+    "committee": "2025-04-07"
+   },
    "lon": 127.07502,
    "lat": 37.52737,
    "dong_cd": "11215105"
@@ -2266,6 +3098,13 @@
    "supply_total": 348,
    "supply_sale": 308,
    "supply_rent": 40,
+   "dates": {
+    "zone_first": "2014-11-13",
+    "zone_final": "2026-06-16",
+    "committee": "2005-09-01",
+    "union": "2022-07-19",
+    "review": "2026-02-05"
+   },
    "lon": 127.09206,
    "lat": 37.56351,
    "dong_cd": "11215101"
@@ -2287,6 +3126,18 @@
    "supply_total": 3488,
    "supply_sale": 2778,
    "supply_rent": 710,
+   "dates": {
+    "zone_first": "2008-01-07",
+    "zone_final": "2026-02-26",
+    "committee": "2004-06-23",
+    "union": "2017-03-16",
+    "review": "2021-10-26",
+    "permit_first": "2023-02-14",
+    "permit_final": "2026-04-09",
+    "disposal_first": "2024-04-01",
+    "move_start": "2024-11-25",
+    "move_end": "2026-06-30"
+   },
    "lon": 127.06504,
    "lat": 37.59951,
    "dong_cd": "11230110"
@@ -2308,6 +3159,13 @@
    "supply_total": 1728,
    "supply_sale": 1404,
    "supply_rent": 324,
+   "dates": {
+    "zone_first": "2008-07-10",
+    "zone_final": "2025-06-05",
+    "committee": "2005-09-27",
+    "union": "2021-12-08",
+    "review": "2026-01-15"
+   },
    "lon": 127.05725,
    "lat": 37.57977,
    "dong_cd": "11230104"
@@ -2329,6 +3187,16 @@
    "supply_total": 468,
    "supply_sale": 400,
    "supply_rent": 68,
+   "dates": {
+    "zone_first": "2022-04-07",
+    "committee": "2017-03-23",
+    "union": "2018-02-21",
+    "review": "2023-05-11",
+    "permit_first": "2023-11-02",
+    "disposal_first": "2025-09-17",
+    "move_start": "2026-02-01",
+    "move_end": "2026-05-20"
+   },
    "lon": 127.00937,
    "lat": 37.51263,
    "dong_cd": "11650106"
@@ -2350,6 +3218,12 @@
    "supply_total": 545,
    "supply_sale": 415,
    "supply_rent": 130,
+   "dates": {
+    "zone_first": "2009-06-25",
+    "zone_final": "2009-06-25",
+    "committee": "2007-01-31",
+    "union": "2022-01-14"
+   },
    "lon": 127.05607,
    "lat": 37.57717,
    "dong_cd": "11230104"
@@ -2371,6 +3245,10 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2007-05-17",
+    "zone_final": "2007-05-17"
+   },
    "lon": 127.03451,
    "lat": 37.57413,
    "dong_cd": "11230102"
@@ -2392,6 +3270,15 @@
    "supply_total": 243,
    "supply_sale": 211,
    "supply_rent": 32,
+   "dates": {
+    "zone_first": "2007-05-17",
+    "zone_final": "2007-05-17",
+    "committee": "2019-05-07",
+    "union": "2019-10-23",
+    "review": "2022-04-26",
+    "permit_first": "2022-11-23",
+    "permit_final": "2026-02-10"
+   },
    "lon": 127.0358,
    "lat": 37.57726,
    "dong_cd": "11230102"
@@ -2413,6 +3300,13 @@
    "supply_total": 58,
    "supply_sale": 58,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2005-05-17",
+    "zone_final": "2007-05-17",
+    "union": "2024-06-07",
+    "review": "2025-03-25",
+    "permit_first": "2026-04-09"
+   },
    "lon": 127.03163,
    "lat": 37.57536,
    "dong_cd": "11230102"
@@ -2434,6 +3328,12 @@
    "supply_total": 324,
    "supply_sale": 324,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2005-05-17",
+    "zone_final": "2007-05-17",
+    "committee": "2019-11-12",
+    "union": "2026-03-19"
+   },
    "lon": 127.03689,
    "lat": 37.57445,
    "dong_cd": "11230102"
@@ -2455,6 +3355,12 @@
    "supply_total": 958,
    "supply_sale": 546,
    "supply_rent": 412,
+   "dates": {
+    "zone_first": "2005-05-17",
+    "zone_final": "2007-05-17",
+    "union": "2021-07-14",
+    "review": "2025-06-19"
+   },
    "lon": 127.03373,
    "lat": 37.57751,
    "dong_cd": "11230102"
@@ -2476,6 +3382,14 @@
    "supply_total": 1493,
    "supply_sale": 1239,
    "supply_rent": 254,
+   "dates": {
+    "zone_first": "2008-11-13",
+    "zone_final": "2022-10-06",
+    "committee": "2004-08-04",
+    "union": "2019-05-07",
+    "review": "2022-04-22",
+    "permit_first": "2024-11-07"
+   },
    "lon": 127.0466,
    "lat": 37.58883,
    "dong_cd": "11230107"
@@ -2497,6 +3411,19 @@
    "supply_total": 909,
    "supply_sale": 753,
    "supply_rent": 156,
+   "dates": {
+    "zone_first": "2005-12-29",
+    "zone_final": "2024-04-18",
+    "committee": "2006-06-20",
+    "union": "2016-05-16",
+    "review": "2017-09-26",
+    "permit_first": "2019-03-07",
+    "permit_final": "2026-03-19",
+    "disposal_first": "2022-08-25",
+    "disposal_final": "2022-08-25",
+    "move_start": "2023-06-17",
+    "move_end": "2024-07-01"
+   },
    "lon": 127.03871,
    "lat": 37.58381,
    "dong_cd": "11230103"
@@ -2518,6 +3445,18 @@
    "supply_total": 423,
    "supply_sale": 350,
    "supply_rent": 73,
+   "dates": {
+    "zone_first": "2009-02-12",
+    "zone_final": "2025-09-12",
+    "committee": "2004-08-31",
+    "union": "2017-12-27",
+    "review": "2019-07-24",
+    "permit_first": "2020-12-24",
+    "permit_final": "2023-03-08",
+    "disposal_first": "2023-11-09",
+    "move_start": "2025-06-01",
+    "move_end": "2026-07-06"
+   },
    "lon": 127.03542,
    "lat": 37.58515,
    "dong_cd": "11230103"
@@ -2539,6 +3478,18 @@
    "supply_total": 610,
    "supply_sale": 460,
    "supply_rent": 150,
+   "dates": {
+    "zone_first": "2010-11-25",
+    "zone_final": "2023-09-07",
+    "committee": "2006-01-09",
+    "union": "2018-07-11",
+    "review": "2022-04-26",
+    "permit_first": "2024-07-11",
+    "permit_final": "2025-06-18",
+    "disposal_first": "2025-09-25",
+    "move_start": "2026-02-25",
+    "move_end": "2027-03-20"
+   },
    "lon": 127.04374,
    "lat": 37.58999,
    "dong_cd": "11230107"
@@ -2560,6 +3511,17 @@
    "supply_total": 1713,
    "supply_sale": 1651,
    "supply_rent": 62,
+   "dates": {
+    "zone_first": "2017-08-17",
+    "zone_final": "2022-02-17",
+    "committee": "2018-06-11",
+    "union": "2019-08-27",
+    "review": "2022-09-27",
+    "permit_first": "2024-07-25",
+    "disposal_first": "2025-09-25",
+    "move_start": "2026-03-16",
+    "move_end": "2026-08-30"
+   },
    "lon": 126.8592,
    "lat": 37.51799,
    "dong_cd": "11470101"
@@ -2581,6 +3543,19 @@
    "supply_total": 351,
    "supply_sale": 306,
    "supply_rent": 45,
+   "dates": {
+    "zone_first": "2012-10-18",
+    "zone_final": "2018-12-27",
+    "committee": "2008-01-01",
+    "union": "2019-05-01",
+    "review": "2020-06-23",
+    "permit_first": "2021-04-01",
+    "permit_final": "2025-07-07",
+    "disposal_first": "2023-04-13",
+    "move_start": "2023-07-15",
+    "move_end": "2024-01-12",
+    "start": "2025-03-31"
+   },
    "lon": 127.03755,
    "lat": 37.58126,
    "dong_cd": "11230103"
@@ -2602,6 +3577,14 @@
    "supply_total": 618,
    "supply_sale": 478,
    "supply_rent": 140,
+   "dates": {
+    "zone_first": "2020-09-03",
+    "zone_final": "2025-01-23",
+    "committee": "2020-09-01",
+    "union": "2021-10-01",
+    "review": "2023-06-01",
+    "permit_first": "2025-04-03"
+   },
    "lon": 127.05667,
    "lat": 37.57098,
    "dong_cd": "11230105"
@@ -2623,6 +3606,17 @@
    "supply_total": 432,
    "supply_sale": 387,
    "supply_rent": 45,
+   "dates": {
+    "zone_first": "2022-03-24",
+    "zone_final": "2022-03-24",
+    "committee": "2015-09-17",
+    "union": "2021-04-20",
+    "review": "2023-09-12",
+    "permit_first": "2024-06-04",
+    "disposal_first": "2025-09-22",
+    "move_start": "2026-03-24",
+    "move_end": "2026-07-30"
+   },
    "lon": 127.00731,
    "lat": 37.51641,
    "dong_cd": "11650106"
@@ -2644,6 +3638,10 @@
    "supply_total": 609,
    "supply_sale": 391,
    "supply_rent": 218,
+   "dates": {
+    "zone_first": "2026-03-05",
+    "committee": "2026-02-25"
+   },
    "lon": 127.02439,
    "lat": 37.57578,
    "dong_cd": "11230101"
@@ -2665,6 +3663,9 @@
    "supply_total": 757,
    "supply_sale": 481,
    "supply_rent": 276,
+   "dates": {
+    "zone_first": "2026-04-16"
+   },
    "lon": 127.06365,
    "lat": 37.59645,
    "dong_cd": "11230110"
@@ -2686,6 +3687,11 @@
    "supply_total": 1265,
    "supply_sale": 899,
    "supply_rent": 366,
+   "dates": {
+    "zone_first": "2020-12-03",
+    "zone_final": "2024-06-13",
+    "union": "2024-09-12"
+   },
    "lon": 127.06109,
    "lat": 37.60112,
    "dong_cd": "11230110"
@@ -2707,6 +3713,9 @@
    "supply_total": 695,
    "supply_sale": 549,
    "supply_rent": 146,
+   "dates": {
+    "zone_first": "2026-03-26"
+   },
    "lon": 127.0327,
    "lat": 37.57325,
    "dong_cd": "11230102"
@@ -2728,6 +3737,10 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2000-02-09",
+    "committee": "2012-04-05"
+   },
    "lon": 127.03524,
    "lat": 37.57574,
    "dong_cd": "11230102"
@@ -2749,6 +3762,10 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2000-02-09",
+    "committee": "2012-04-05"
+   },
    "lon": 127.03316,
    "lat": 37.57659,
    "dong_cd": "11230102"
@@ -2770,6 +3787,9 @@
    "supply_total": 949,
    "supply_sale": 795,
    "supply_rent": 154,
+   "dates": {
+    "zone_first": "2024-08-22"
+   },
    "lon": 127.05143,
    "lat": 37.57916,
    "dong_cd": "11230104"
@@ -2791,6 +3811,12 @@
    "supply_total": 1159,
    "supply_sale": 920,
    "supply_rent": 239,
+   "dates": {
+    "zone_first": "2023-06-29",
+    "zone_final": "2023-06-29",
+    "committee": "2007-07-04",
+    "union": "2023-07-13"
+   },
    "lon": 127.05815,
    "lat": 37.58222,
    "dong_cd": "11230104"
@@ -2812,6 +3838,12 @@
    "supply_total": 1370,
    "supply_sale": 1208,
    "supply_rent": 162,
+   "dates": {
+    "zone_first": "2023-08-03",
+    "zone_final": "2023-08-03",
+    "committee": "2024-10-07",
+    "union": "2026-02-04"
+   },
    "lon": 127.04736,
    "lat": 37.59092,
    "dong_cd": "11230107"
@@ -2833,6 +3865,10 @@
    "supply_total": 843,
    "supply_sale": 680,
    "supply_rent": 163,
+   "dates": {
+    "zone_first": "2025-06-26",
+    "committee": "2026-01-13"
+   },
    "lon": 127.04559,
    "lat": 37.58662,
    "dong_cd": "11230107"
@@ -2854,6 +3890,9 @@
    "supply_total": 634,
    "supply_sale": 589,
    "supply_rent": 45,
+   "dates": {
+    "zone_first": "2023-06-22"
+   },
    "lon": 127.06457,
    "lat": 37.58826,
    "dong_cd": "11230109"
@@ -2875,6 +3914,14 @@
    "supply_total": 841,
    "supply_sale": 719,
    "supply_rent": 122,
+   "dates": {
+    "zone_first": "2009-08-13",
+    "zone_final": "2020-07-16",
+    "committee": "2009-09-08",
+    "union": "2011-12-01",
+    "review": "2023-07-25",
+    "permit_first": "2015-11-19"
+   },
    "lon": 127.08877,
    "lat": 37.59849,
    "dong_cd": "11260102"
@@ -2896,6 +3943,15 @@
    "supply_total": 999,
    "supply_sale": 802,
    "supply_rent": 197,
+   "dates": {
+    "zone_first": "2015-04-16",
+    "zone_final": "2021-07-29",
+    "review": "2022-04-12",
+    "permit_first": "2022-12-29",
+    "permit_final": "2024-11-21",
+    "disposal_first": "2024-05-23",
+    "start": "2024-12-09"
+   },
    "lon": 127.08566,
    "lat": 37.59955,
    "dong_cd": "11260102"
@@ -2917,6 +3973,17 @@
    "supply_total": 176,
    "supply_sale": 158,
    "supply_rent": 18,
+   "dates": {
+    "zone_first": "2017-11-30",
+    "zone_final": "2022-12-22",
+    "review": "2018-05-29",
+    "permit_first": "2018-12-06",
+    "permit_final": "2023-12-28",
+    "disposal_first": "2020-07-24",
+    "move_start": "2020-08-10",
+    "move_end": "2021-04-30",
+    "start": "2025-12-08"
+   },
    "lon": 127.07964,
    "lat": 37.60051,
    "dong_cd": "11260103"
@@ -2938,6 +4005,12 @@
    "supply_total": 581,
    "supply_sale": 539,
    "supply_rent": 42,
+   "dates": {
+    "zone_first": "2011-07-28",
+    "zone_final": "2025-03-20",
+    "committee": "2003-12-30",
+    "union": "2012-05-29"
+   },
    "lon": 127.10954,
    "lat": 37.5996,
    "dong_cd": "11260105"
@@ -2959,6 +4032,9 @@
    "supply_total": 959,
    "supply_sale": 792,
    "supply_rent": 167,
+   "dates": {
+    "committee": "2026-04-20"
+   },
    "lon": 127.09378,
    "lat": 37.58703,
    "dong_cd": "11260101"
@@ -2980,6 +4056,12 @@
    "supply_total": 1510,
    "supply_sale": 1217,
    "supply_rent": 293,
+   "dates": {
+    "zone_first": "2024-01-11",
+    "zone_final": "2026-03-26",
+    "committee": "2024-04-12",
+    "union": "2024-09-11"
+   },
    "lon": 127.09207,
    "lat": 37.58235,
    "dong_cd": "11260101"
@@ -3001,6 +4083,10 @@
    "supply_total": 1260,
    "supply_sale": 1003,
    "supply_rent": 257,
+   "dates": {
+    "zone_first": "2026-01-15",
+    "committee": "2025-12-05"
+   },
    "lon": 127.08981,
    "lat": 37.57739,
    "dong_cd": "11260101"
@@ -3022,6 +4108,10 @@
    "supply_total": 1057,
    "supply_sale": 792,
    "supply_rent": 265,
+   "dates": {
+    "zone_first": "2025-12-26",
+    "union": "2026-01-08"
+   },
    "lon": 127.08567,
    "lat": 37.58496,
    "dong_cd": "11260101"
@@ -3043,6 +4133,11 @@
    "supply_total": 498,
    "supply_sale": 382,
    "supply_rent": 116,
+   "dates": {
+    "zone_first": "2023-06-15",
+    "zone_final": "2023-06-15",
+    "committee": "2024-01-05"
+   },
    "lon": 127.08745,
    "lat": 37.59559,
    "dong_cd": "11260102"
@@ -3064,6 +4159,10 @@
    "supply_total": 1249,
    "supply_sale": 979,
    "supply_rent": 270,
+   "dates": {
+    "zone_first": "2025-03-27",
+    "committee": "2025-10-28"
+   },
    "lon": 127.10227,
    "lat": 37.60256,
    "dong_cd": "11260105"
@@ -3085,6 +4184,10 @@
    "supply_total": 1610,
    "supply_sale": 1196,
    "supply_rent": 414,
+   "dates": {
+    "zone_first": "2023-12-14",
+    "union": "2024-01-18"
+   },
    "lon": 127.07628,
    "lat": 37.60188,
    "dong_cd": "11260103"
@@ -3106,6 +4209,9 @@
    "supply_total": 1280,
    "supply_sale": 1037,
    "supply_rent": 243,
+   "dates": {
+    "zone_first": "2026-04-23"
+   },
    "lon": 127.08054,
    "lat": 37.60296,
    "dong_cd": "11260103"
@@ -3127,6 +4233,12 @@
    "supply_total": 219,
    "supply_sale": 213,
    "supply_rent": 6,
+   "dates": {
+    "zone_first": "2023-03-16",
+    "zone_final": "2026-06-04",
+    "union": "2023-05-11",
+    "review": "2025-12-18"
+   },
    "lon": 127.07845,
    "lat": 37.59791,
    "dong_cd": "11260103"
@@ -3148,6 +4260,13 @@
    "supply_total": 754,
    "supply_sale": 615,
    "supply_rent": 139,
+   "dates": {
+    "zone_first": "2010-04-08",
+    "zone_final": "2023-04-20",
+    "committee": "2010-06-14",
+    "union": "2019-08-19",
+    "review": "2025-09-04"
+   },
    "lon": 127.0025,
    "lat": 37.61553,
    "dong_cd": "11290133"
@@ -3169,6 +4288,18 @@
    "supply_total": 2200,
    "supply_sale": 2003,
    "supply_rent": 197,
+   "dates": {
+    "zone_first": "2009-01-02",
+    "zone_final": "2024-12-19",
+    "committee": "2006-04-07",
+    "union": "2009-08-31",
+    "review": "2017-08-01",
+    "permit_first": "2020-08-20",
+    "disposal_first": "2022-11-29",
+    "disposal_final": "2025-07-02",
+    "move_start": "2023-10-16",
+    "move_end": "2026-03-13"
+   },
    "lon": 127.04152,
    "lat": 37.60472,
    "dong_cd": "11290136"
@@ -3190,6 +4321,13 @@
    "supply_total": 405,
    "supply_sale": 295,
    "supply_rent": 110,
+   "dates": {
+    "zone_first": "2010-04-15",
+    "zone_final": "2024-11-14",
+    "committee": "2008-01-30",
+    "union": "2012-11-01",
+    "review": "2023-05-30"
+   },
    "lon": 127.02402,
    "lat": 37.6088,
    "dong_cd": "11290134"
@@ -3211,6 +4349,14 @@
    "supply_total": 878,
    "supply_sale": 670,
    "supply_rent": 208,
+   "dates": {
+    "zone_first": "2007-06-09",
+    "zone_final": "2022-01-13",
+    "committee": "2006-03-31",
+    "review": "2023-12-12",
+    "permit_first": "2012-11-19",
+    "permit_final": "2025-05-29"
+   },
    "lon": 127.02002,
    "lat": 37.61043,
    "dong_cd": "11290134"
@@ -3232,6 +4378,13 @@
    "supply_total": 2846,
    "supply_sale": 2307,
    "supply_rent": 539,
+   "dates": {
+    "zone_first": "2008-04-03",
+    "zone_final": "2024-07-25",
+    "committee": "2008-05-30",
+    "union": "2010-05-26",
+    "review": "2023-11-28"
+   },
    "lon": 127.04836,
    "lat": 37.61636,
    "dong_cd": "11290138"
@@ -3253,6 +4406,13 @@
    "supply_total": 3317,
    "supply_sale": 2560,
    "supply_rent": 757,
+   "dates": {
+    "zone_first": "2008-04-03",
+    "zone_final": "2024-09-19",
+    "committee": "2010-07-09",
+    "union": "2022-03-28",
+    "review": "2026-05-21"
+   },
    "lon": 127.05017,
    "lat": 37.61305,
    "dong_cd": "11290138"
@@ -3274,6 +4434,20 @@
    "supply_total": 1931,
    "supply_sale": 1590,
    "supply_rent": 341,
+   "dates": {
+    "zone_first": "2008-04-03",
+    "zone_final": "2024-02-29",
+    "committee": "2008-04-23",
+    "union": "2009-07-27",
+    "review": "2024-07-02",
+    "permit_first": "2013-07-01",
+    "permit_final": "2025-06-26",
+    "disposal_first": "2017-07-27",
+    "disposal_final": "2023-07-06",
+    "move_start": "2018-05-24",
+    "move_end": "2021-12-01",
+    "start": "2025-12-31"
+   },
    "lon": 127.05116,
    "lat": 37.61522,
    "dong_cd": "11290138"
@@ -3295,6 +4469,11 @@
    "supply_total": 1078,
    "supply_sale": 894,
    "supply_rent": 184,
+   "dates": {
+    "zone_first": "2008-04-03",
+    "zone_final": "2008-04-03",
+    "committee": "2004-09-10"
+   },
    "lon": 127.05191,
    "lat": 37.61727,
    "dong_cd": "11290138"
@@ -3316,6 +4495,20 @@
    "supply_total": 1637,
    "supply_sale": 1352,
    "supply_rent": 285,
+   "dates": {
+    "zone_first": "2008-04-03",
+    "zone_final": "2023-03-02",
+    "committee": "2006-08-08",
+    "union": "2010-06-24",
+    "review": "2014-03-11",
+    "permit_first": "2015-05-01",
+    "permit_final": "2023-08-11",
+    "disposal_first": "2020-07-08",
+    "disposal_final": "2024-05-03",
+    "move_start": "2020-10-19",
+    "move_end": "2021-12-30",
+    "start": "2024-03-20"
+   },
    "lon": 127.04629,
    "lat": 37.61471,
    "dong_cd": "11290138"
@@ -3337,6 +4530,17 @@
    "supply_total": 1411,
    "supply_sale": 1411,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2012-08-02",
+    "zone_final": "2012-08-02",
+    "committee": "2014-06-24",
+    "union": "2017-06-02",
+    "review": "2020-03-24",
+    "permit_first": "2021-12-29",
+    "permit_final": "2021-12-29",
+    "disposal_first": "2024-01-25",
+    "move_start": "2024-08-13"
+   },
    "lon": 126.99177,
    "lat": 37.6199,
    "dong_cd": "11290133"
@@ -3358,6 +4562,20 @@
    "supply_total": 1223,
    "supply_sale": 1015,
    "supply_rent": 208,
+   "dates": {
+    "zone_first": "2009-06-04",
+    "zone_final": "2021-10-14",
+    "committee": "2005-06-04",
+    "union": "2010-07-19",
+    "review": "2013-07-23",
+    "permit_first": "2016-07-14",
+    "permit_final": "2024-08-30",
+    "disposal_first": "2018-08-30",
+    "disposal_final": "2021-05-14",
+    "move_start": "2019-12-01",
+    "move_end": "2021-10-31",
+    "start": "2023-08-01"
+   },
    "lon": 127.01137,
    "lat": 37.58392,
    "dong_cd": "11290112"
@@ -3379,6 +4597,13 @@
    "supply_total": 615,
    "supply_sale": 453,
    "supply_rent": 162,
+   "dates": {
+    "zone_first": "2002-04-23",
+    "zone_final": "2011-11-10",
+    "committee": "2006-03-22",
+    "union": "2008-03-17",
+    "review": "2026-02-05"
+   },
    "lon": 127.0083,
    "lat": 37.58876,
    "dong_cd": "11290105"
@@ -3400,6 +4625,20 @@
    "supply_total": 334,
    "supply_sale": 277,
    "supply_rent": 57,
+   "dates": {
+    "zone_first": "2011-03-03",
+    "zone_final": "2021-03-18",
+    "committee": "2006-01-13",
+    "union": "2012-05-16",
+    "review": "2013-06-12",
+    "permit_first": "2014-02-28",
+    "permit_final": "2021-04-01",
+    "disposal_first": "2019-06-17",
+    "disposal_final": "2025-04-30",
+    "move_start": "2022-08-18",
+    "move_end": "2023-06-28",
+    "start": "2026-05-18"
+   },
    "lon": 127.01865,
    "lat": 37.59522,
    "dong_cd": "11290119"
@@ -3421,6 +4660,14 @@
    "supply_total": 900,
    "supply_sale": 735,
    "supply_rent": 165,
+   "dates": {
+    "zone_first": "2011-11-24",
+    "zone_final": "2022-10-06",
+    "committee": "2014-02-26",
+    "union": "2019-09-27",
+    "review": "2021-05-11",
+    "permit_first": "2025-07-31"
+   },
    "lon": 127.01836,
    "lat": 37.59785,
    "dong_cd": "11290103"
@@ -3442,6 +4689,14 @@
    "supply_total": 474,
    "supply_sale": 474,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2011-08-18",
+    "zone_final": "2026-02-26",
+    "committee": "2004-09-13",
+    "union": "2014-05-09",
+    "review": "2022-09-28",
+    "permit_first": "2024-09-05"
+   },
    "lon": 126.99554,
    "lat": 37.59725,
    "dong_cd": "11290101"
@@ -3463,6 +4718,9 @@
    "supply_total": 1530,
    "supply_sale": 1277,
    "supply_rent": 253,
+   "dates": {
+    "zone_first": "2025-04-10"
+   },
    "lon": 127.0615,
    "lat": 37.60825,
    "dong_cd": "11290139"
@@ -3484,6 +4742,11 @@
    "supply_total": 2086,
    "supply_sale": 1668,
    "supply_rent": 418,
+   "dates": {
+    "zone_first": "2024-10-04",
+    "committee": "2004-07-31",
+    "union": "2024-10-31"
+   },
    "lon": 126.98955,
    "lat": 37.59969,
    "dong_cd": "11290101"
@@ -3505,6 +4768,11 @@
    "supply_total": 427,
    "supply_sale": 427,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2024-03-28",
+    "zone_final": "2024-03-28",
+    "union": "1998-06-15"
+   },
    "lon": 127.02334,
    "lat": 37.58355,
    "dong_cd": "11290123"
@@ -3526,6 +4794,11 @@
    "supply_total": 2846,
    "supply_sale": 2062,
    "supply_rent": 784,
+   "dates": {
+    "zone_first": "2023-12-28",
+    "zone_final": "2023-12-28",
+    "union": "2024-01-10"
+   },
    "lon": 127.05338,
    "lat": 37.61348,
    "dong_cd": "11290138"
@@ -3547,6 +4820,11 @@
    "supply_total": 2230,
    "supply_sale": 1467,
    "supply_rent": 763,
+   "dates": {
+    "zone_first": "2023-12-28",
+    "zone_final": "2023-12-28",
+    "union": "2024-01-10"
+   },
    "lon": 127.04878,
    "lat": 37.61862,
    "dong_cd": "11290138"
@@ -3568,6 +4846,10 @@
    "supply_total": 694,
    "supply_sale": 592,
    "supply_rent": 102,
+   "dates": {
+    "zone_first": "2025-05-29",
+    "committee": "2025-12-10"
+   },
    "lon": 127.03591,
    "lat": 37.59717,
    "dong_cd": "11290135"
@@ -3589,6 +4871,10 @@
    "supply_total": 854,
    "supply_sale": 721,
    "supply_rent": 133,
+   "dates": {
+    "zone_first": "2025-08-21",
+    "committee": "2025-11-28"
+   },
    "lon": 127.03144,
    "lat": 37.59898,
    "dong_cd": "11290135"
@@ -3610,6 +4896,10 @@
    "supply_total": 1990,
    "supply_sale": 1587,
    "supply_rent": 403,
+   "dates": {
+    "zone_first": "2025-05-01",
+    "committee": "2025-11-17"
+   },
    "lon": 127.03659,
    "lat": 37.60673,
    "dong_cd": "11290136"
@@ -3631,6 +4921,12 @@
    "supply_total": 4003,
    "supply_sale": 3293,
    "supply_rent": 710,
+   "dates": {
+    "zone_first": "2010-03-18",
+    "zone_final": "2026-01-15",
+    "committee": "2004-09-06",
+    "union": "2016-05-31"
+   },
    "lon": 127.02663,
    "lat": 37.62393,
    "dong_cd": "11305101"
@@ -3652,6 +4948,18 @@
    "supply_total": 1051,
    "supply_sale": 893,
    "supply_rent": 158,
+   "dates": {
+    "zone_first": "2010-03-18",
+    "zone_final": "2025-12-26",
+    "committee": "2010-05-19",
+    "union": "2015-01-13",
+    "review": "2019-06-11",
+    "permit_first": "2021-07-23",
+    "permit_final": "2023-01-26",
+    "disposal_first": "2024-06-03",
+    "move_start": "2024-11-19",
+    "move_end": "2025-11-27"
+   },
    "lon": 127.01889,
    "lat": 37.62041,
    "dong_cd": "11305101"
@@ -3673,6 +4981,18 @@
    "supply_total": 493,
    "supply_sale": 483,
    "supply_rent": 10,
+   "dates": {
+    "zone_first": "2010-03-18",
+    "zone_final": "2025-02-20",
+    "committee": "2006-04-27",
+    "union": "2016-02-12",
+    "review": "2019-09-10",
+    "permit_first": "2021-03-12",
+    "permit_final": "2025-09-29",
+    "disposal_first": "2023-11-30",
+    "move_start": "2024-05-27",
+    "move_end": "2026-01-30"
+   },
    "lon": 127.02865,
    "lat": 37.61872,
    "dong_cd": "11305101"
@@ -3694,6 +5014,12 @@
    "supply_total": 680,
    "supply_sale": 386,
    "supply_rent": 294,
+   "dates": {
+    "zone_first": "2014-03-06",
+    "zone_final": "2015-06-11",
+    "union": "2021-11-19",
+    "review": "2026-05-28"
+   },
    "lon": 127.02232,
    "lat": 37.62579,
    "dong_cd": "11305101"
@@ -3715,6 +5041,17 @@
    "supply_total": 629,
    "supply_sale": 629,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2020-02-20",
+    "zone_final": "2020-02-20",
+    "committee": "2020-02-20",
+    "union": "2021-02-10",
+    "review": "2023-08-29",
+    "permit_first": "2024-06-04",
+    "disposal_first": "2025-09-10",
+    "move_start": "2026-03-09",
+    "move_end": "2026-06-30"
+   },
    "lon": 127.12916,
    "lat": 37.54438,
    "dong_cd": "11740109"
@@ -3736,6 +5073,13 @@
    "supply_total": 663,
    "supply_sale": 554,
    "supply_rent": 109,
+   "dates": {
+    "zone_first": "2010-12-30",
+    "zone_final": "2025-09-05",
+    "committee": "2006-07-12",
+    "union": "2022-05-16",
+    "review": "2023-06-30"
+   },
    "lon": 127.0256,
    "lat": 37.62111,
    "dong_cd": "11305101"
@@ -3757,6 +5101,12 @@
    "supply_total": 1015,
    "supply_sale": 937,
    "supply_rent": 78,
+   "dates": {
+    "zone_first": "2009-08-06",
+    "zone_final": "2024-12-05",
+    "committee": "2006-04-27",
+    "union": "2020-04-20"
+   },
    "lon": 127.02424,
    "lat": 37.61812,
    "dong_cd": "11305101"
@@ -3778,6 +5128,14 @@
    "supply_total": 1758,
    "supply_sale": 1758,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2009-07-30",
+    "zone_final": "2023-06-02",
+    "committee": "2006-04-27",
+    "union": "2020-04-06",
+    "review": "2021-09-14",
+    "permit_first": "2023-08-30"
+   },
    "lon": 127.02174,
    "lat": 37.62268,
    "dong_cd": "11305101"
@@ -3799,6 +5157,10 @@
    "supply_total": 903,
    "supply_sale": 728,
    "supply_rent": 175,
+   "dates": {
+    "zone_first": "2025-08-28",
+    "committee": "2026-01-27"
+   },
    "lon": 127.03339,
    "lat": 37.63151,
    "dong_cd": "11305102"
@@ -3820,6 +5182,10 @@
    "supply_total": 3320,
    "supply_sale": 2874,
    "supply_rent": 446,
+   "dates": {
+    "zone_first": "2026-05-28",
+    "committee": "2025-12-16"
+   },
    "lon": 127.03942,
    "lat": 37.62905,
    "dong_cd": "11305102"
@@ -3841,6 +5207,10 @@
    "supply_total": 1650,
    "supply_sale": 1351,
    "supply_rent": 299,
+   "dates": {
+    "zone_first": "2025-05-22",
+    "union": "2026-06-15"
+   },
    "lon": 127.02692,
    "lat": 37.66832,
    "dong_cd": "11320106"
@@ -3862,6 +5232,9 @@
    "supply_total": 4099,
    "supply_sale": 3819,
    "supply_rent": 280,
+   "dates": {
+    "zone_first": "2025-10-02"
+   },
    "lon": 127.03436,
    "lat": 37.66529,
    "dong_cd": "11320106"
@@ -3883,6 +5256,10 @@
    "supply_total": 993,
    "supply_sale": 838,
    "supply_rent": 155,
+   "dates": {
+    "zone_first": "2025-08-14",
+    "union": "2026-02-12"
+   },
    "lon": 127.0293,
    "lat": 37.68481,
    "dong_cd": "11320108"
@@ -3904,6 +5281,10 @@
    "supply_total": 320,
    "supply_sale": 253,
    "supply_rent": 67,
+   "dates": {
+    "zone_first": "2024-02-22",
+    "union": "2025-09-26"
+   },
    "lon": 127.0257,
    "lat": 37.65439,
    "dong_cd": "11320105"
@@ -3925,6 +5306,11 @@
    "supply_total": 1158,
    "supply_sale": 1084,
    "supply_rent": 74,
+   "dates": {
+    "zone_first": "2025-04-17",
+    "committee": "2025-06-25",
+    "union": "2025-12-30"
+   },
    "lon": 127.02931,
    "lat": 37.65337,
    "dong_cd": "11320105"
@@ -3946,6 +5332,10 @@
    "supply_total": 962,
    "supply_sale": 832,
    "supply_rent": 130,
+   "dates": {
+    "zone_first": "2025-04-17",
+    "union": "2025-10-30"
+   },
    "lon": 127.04408,
    "lat": 37.64775,
    "dong_cd": "11320107"
@@ -3967,6 +5357,17 @@
    "supply_total": 1531,
    "supply_sale": 1358,
    "supply_rent": 173,
+   "dates": {
+    "zone_first": "2017-09-21",
+    "zone_final": "2025-12-04",
+    "committee": "2018-05-04",
+    "union": "2019-08-05",
+    "review": "2022-09-27",
+    "permit_first": "2023-11-13",
+    "disposal_first": "2025-10-15",
+    "move_start": "2026-04-22",
+    "move_end": "2026-09-30"
+   },
    "lon": 127.11507,
    "lat": 37.50512,
    "dong_cd": "11710104"
@@ -3988,6 +5389,16 @@
    "supply_total": 1388,
    "supply_sale": 1094,
    "supply_rent": 294,
+   "dates": {
+    "zone_first": "2008-09-11",
+    "zone_final": "2019-06-27",
+    "committee": "2008-12-29",
+    "union": "2013-08-23",
+    "review": "2020-01-06",
+    "permit_first": "2020-10-19",
+    "permit_final": "2021-03-09",
+    "disposal_first": "2025-12-23"
+   },
    "lon": 127.07413,
    "lat": 37.67305,
    "dong_cd": "11350105"
@@ -4009,6 +5420,13 @@
    "supply_total": 2042,
    "supply_sale": 1693,
    "supply_rent": 349,
+   "dates": {
+    "zone_first": "2008-09-11",
+    "zone_final": "2023-07-13",
+    "committee": "2008-11-18",
+    "union": "2009-06-23",
+    "review": "2025-12-18"
+   },
    "lon": 127.07113,
    "lat": 37.66648,
    "dong_cd": "11350105"
@@ -4030,6 +5448,20 @@
    "supply_total": 355,
    "supply_sale": 316,
    "supply_rent": 39,
+   "dates": {
+    "zone_first": "2006-03-16",
+    "zone_final": "2022-02-10",
+    "committee": "2006-04-04",
+    "union": "2006-06-12",
+    "review": "2019-12-03",
+    "permit_first": "2006-09-11",
+    "permit_final": "2023-05-11",
+    "disposal_first": "2007-08-08",
+    "disposal_final": "2021-07-08",
+    "move_start": "2022-04-11",
+    "move_end": "2022-11-02",
+    "start": "2026-02-25"
+   },
    "lon": 127.05247,
    "lat": 37.63134,
    "dong_cd": "11350102"
@@ -4051,6 +5483,15 @@
    "supply_total": 1476,
    "supply_sale": 1420,
    "supply_rent": 56,
+   "dates": {
+    "zone_first": "2012-07-26",
+    "zone_final": "2025-07-24",
+    "committee": "2014-05-29",
+    "union": "2019-08-08",
+    "review": "2023-06-13",
+    "permit_first": "2024-08-07",
+    "disposal_first": "2026-05-20"
+   },
    "lon": 126.81689,
    "lat": 37.57542,
    "dong_cd": "11500109"
@@ -4072,6 +5513,14 @@
    "supply_total": 996,
    "supply_sale": 941,
    "supply_rent": 55,
+   "dates": {
+    "zone_first": "2021-03-25",
+    "zone_final": "2024-08-29",
+    "union": "2021-05-13",
+    "review": "2023-08-29",
+    "permit_first": "2024-08-29",
+    "permit_final": "2025-12-01"
+   },
    "lon": 127.0764,
    "lat": 37.67924,
    "dong_cd": "11350105"
@@ -4093,6 +5542,11 @@
    "supply_total": 2550,
    "supply_sale": 2001,
    "supply_rent": 549,
+   "dates": {
+    "zone_first": "2024-10-24",
+    "zone_final": "2024-10-24",
+    "union": "2025-10-30"
+   },
    "lon": 127.08083,
    "lat": 37.6678,
    "dong_cd": "11350105"
@@ -4114,6 +5568,10 @@
    "supply_total": 4591,
    "supply_sale": 3727,
    "supply_rent": 864,
+   "dates": {
+    "zone_first": "2025-04-17",
+    "zone_final": "2025-04-17"
+   },
    "lon": 127.05939,
    "lat": 37.67151,
    "dong_cd": "11350105"
@@ -4135,6 +5593,16 @@
    "supply_total": 2437,
    "supply_sale": 1953,
    "supply_rent": 484,
+   "dates": {
+    "zone_first": "2009-05-28",
+    "zone_final": "2019-10-10",
+    "union": "2017-07-06",
+    "review": "2020-04-14",
+    "permit_first": "2021-03-04",
+    "disposal_first": "2024-03-18",
+    "move_start": "2024-04-11",
+    "move_end": "2025-12-04"
+   },
    "lon": 127.08003,
    "lat": 37.65103,
    "dong_cd": "11350106"
@@ -4156,6 +5624,15 @@
    "supply_total": 1012,
    "supply_sale": 838,
    "supply_rent": 174,
+   "dates": {
+    "zone_first": "2009-12-10",
+    "committee": "2004-12-10",
+    "union": "2017-12-29",
+    "review": "2018-11-13",
+    "permit_first": "2021-02-26",
+    "permit_final": "2025-06-24",
+    "disposal_first": "2026-02-25"
+   },
    "lon": 126.9421,
    "lat": 37.50959,
    "dong_cd": "11590101"
@@ -4177,6 +5654,18 @@
    "supply_total": 2387,
    "supply_sale": 2013,
    "supply_rent": 374,
+   "dates": {
+    "zone_first": "2008-12-18",
+    "zone_final": "2020-03-26",
+    "committee": "2005-02-05",
+    "union": "2010-11-19",
+    "review": "2019-12-24",
+    "permit_first": "2021-09-23",
+    "permit_final": "2021-09-23",
+    "disposal_first": "2024-11-28",
+    "move_start": "2025-09-05",
+    "move_end": "2026-07-31"
+   },
    "lon": 126.93776,
    "lat": 37.61916,
    "dong_cd": "11380103"
@@ -4198,6 +5687,19 @@
    "supply_total": 4116,
    "supply_sale": 3496,
    "supply_rent": 620,
+   "dates": {
+    "zone_first": "2011-09-29",
+    "zone_final": "2019-11-14",
+    "committee": "2005-02-04",
+    "union": "2015-10-30",
+    "review": "2017-09-19",
+    "permit_first": "2019-01-31",
+    "permit_final": "2020-09-10",
+    "disposal_first": "2022-05-06",
+    "move_start": "2022-08-18",
+    "move_end": "2025-03-20",
+    "start": "2025-11-28"
+   },
    "lon": 126.91586,
    "lat": 37.62154,
    "dong_cd": "11380104"
@@ -4219,6 +5721,20 @@
    "supply_total": 295,
    "supply_sale": 295,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2011-06-30",
+    "zone_final": "2011-06-30",
+    "committee": "2009-11-24",
+    "union": "2010-06-21",
+    "review": "2015-06-18",
+    "permit_first": "2016-05-13",
+    "permit_final": "2016-05-13",
+    "disposal_first": "2017-12-28",
+    "disposal_final": "2024-10-31",
+    "move_start": "2020-06-29",
+    "move_end": "2021-01-15",
+    "start": "2022-12-09"
+   },
    "lon": 126.85472,
    "lat": 37.49426,
    "dong_cd": "11530107"
@@ -4240,6 +5756,19 @@
    "supply_total": 620,
    "supply_sale": 530,
    "supply_rent": 90,
+   "dates": {
+    "zone_first": "2008-05-22",
+    "zone_final": "2025-05-08",
+    "committee": "2008-08-29",
+    "union": "2009-05-27",
+    "review": "2018-04-01",
+    "permit_first": "2018-07-20",
+    "permit_final": "2021-07-29",
+    "disposal_first": "2023-01-26",
+    "disposal_final": "2023-01-26",
+    "move_start": "2023-10-20",
+    "move_end": "2024-09-28"
+   },
    "lon": 126.89576,
    "lat": 37.58556,
    "dong_cd": "11380101"
@@ -4261,6 +5790,18 @@
    "supply_total": 1775,
    "supply_sale": 1472,
    "supply_rent": 303,
+   "dates": {
+    "zone_first": "2010-12-09",
+    "zone_final": "2024-04-04",
+    "committee": "2011-10-07",
+    "union": "2012-03-20",
+    "review": "2013-02-01",
+    "permit_first": "2013-06-13",
+    "permit_final": "2023-01-12",
+    "disposal_first": "2023-09-11",
+    "move_start": "2024-06-01",
+    "move_end": "2026-01-15"
+   },
    "lon": 126.90598,
    "lat": 37.58416,
    "dong_cd": "11380110"
@@ -4282,6 +5823,9 @@
    "supply_total": 539,
    "supply_sale": 539,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2026-01-29"
+   },
    "lon": 126.91072,
    "lat": 37.62363,
    "dong_cd": "11380104"
@@ -4303,6 +5847,12 @@
    "supply_total": 1481,
    "supply_sale": 1069,
    "supply_rent": 412,
+   "dates": {
+    "zone_first": "2019-07-25",
+    "zone_final": "2023-09-14",
+    "review": "2024-12-23",
+    "permit_first": "2026-04-22"
+   },
    "lon": 126.92916,
    "lat": 37.61826,
    "dong_cd": "11380103"
@@ -4324,6 +5874,11 @@
    "supply_total": 321,
    "supply_sale": 260,
    "supply_rent": 61,
+   "dates": {
+    "zone_first": "2024-10-17",
+    "zone_final": "2024-10-17",
+    "union": "2026-05-21"
+   },
    "lon": 126.93601,
    "lat": 37.61532,
    "dong_cd": "11380103"
@@ -4345,6 +5900,12 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2008-05-22",
+    "zone_final": "2008-05-22",
+    "committee": "2008-09-04",
+    "union": "2010-07-01"
+   },
    "lon": 126.89312,
    "lat": 37.58664,
    "dong_cd": "11380101"
@@ -4366,6 +5927,10 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2008-05-22",
+    "zone_final": "2008-05-22"
+   },
    "lon": 126.89117,
    "lat": 37.58508,
    "dong_cd": "11380101"
@@ -4387,6 +5952,10 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2008-05-22",
+    "zone_final": "2008-05-22"
+   },
    "lon": 126.89483,
    "lat": 37.58351,
    "dong_cd": "11380101"
@@ -4408,6 +5977,10 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2008-05-22",
+    "zone_final": "2008-05-22"
+   },
    "lon": 126.89647,
    "lat": 37.58749,
    "dong_cd": "11380101"
@@ -4429,6 +6002,9 @@
    "supply_total": 1536,
    "supply_sale": 1327,
    "supply_rent": 209,
+   "dates": {
+    "zone_first": "2025-10-23"
+   },
    "lon": 126.90439,
    "lat": 37.59768,
    "dong_cd": "11380109"
@@ -4450,6 +6026,10 @@
    "supply_total": 1360,
    "supply_sale": 1167,
    "supply_rent": 193,
+   "dates": {
+    "zone_first": "2025-10-23",
+    "union": "2025-12-18"
+   },
    "lon": 126.90942,
    "lat": 37.59563,
    "dong_cd": "11380109"
@@ -4471,6 +6051,12 @@
    "supply_total": 1302,
    "supply_sale": 725,
    "supply_rent": 577,
+   "dates": {
+    "zone_first": "2024-07-25",
+    "zone_final": "2024-07-25",
+    "committee": "2025-03-24",
+    "union": "2025-11-17"
+   },
    "lon": 126.92128,
    "lat": 37.61363,
    "dong_cd": "11380106"
@@ -4492,6 +6078,17 @@
    "supply_total": 77,
    "supply_sale": 0,
    "supply_rent": 77,
+   "dates": {
+    "zone_first": "2011-04-29",
+    "zone_final": "2021-04-08",
+    "review": "2021-07-27",
+    "permit_first": "2022-04-07",
+    "permit_final": "2023-01-19",
+    "disposal_first": "2023-04-17",
+    "move_start": "2021-06-01",
+    "move_end": "2023-04-20",
+    "start": "2023-05-04"
+   },
    "lon": 126.93909,
    "lat": 37.62278,
    "dong_cd": "11380103"
@@ -4513,6 +6110,10 @@
    "supply_total": 900,
    "supply_sale": 900,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2026-03-26",
+    "union": "2026-05-21"
+   },
    "lon": 126.9253,
    "lat": 37.59385,
    "dong_cd": "11380107"
@@ -4534,6 +6135,11 @@
    "supply_total": 1456,
    "supply_sale": 1166,
    "supply_rent": 290,
+   "dates": {
+    "zone_first": "2025-08-14",
+    "committee": "2025-12-24",
+    "union": "2026-06-25"
+   },
    "lon": 126.92043,
    "lat": 37.59583,
    "dong_cd": "11380107"
@@ -4555,6 +6161,9 @@
    "supply_total": 1486,
    "supply_sale": 1159,
    "supply_rent": 327,
+   "dates": {
+    "zone_first": "2025-08-14"
+   },
    "lon": 126.92358,
    "lat": 37.59008,
    "dong_cd": "11380107"
@@ -4576,6 +6185,11 @@
    "supply_total": 105,
    "supply_sale": 89,
    "supply_rent": 16,
+   "dates": {
+    "zone_first": "1979-09-21",
+    "zone_final": "2025-08-07",
+    "review": "2025-04-24"
+   },
    "lon": 126.9547,
    "lat": 37.56036,
    "dong_cd": "11410110"
@@ -4597,6 +6211,15 @@
    "supply_total": 196,
    "supply_sale": 156,
    "supply_rent": 40,
+   "dates": {
+    "zone_first": "2014-08-21",
+    "zone_final": "2014-08-21",
+    "review": "2021-08-21",
+    "permit_first": "2022-08-18",
+    "permit_final": "2025-09-10",
+    "disposal_first": "2025-10-01",
+    "start": "2025-11-04"
+   },
    "lon": 126.93427,
    "lat": 37.5587,
    "dong_cd": "11410116"
@@ -4618,6 +6241,12 @@
    "supply_total": 192,
    "supply_sale": 192,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "1979-09-21",
+    "zone_final": "2023-11-02",
+    "committee": "2008-04-30",
+    "union": "2024-07-31"
+   },
    "lon": 126.96283,
    "lat": 37.56213,
    "dong_cd": "11410102"
@@ -4639,6 +6268,14 @@
    "supply_total": 1426,
    "supply_sale": 1231,
    "supply_rent": 195,
+   "dates": {
+    "zone_first": "2012-06-07",
+    "zone_final": "2004-12-27",
+    "committee": "2007-05-02",
+    "union": "2022-08-09",
+    "review": "2025-12-18",
+    "permit_first": "2026-05-29"
+   },
    "lon": 126.91315,
    "lat": 37.57899,
    "dong_cd": "11410119"
@@ -4660,6 +6297,13 @@
    "supply_total": 239,
    "supply_sale": 166,
    "supply_rent": 73,
+   "dates": {
+    "zone_first": "2021-05-06",
+    "zone_final": "2021-05-06",
+    "union": "2021-05-12",
+    "move_start": "2025-10-18",
+    "move_end": "2026-12-31"
+   },
    "lon": 126.91932,
    "lat": 37.57552,
    "dong_cd": "11410120"
@@ -4681,6 +6325,16 @@
    "supply_total": 2992,
    "supply_sale": 2461,
    "supply_rent": 531,
+   "dates": {
+    "zone_first": "2009-12-10",
+    "zone_final": "2025-05-08",
+    "committee": "2011-07-29",
+    "union": "2017-11-10",
+    "review": "2021-06-08",
+    "permit_first": "2023-03-07",
+    "permit_final": "2023-03-07",
+    "disposal_first": "2026-04-21"
+   },
    "lon": 126.94301,
    "lat": 37.51159,
    "dong_cd": "11590101"
@@ -4702,6 +6356,14 @@
    "supply_total": 4739,
    "supply_sale": 3927,
    "supply_rent": 812,
+   "dates": {
+    "zone_first": "2008-02-05",
+    "zone_final": "2008-02-05",
+    "committee": "2008-03-17",
+    "union": "2008-09-26",
+    "review": "2023-07-11",
+    "permit_first": "2011-09-01"
+   },
    "lon": 126.95295,
    "lat": 37.56355,
    "dong_cd": "11410110"
@@ -4723,6 +6385,12 @@
    "supply_total": 124,
    "supply_sale": 106,
    "supply_rent": 18,
+   "dates": {
+    "zone_first": "2005-12-30",
+    "zone_final": "2014-12-18",
+    "committee": "2006-12-01",
+    "union": "2015-05-14"
+   },
    "lon": 126.9508,
    "lat": 37.58709,
    "dong_cd": "11410111"
@@ -4744,6 +6412,20 @@
    "supply_total": 2091,
    "supply_sale": 2091,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2016-09-13",
+    "zone_final": "2016-09-13",
+    "committee": "2003-09-01",
+    "union": "2014-12-11",
+    "review": "2017-06-27",
+    "permit_first": "2017-09-25",
+    "permit_final": "2025-01-09",
+    "disposal_first": "2021-07-14",
+    "disposal_final": "2024-03-27",
+    "move_start": "2021-09-01",
+    "move_end": "2022-05-31",
+    "start": "2023-03-03"
+   },
    "lon": 127.00115,
    "lat": 37.50064,
    "dong_cd": "11650107"
@@ -4765,6 +6447,13 @@
    "supply_total": 1953,
    "supply_sale": 1724,
    "supply_rent": 229,
+   "dates": {
+    "zone_first": "2014-05-29",
+    "zone_final": "2024-06-20",
+    "committee": "2006-11-14",
+    "union": "2020-02-13",
+    "review": "2025-11-13"
+   },
    "lon": 126.90882,
    "lat": 37.58075,
    "dong_cd": "11410119"
@@ -4786,6 +6475,20 @@
    "supply_total": 959,
    "supply_sale": 817,
    "supply_rent": 142,
+   "dates": {
+    "zone_first": "2007-06-21",
+    "zone_final": "2025-02-05",
+    "committee": "2004-09-06",
+    "union": "2008-03-25",
+    "review": "2024-10-31",
+    "permit_first": "2010-12-28",
+    "permit_final": "2026-06-30",
+    "disposal_first": "2019-05-17",
+    "disposal_final": "2025-11-19",
+    "move_start": "2020-07-23",
+    "move_end": "2024-04-22",
+    "start": "2025-10-24"
+   },
    "lon": 126.93567,
    "lat": 37.57198,
    "dong_cd": "11410117"
@@ -4807,6 +6510,14 @@
    "supply_total": 604,
    "supply_sale": 580,
    "supply_rent": 24,
+   "dates": {
+    "zone_first": "2009-05-21",
+    "zone_final": "2026-01-21",
+    "committee": "2008-01-15",
+    "union": "2010-06-04",
+    "review": "2025-10-24",
+    "permit_first": "2026-05-20"
+   },
    "lon": 126.94113,
    "lat": 37.59304,
    "dong_cd": "11410118"
@@ -4828,6 +6539,18 @@
    "supply_total": 620,
    "supply_sale": 566,
    "supply_rent": 54,
+   "dates": {
+    "zone_first": "2010-10-14",
+    "zone_final": "2026-04-08",
+    "committee": "2007-07-12",
+    "union": "2011-11-13",
+    "review": "2022-10-22",
+    "permit_first": "2019-02-20",
+    "permit_final": "2026-04-29",
+    "disposal_first": "2022-07-15",
+    "move_start": "2024-09-25",
+    "move_end": "2025-12-28"
+   },
    "lon": 126.94668,
    "lat": 37.58877,
    "dong_cd": "11410111"
@@ -4849,6 +6572,9 @@
    "supply_total": 359,
    "supply_sale": 227,
    "supply_rent": 132,
+   "dates": {
+    "zone_first": "2025-07-31"
+   },
    "lon": 126.95637,
    "lat": 37.56442,
    "dong_cd": "11410110"
@@ -4870,6 +6596,11 @@
    "supply_total": 1067,
    "supply_sale": 844,
    "supply_rent": 223,
+   "dates": {
+    "zone_first": "2023-12-14",
+    "zone_final": "2023-12-14",
+    "union": "2024-03-13"
+   },
    "lon": 126.92927,
    "lat": 37.57458,
    "dong_cd": "11410117"
@@ -4891,6 +6622,11 @@
    "supply_total": 297,
    "supply_sale": 196,
    "supply_rent": 101,
+   "dates": {
+    "zone_first": "2024-12-19",
+    "zone_final": "2024-12-19",
+    "union": "2025-03-26"
+   },
    "lon": 126.96097,
    "lat": 37.56288,
    "dong_cd": "11410102"
@@ -4912,6 +6648,11 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2024-08-16",
+    "zone_final": "2024-08-16",
+    "review": "2025-12-29"
+   },
    "lon": 126.96226,
    "lat": 37.56677,
    "dong_cd": "11410105"
@@ -4933,6 +6674,11 @@
    "supply_total": 329,
    "supply_sale": 219,
    "supply_rent": 110,
+   "dates": {
+    "zone_first": "2023-12-07",
+    "zone_final": "2023-12-07",
+    "union": "2024-01-31"
+   },
    "lon": 126.93894,
    "lat": 37.58991,
    "dong_cd": "11410118"
@@ -4954,6 +6700,11 @@
    "supply_total": 1834,
    "supply_sale": 1533,
    "supply_rent": 301,
+   "dates": {
+    "zone_first": "2025-04-17",
+    "zone_final": "2025-04-17",
+    "union": "2026-03-20"
+   },
    "lon": 126.93536,
    "lat": 37.59538,
    "dong_cd": "11410118"
@@ -4975,6 +6726,9 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "committee": "2006-09-22"
+   },
    "lon": 126.94935,
    "lat": 37.5839,
    "dong_cd": "11410111"
@@ -4996,6 +6750,11 @@
    "supply_total": 877,
    "supply_sale": 692,
    "supply_rent": 185,
+   "dates": {
+    "zone_first": "2025-12-26",
+    "zone_final": "2025-12-26",
+    "committee": "2025-12-19"
+   },
    "lon": 126.95191,
    "lat": 37.59011,
    "dong_cd": "11410111"
@@ -5017,6 +6776,11 @@
    "supply_total": 1010,
    "supply_sale": 882,
    "supply_rent": 128,
+   "dates": {
+    "zone_first": "2025-07-03",
+    "union": "2025-09-03",
+    "review": "2026-04-16"
+   },
    "lon": 126.94364,
    "lat": 37.58634,
    "dong_cd": "11410111"
@@ -5038,6 +6802,15 @@
    "supply_total": 295,
    "supply_sale": 246,
    "supply_rent": 49,
+   "dates": {
+    "zone_first": "2014-08-28",
+    "zone_final": "2024-07-04",
+    "review": "2024-03-04",
+    "permit_first": "2024-09-12",
+    "disposal_first": "2025-03-27",
+    "move_start": "2025-11-01",
+    "move_end": "2026-06-01"
+   },
    "lon": 126.93921,
    "lat": 37.5537,
    "dong_cd": "11440110"
@@ -5059,6 +6832,15 @@
    "supply_total": 218,
    "supply_sale": 161,
    "supply_rent": 57,
+   "dates": {
+    "zone_first": "2014-08-28",
+    "zone_final": "2023-10-19",
+    "review": "2024-02-13",
+    "permit_first": "2025-02-13",
+    "disposal_first": "2025-09-25",
+    "move_start": "2026-07-01",
+    "move_end": "2027-07-01"
+   },
    "lon": 126.93756,
    "lat": 37.5553,
    "dong_cd": "11440110"
@@ -5080,6 +6862,13 @@
    "supply_total": 133,
    "supply_sale": 107,
    "supply_rent": 26,
+   "dates": {
+    "zone_first": "2014-08-28",
+    "zone_final": "2023-10-19",
+    "review": "2023-12-12",
+    "permit_first": "2025-02-13",
+    "disposal_first": "2025-12-11"
+   },
    "lon": 126.93797,
    "lat": 37.55353,
    "dong_cd": "11440110"
@@ -5101,6 +6890,15 @@
    "supply_total": 288,
    "supply_sale": 237,
    "supply_rent": 51,
+   "dates": {
+    "zone_first": "2014-08-28",
+    "zone_final": "2020-12-17",
+    "review": "2021-10-12",
+    "permit_first": "2022-02-17",
+    "disposal_first": "2022-09-01",
+    "move_start": "2019-07-17",
+    "move_end": "2022-10-31"
+   },
    "lon": 126.93726,
    "lat": 37.55482,
    "dong_cd": "11440110"
@@ -5122,6 +6920,10 @@
    "supply_total": 40,
    "supply_sale": 22,
    "supply_rent": 18,
+   "dates": {
+    "zone_first": "2014-08-28",
+    "zone_final": "2014-08-28"
+   },
    "lon": 126.93864,
    "lat": 37.55517,
    "dong_cd": "11440110"
@@ -5143,6 +6945,17 @@
    "supply_total": 189,
    "supply_sale": 140,
    "supply_rent": 49,
+   "dates": {
+    "zone_first": "2014-08-28",
+    "zone_final": "2022-09-08",
+    "review": "2023-04-11",
+    "permit_first": "2023-11-23",
+    "permit_final": "2023-11-23",
+    "disposal_first": "2024-09-05",
+    "disposal_final": "2024-09-05",
+    "move_start": "2026-07-01",
+    "move_end": "2027-07-01"
+   },
    "lon": 126.93835,
    "lat": 37.55438,
    "dong_cd": "11440110"
@@ -5164,6 +6977,14 @@
    "supply_total": 286,
    "supply_sale": 210,
    "supply_rent": 76,
+   "dates": {
+    "zone_first": "2014-08-28",
+    "zone_final": "2022-10-20",
+    "review": "2023-04-25",
+    "permit_first": "2024-01-25",
+    "permit_final": "2025-05-15",
+    "disposal_first": "2025-11-13"
+   },
    "lon": 126.93646,
    "lat": 37.55418,
    "dong_cd": "11440110"
@@ -5185,6 +7006,20 @@
    "supply_total": 1101,
    "supply_sale": 1051,
    "supply_rent": 50,
+   "dates": {
+    "zone_first": "2011-06-30",
+    "zone_final": "2020-10-22",
+    "committee": "2006-08-07",
+    "union": "2014-03-28",
+    "review": "2015-11-10",
+    "permit_first": "2017-02-23",
+    "permit_final": "2025-03-11",
+    "disposal_first": "2018-04-19",
+    "disposal_final": "2023-07-31",
+    "move_start": "2018-04-19",
+    "move_end": "2021-12-20",
+    "start": "2023-10-23"
+   },
    "lon": 126.95601,
    "lat": 37.5481,
    "dong_cd": "11440102"
@@ -5206,6 +7041,12 @@
    "supply_total": 4823,
    "supply_sale": 4307,
    "supply_rent": 516,
+   "dates": {
+    "zone_first": "2023-12-28",
+    "zone_final": "2023-12-28",
+    "committee": "2025-03-14",
+    "union": "2025-12-22"
+   },
    "lon": 126.90471,
    "lat": 37.56568,
    "dong_cd": "11440125"
@@ -5227,6 +7068,14 @@
    "supply_total": 231,
    "supply_sale": 185,
    "supply_rent": 46,
+   "dates": {
+    "zone_first": "1979-09-21",
+    "zone_final": "2022-03-03",
+    "committee": "2019-10-22",
+    "union": "2020-06-04",
+    "review": "2023-01-16",
+    "permit_first": "2025-04-05"
+   },
    "lon": 126.95104,
    "lat": 37.53974,
    "dong_cd": "11440104"
@@ -5248,6 +7097,17 @@
    "supply_total": 198,
    "supply_sale": 163,
    "supply_rent": 35,
+   "dates": {
+    "zone_first": "1979-09-21",
+    "zone_final": "2024-04-18",
+    "review": "2021-08-24",
+    "permit_first": "2021-12-23",
+    "permit_final": "2024-05-20",
+    "disposal_first": "2023-01-19",
+    "move_start": "2020-08-15",
+    "move_end": "2021-05-28",
+    "start": "2024-09-06"
+   },
    "lon": 126.95755,
    "lat": 37.55449,
    "dong_cd": "11440101"
@@ -5269,6 +7129,11 @@
    "supply_total": 44,
    "supply_sale": 0,
    "supply_rent": 44,
+   "dates": {
+    "zone_first": "1979-09-21",
+    "zone_final": "2022-06-16",
+    "review": "2023-01-16"
+   },
    "lon": 126.94875,
    "lat": 37.54067,
    "dong_cd": "11440104"
@@ -5290,6 +7155,16 @@
    "supply_total": 239,
    "supply_sale": 239,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "1979-09-21",
+    "zone_final": "2024-07-04",
+    "review": "2008-09-18",
+    "permit_first": "2009-03-12",
+    "permit_final": "2020-06-25",
+    "disposal_first": "2020-08-27",
+    "move_start": "2021-01-25",
+    "start": "2023-11-21"
+   },
    "lon": 126.95489,
    "lat": 37.55557,
    "dong_cd": "11440101"
@@ -5311,6 +7186,16 @@
    "supply_total": 178,
    "supply_sale": 178,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2004-05-15",
+    "zone_final": "2024-12-05",
+    "review": "2021-12-09",
+    "permit_first": "2022-06-09",
+    "permit_final": "2025-08-28",
+    "disposal_first": "2022-11-10",
+    "disposal_final": "2025-12-18",
+    "start": "2026-02-13"
+   },
    "lon": 126.95023,
    "lat": 37.53796,
    "dong_cd": "11440104"
@@ -5332,6 +7217,14 @@
    "supply_total": 166,
    "supply_sale": 155,
    "supply_rent": 11,
+   "dates": {
+    "zone_first": "2010-03-04",
+    "zone_final": "2019-01-03",
+    "committee": "2004-07-20",
+    "union": "2021-03-16",
+    "review": "2022-07-22",
+    "permit_first": "2024-06-20"
+   },
    "lon": 126.95375,
    "lat": 37.54902,
    "dong_cd": "11440102"
@@ -5353,6 +7246,11 @@
    "supply_total": 703,
    "supply_sale": 597,
    "supply_rent": 106,
+   "dates": {
+    "zone_first": "2024-05-30",
+    "zone_final": "2024-05-30",
+    "union": "2026-01-30"
+   },
    "lon": 126.95661,
    "lat": 37.54976,
    "dong_cd": "11440102"
@@ -5374,6 +7272,11 @@
    "supply_total": 1564,
    "supply_sale": 1258,
    "supply_rent": 306,
+   "dates": {
+    "zone_first": "2024-12-05",
+    "zone_final": "2024-12-05",
+    "committee": "2026-01-16"
+   },
    "lon": 126.95521,
    "lat": 37.54635,
    "dong_cd": "11440102"
@@ -5395,6 +7298,9 @@
    "supply_total": 3476,
    "supply_sale": 2780,
    "supply_rent": 696,
+   "dates": {
+    "zone_first": "2026-05-28"
+   },
    "lon": 126.95661,
    "lat": 37.55243,
    "dong_cd": "11440101"
@@ -5416,6 +7322,10 @@
    "supply_total": 1120,
    "supply_sale": 862,
    "supply_rent": 258,
+   "dates": {
+    "zone_first": "2025-12-18",
+    "committee": "2026-01-16"
+   },
    "lon": 126.94735,
    "lat": 37.54909,
    "dong_cd": "11440109"
@@ -5437,6 +7347,18 @@
    "supply_total": 198,
    "supply_sale": 165,
    "supply_rent": 33,
+   "dates": {
+    "zone_first": "2022-11-17",
+    "zone_final": "2022-11-17",
+    "review": "2023-02-28",
+    "permit_first": "2023-08-10",
+    "permit_final": "2024-07-11",
+    "disposal_first": "2023-12-07",
+    "disposal_final": "2025-08-14",
+    "move_start": "2021-09-01",
+    "move_end": "2023-12-31",
+    "start": "2024-12-30"
+   },
    "lon": 126.90908,
    "lat": 37.54702,
    "dong_cd": "11440122"
@@ -5458,6 +7380,15 @@
    "supply_total": 211,
    "supply_sale": 175,
    "supply_rent": 36,
+   "dates": {
+    "zone_first": "2005-11-24",
+    "zone_final": "2011-07-07",
+    "committee": "2005-09-28",
+    "union": "2007-03-26",
+    "review": "2008-08-20",
+    "permit_first": "2009-03-18",
+    "permit_final": "2019-12-27"
+   },
    "lon": 126.85818,
    "lat": 37.5152,
    "dong_cd": "11470101"
@@ -5479,6 +7410,11 @@
    "supply_total": 155,
    "supply_sale": 148,
    "supply_rent": 7,
+   "dates": {
+    "zone_first": "2010-08-05",
+    "zone_final": "2010-08-05",
+    "committee": "2010-12-02"
+   },
    "lon": 126.85436,
    "lat": 37.51676,
    "dong_cd": "11470101"
@@ -5500,6 +7436,11 @@
    "supply_total": 155,
    "supply_sale": 146,
    "supply_rent": 9,
+   "dates": {
+    "zone_first": "2010-08-05",
+    "zone_final": "2010-08-05",
+    "committee": "2012-08-30"
+   },
    "lon": 126.85683,
    "lat": 37.51224,
    "dong_cd": "11470101"
@@ -5521,6 +7462,16 @@
    "supply_total": 614,
    "supply_sale": 521,
    "supply_rent": 93,
+   "dates": {
+    "zone_first": "2020-02-06",
+    "zone_final": "2024-09-19",
+    "committee": "2020-08-07",
+    "union": "2021-04-14",
+    "review": "2023-07-21",
+    "permit_first": "2024-06-27",
+    "permit_final": "2024-10-17",
+    "disposal_first": "2025-12-01"
+   },
    "lon": 127.12148,
    "lat": 37.49886,
    "dong_cd": "11710107"
@@ -5542,6 +7493,10 @@
    "supply_total": 586,
    "supply_sale": 498,
    "supply_rent": 88,
+   "dates": {
+    "zone_first": "2025-09-25",
+    "committee": "2026-02-05"
+   },
    "lon": 126.87632,
    "lat": 37.53604,
    "dong_cd": "11470102"
@@ -5563,6 +7518,11 @@
    "supply_total": 414,
    "supply_sale": 327,
    "supply_rent": 87,
+   "dates": {
+    "zone_first": "2026-02-12",
+    "zone_final": "2026-02-12",
+    "union": "2026-06-04"
+   },
    "lon": 126.88138,
    "lat": 37.53802,
    "dong_cd": "11470102"
@@ -5584,6 +7544,11 @@
    "supply_total": 4050,
    "supply_sale": 3541,
    "supply_rent": 509,
+   "dates": {
+    "zone_first": "2025-07-31",
+    "zone_final": "2025-07-31",
+    "union": "2025-10-23"
+   },
    "lon": 126.85891,
    "lat": 37.52129,
    "dong_cd": "11470101"
@@ -5605,6 +7570,11 @@
    "supply_total": 2679,
    "supply_sale": 2327,
    "supply_rent": 352,
+   "dates": {
+    "zone_first": "2025-11-13",
+    "zone_final": "2025-11-13",
+    "union": "2026-01-22"
+   },
    "lon": 126.84925,
    "lat": 37.51187,
    "dong_cd": "11470101"
@@ -5626,6 +7596,12 @@
    "supply_total": 2810,
    "supply_sale": 2443,
    "supply_rent": 367,
+   "dates": {
+    "zone_first": "2025-03-13",
+    "zone_final": "2025-03-13",
+    "committee": "2025-09-11",
+    "union": "2026-02-27"
+   },
    "lon": 126.85351,
    "lat": 37.51063,
    "dong_cd": "11470101"
@@ -5647,6 +7623,11 @@
    "supply_total": 3852,
    "supply_sale": 3284,
    "supply_rent": 568,
+   "dates": {
+    "zone_first": "2025-03-13",
+    "zone_final": "2025-03-13",
+    "union": "2025-10-02"
+   },
    "lon": 126.86299,
    "lat": 37.51708,
    "dong_cd": "11470101"
@@ -5668,6 +7649,11 @@
    "supply_total": 5123,
    "supply_sale": 4394,
    "supply_rent": 729,
+   "dates": {
+    "zone_first": "2025-03-06",
+    "zone_final": "2025-03-06",
+    "union": "2025-10-16"
+   },
    "lon": 126.84975,
    "lat": 37.51741,
    "dong_cd": "11470101"
@@ -5689,6 +7675,11 @@
    "supply_total": 3500,
    "supply_sale": 3087,
    "supply_rent": 413,
+   "dates": {
+    "zone_first": "2025-12-04",
+    "zone_final": "2025-12-04",
+    "union": "2026-02-19"
+   },
    "lon": 126.87949,
    "lat": 37.53356,
    "dong_cd": "11470102"
@@ -5710,6 +7701,11 @@
    "supply_total": 3389,
    "supply_sale": 2993,
    "supply_rent": 396,
+   "dates": {
+    "zone_first": "2025-12-04",
+    "zone_final": "2025-12-04",
+    "union": "2026-02-19"
+   },
    "lon": 126.87292,
    "lat": 37.5409,
    "dong_cd": "11470102"
@@ -5731,6 +7727,11 @@
    "supply_total": 3317,
    "supply_sale": 2919,
    "supply_rent": 398,
+   "dates": {
+    "zone_first": "2025-12-04",
+    "zone_final": "2025-12-04",
+    "committee": "2025-12-11"
+   },
    "lon": 126.87142,
    "lat": 37.53125,
    "dong_cd": "11470102"
@@ -5752,6 +7753,12 @@
    "supply_total": 2436,
    "supply_sale": 2143,
    "supply_rent": 293,
+   "dates": {
+    "zone_first": "2025-08-07",
+    "zone_final": "2025-08-07",
+    "committee": "2025-11-14",
+    "union": "2026-05-21"
+   },
    "lon": 126.86936,
    "lat": 37.53531,
    "dong_cd": "11470102"
@@ -5773,6 +7780,11 @@
    "supply_total": 3930,
    "supply_sale": 3468,
    "supply_rent": 462,
+   "dates": {
+    "zone_first": "2025-09-04",
+    "zone_final": "2025-09-04",
+    "union": "2025-12-04"
+   },
    "lon": 126.8774,
    "lat": 37.53897,
    "dong_cd": "11470102"
@@ -5794,6 +7806,12 @@
    "supply_total": 2173,
    "supply_sale": 1900,
    "supply_rent": 273,
+   "dates": {
+    "zone_first": "2024-08-16",
+    "zone_final": "2024-08-16",
+    "union": "2025-05-22",
+    "review": "2026-05-28"
+   },
    "lon": 126.87232,
    "lat": 37.53768,
    "dong_cd": "11470102"
@@ -5815,6 +7833,11 @@
    "supply_total": 4341,
    "supply_sale": 3910,
    "supply_rent": 431,
+   "dates": {
+    "zone_first": "2025-09-04",
+    "zone_final": "2025-09-04",
+    "committee": "2026-01-12"
+   },
    "lon": 126.87491,
    "lat": 37.53293,
    "dong_cd": "11470102"
@@ -5836,6 +7859,12 @@
    "supply_total": 1881,
    "supply_sale": 1588,
    "supply_rent": 293,
+   "dates": {
+    "zone_first": "2025-03-13",
+    "zone_final": "2025-03-13",
+    "committee": "2025-09-11",
+    "union": "2026-04-03"
+   },
    "lon": 126.85493,
    "lat": 37.51983,
    "dong_cd": "11470101"
@@ -5857,6 +7886,11 @@
    "supply_total": 3957,
    "supply_sale": 3337,
    "supply_rent": 620,
+   "dates": {
+    "zone_first": "2025-07-31",
+    "zone_final": "2025-07-31",
+    "union": "2025-10-30"
+   },
    "lon": 126.85976,
    "lat": 37.50968,
    "dong_cd": "11470101"
@@ -5878,6 +7912,15 @@
    "supply_total": 276,
    "supply_sale": 248,
    "supply_rent": 28,
+   "dates": {
+    "zone_first": "2020-04-23",
+    "zone_final": "2021-12-30",
+    "union": "2021-01-18",
+    "review": "2023-02-28",
+    "permit_first": "2023-12-18",
+    "permit_final": "2023-12-18",
+    "disposal_first": "2024-12-31"
+   },
    "lon": 126.85155,
    "lat": 37.51451,
    "dong_cd": "11470101"
@@ -5899,6 +7942,10 @@
    "supply_total": 1241,
    "supply_sale": 1040,
    "supply_rent": 201,
+   "dates": {
+    "zone_first": "2026-03-12",
+    "union": "2026-06-18"
+   },
    "lon": 126.83463,
    "lat": 37.52166,
    "dong_cd": "11470103"
@@ -5920,6 +7967,10 @@
    "supply_total": 2681,
    "supply_sale": 2296,
    "supply_rent": 385,
+   "dates": {
+    "zone_first": "2025-01-23",
+    "union": "2025-06-05"
+   },
    "lon": 126.8367,
    "lat": 37.52621,
    "dong_cd": "11470103"
@@ -5941,6 +7992,10 @@
    "supply_total": 2249,
    "supply_sale": 1835,
    "supply_rent": 414,
+   "dates": {
+    "zone_first": "2024-03-28",
+    "union": "2024-06-25"
+   },
    "lon": 126.83083,
    "lat": 37.5286,
    "dong_cd": "11470103"
@@ -5962,6 +8017,10 @@
    "supply_total": 3149,
    "supply_sale": 2953,
    "supply_rent": 196,
+   "dates": {
+    "zone_first": "2025-08-07",
+    "union": "2025-11-06"
+   },
    "lon": 126.83702,
    "lat": 37.52921,
    "dong_cd": "11470103"
@@ -5983,6 +8042,11 @@
    "supply_total": 956,
    "supply_sale": 705,
    "supply_rent": 251,
+   "dates": {
+    "zone_first": "2023-09-07",
+    "zone_final": "2023-09-07",
+    "union": "2024-06-18"
+   },
    "lon": 126.86119,
    "lat": 37.51283,
    "dong_cd": "11470101"
@@ -6004,6 +8068,20 @@
    "supply_total": 557,
    "supply_sale": 537,
    "supply_rent": 20,
+   "dates": {
+    "zone_first": "2010-03-25",
+    "zone_final": "2022-02-24",
+    "committee": "2010-09-07",
+    "union": "2017-04-03",
+    "review": "2017-06-29",
+    "permit_first": "2018-11-05",
+    "permit_final": "2026-01-07",
+    "disposal_first": "2021-08-04",
+    "disposal_final": "2026-01-28",
+    "move_start": "2021-09-27",
+    "move_end": "2021-12-27",
+    "start": "2025-09-08"
+   },
    "lon": 126.81015,
    "lat": 37.57816,
    "dong_cd": "11500109"
@@ -6025,6 +8103,15 @@
    "supply_total": 1384,
    "supply_sale": 1238,
    "supply_rent": 146,
+   "dates": {
+    "zone_first": "2020-02-13",
+    "zone_final": "2020-02-13",
+    "committee": "2020-08-27",
+    "union": "2021-01-14",
+    "review": "2022-07-26",
+    "permit_first": "2025-03-24",
+    "disposal_first": "2026-03-11"
+   },
    "lon": 127.14597,
    "lat": 37.53963,
    "dong_cd": "11740105"
@@ -6046,6 +8133,17 @@
    "supply_total": 1657,
    "supply_sale": 1596,
    "supply_rent": 61,
+   "dates": {
+    "zone_first": "2017-08-17",
+    "zone_final": "2021-07-22",
+    "committee": "2018-04-26",
+    "union": "2019-07-17",
+    "review": "2020-12-22",
+    "permit_first": "2022-04-20",
+    "disposal_first": "2024-09-11",
+    "move_start": "2024-12-24",
+    "move_end": "2025-06-23"
+   },
    "lon": 126.81051,
    "lat": 37.55477,
    "dong_cd": "11500108"
@@ -6067,6 +8165,14 @@
    "supply_total": 365,
    "supply_sale": 358,
    "supply_rent": 7,
+   "dates": {
+    "zone_first": "2012-08-09",
+    "zone_final": "2025-10-10",
+    "committee": "2023-02-06",
+    "union": "2023-07-05",
+    "review": "2025-04-24",
+    "permit_first": "2026-04-29"
+   },
    "lon": 126.83022,
    "lat": 37.57479,
    "dong_cd": "11500105"
@@ -6088,6 +8194,19 @@
    "supply_total": 199,
    "supply_sale": 199,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2010-06-10",
+    "zone_final": "2018-05-17",
+    "committee": "2005-10-21",
+    "union": "2010-08-24",
+    "review": "2017-11-07",
+    "permit_first": "2018-07-12",
+    "permit_final": "2023-09-04",
+    "disposal_first": "2020-02-06",
+    "disposal_final": "2023-05-18",
+    "move_start": "2021-11-02",
+    "start": "2023-06-08"
+   },
    "lon": 127.01967,
    "lat": 37.58649,
    "dong_cd": "11290130"
@@ -6109,6 +8228,12 @@
    "supply_total": 740,
    "supply_sale": 633,
    "supply_rent": 107,
+   "dates": {
+    "zone_first": "2024-03-21",
+    "zone_final": "2025-11-27",
+    "union": "2024-08-16",
+    "review": "2026-03-19"
+   },
    "lon": 126.81451,
    "lat": 37.57019,
    "dong_cd": "11500109"
@@ -6130,6 +8255,9 @@
    "supply_total": 996,
    "supply_sale": 763,
    "supply_rent": 233,
+   "dates": {
+    "committee": "2026-02-13"
+   },
    "lon": 126.87181,
    "lat": 37.55456,
    "dong_cd": "11500101"
@@ -6151,6 +8279,12 @@
    "supply_total": 2177,
    "supply_sale": 1880,
    "supply_rent": 297,
+   "dates": {
+    "zone_first": "2010-05-13",
+    "zone_final": "2023-12-28",
+    "committee": "2006-04-27",
+    "union": "2019-08-02"
+   },
    "lon": 126.85697,
    "lat": 37.50457,
    "dong_cd": "11530106"
@@ -6172,6 +8306,18 @@
    "supply_total": 983,
    "supply_sale": 835,
    "supply_rent": 148,
+   "dates": {
+    "zone_first": "2014-03-13",
+    "zone_final": "2023-07-24",
+    "review": "2018-02-01",
+    "permit_first": "2018-12-20",
+    "permit_final": "2025-03-17",
+    "disposal_first": "2021-06-10",
+    "disposal_final": "2024-08-26",
+    "move_start": "2021-12-01",
+    "move_end": "2023-01-30",
+    "start": "2025-05-01"
+   },
    "lon": 126.8604,
    "lat": 37.50317,
    "dong_cd": "11530106"
@@ -6193,6 +8339,15 @@
    "supply_total": 1455,
    "supply_sale": 1373,
    "supply_rent": 82,
+   "dates": {
+    "zone_first": "2014-06-01",
+    "zone_final": "2025-01-23",
+    "committee": "2008-09-10",
+    "union": "2016-02-17",
+    "review": "2017-08-29",
+    "permit_first": "2018-11-15",
+    "permit_final": "2018-11-15"
+   },
    "lon": 126.82067,
    "lat": 37.49416,
    "dong_cd": "11530110"
@@ -6214,6 +8369,18 @@
    "supply_total": 447,
    "supply_sale": 408,
    "supply_rent": 39,
+   "dates": {
+    "zone_first": "2015-07-30",
+    "zone_final": "2019-11-28",
+    "committee": "2016-05-25",
+    "union": "2018-04-11",
+    "review": "2020-06-17",
+    "permit_first": "2021-05-06",
+    "permit_final": "2024-09-12",
+    "disposal_first": "2023-07-26",
+    "move_start": "2024-07-01",
+    "move_end": "2024-11-30"
+   },
    "lon": 126.84065,
    "lat": 37.49166,
    "dong_cd": "11530108"
@@ -6235,6 +8402,16 @@
    "supply_total": 675,
    "supply_sale": 675,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2016-03-31",
+    "zone_final": "2024-06-13",
+    "committee": "2017-05-02",
+    "union": "2020-04-28",
+    "review": "2021-08-31",
+    "permit_first": "2023-03-10",
+    "permit_final": "2025-03-13",
+    "disposal_first": "2026-06-11"
+   },
    "lon": 126.88773,
    "lat": 37.49422,
    "dong_cd": "11530102"
@@ -6256,6 +8433,15 @@
    "supply_total": 367,
    "supply_sale": 367,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2016-11-10",
+    "zone_final": "2022-02-22",
+    "committee": "2018-11-20",
+    "union": "2021-05-12",
+    "review": "2023-05-30",
+    "permit_first": "2024-06-05",
+    "permit_final": "2024-06-13"
+   },
    "lon": 126.85919,
    "lat": 37.50051,
    "dong_cd": "11530106"
@@ -6277,6 +8463,20 @@
    "supply_total": 3064,
    "supply_sale": 2798,
    "supply_rent": 266,
+   "dates": {
+    "zone_first": "2010-09-02",
+    "zone_final": "2024-03-21",
+    "committee": "2004-12-16",
+    "union": "2012-05-10",
+    "review": "2012-12-26",
+    "permit_first": "2013-07-29",
+    "permit_final": "2026-01-08",
+    "disposal_first": "2016-07-14",
+    "disposal_final": "2024-07-25",
+    "move_start": "2018-06-18",
+    "move_end": "2020-11-30",
+    "start": "2022-07-28"
+   },
    "lon": 126.99491,
    "lat": 37.47951,
    "dong_cd": "11650101"
@@ -6298,6 +8498,11 @@
    "supply_total": 2259,
    "supply_sale": 1650,
    "supply_rent": 609,
+   "dates": {
+    "zone_first": "2025-04-17",
+    "committee": "2025-10-01",
+    "union": "2026-05-20"
+   },
    "lon": 126.88668,
    "lat": 37.48368,
    "dong_cd": "11530103"
@@ -6319,6 +8524,11 @@
    "supply_total": 1214,
    "supply_sale": 931,
    "supply_rent": 283,
+   "dates": {
+    "zone_first": "2025-03-13",
+    "committee": "2025-10-01",
+    "union": "2026-05-28"
+   },
    "lon": 126.88902,
    "lat": 37.48273,
    "dong_cd": "11530103"
@@ -6340,6 +8550,10 @@
    "supply_total": 1469,
    "supply_sale": 1243,
    "supply_rent": 226,
+   "dates": {
+    "zone_first": "2025-04-24",
+    "committee": "2025-11-06"
+   },
    "lon": 126.86132,
    "lat": 37.50569,
    "dong_cd": "11530106"
@@ -6361,6 +8575,10 @@
    "supply_total": 522,
    "supply_sale": 453,
    "supply_rent": 69,
+   "dates": {
+    "zone_first": "2025-03-26",
+    "zone_final": "2025-03-26"
+   },
    "lon": 126.88529,
    "lat": 37.48885,
    "dong_cd": "11530102"
@@ -6382,6 +8600,12 @@
    "supply_total": 299,
    "supply_sale": 214,
    "supply_rent": 85,
+   "dates": {
+    "zone_first": "2020-02-27",
+    "review": "2022-12-22",
+    "permit_first": "2024-02-16",
+    "permit_final": "2024-08-28"
+   },
    "lon": 126.88082,
    "lat": 37.49704,
    "dong_cd": "11530102"
@@ -6403,6 +8627,10 @@
    "supply_total": 653,
    "supply_sale": 582,
    "supply_rent": 71,
+   "dates": {
+    "zone_first": "2024-03-07",
+    "zone_final": "2024-03-07"
+   },
    "lon": 126.83678,
    "lat": 37.49299,
    "dong_cd": "11530108"
@@ -6424,6 +8652,10 @@
    "supply_total": 2722,
    "supply_sale": 2219,
    "supply_rent": 503,
+   "dates": {
+    "zone_first": "2012-10-25",
+    "zone_final": "2012-10-25"
+   },
    "lon": 126.8822,
    "lat": 37.50995,
    "dong_cd": "11530101"
@@ -6445,6 +8677,10 @@
    "supply_total": 1127,
    "supply_sale": 1063,
    "supply_rent": 64,
+   "dates": {
+    "zone_first": "2023-12-28",
+    "zone_final": "2023-12-28"
+   },
    "lon": 126.82856,
    "lat": 37.50044,
    "dong_cd": "11530109"
@@ -6466,6 +8702,10 @@
    "supply_total": 440,
    "supply_sale": 407,
    "supply_rent": 33,
+   "dates": {
+    "zone_first": "2023-01-05",
+    "zone_final": "2024-12-19"
+   },
    "lon": 126.85444,
    "lat": 37.50255,
    "dong_cd": "11530106"
@@ -6487,6 +8727,12 @@
    "supply_total": 993,
    "supply_sale": 865,
    "supply_rent": 128,
+   "dates": {
+    "zone_first": "2017-02-16",
+    "union": "2018-03-15",
+    "review": "2020-05-12",
+    "permit_first": "2021-06-30"
+   },
    "lon": 126.91216,
    "lat": 37.44954,
    "dong_cd": "11545103"
@@ -6508,6 +8754,19 @@
    "supply_total": 219,
    "supply_sale": 219,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2019-12-31",
+    "zone_final": "2020-11-02",
+    "union": "2020-05-04",
+    "review": "2020-11-25",
+    "permit_first": "2022-02-28",
+    "permit_final": "2024-07-23",
+    "disposal_first": "2023-01-06",
+    "disposal_final": "2024-04-11",
+    "move_start": "2023-04-10",
+    "move_end": "2023-07-22",
+    "start": "2024-09-13"
+   },
    "lon": 126.90564,
    "lat": 37.4522,
    "dong_cd": "11545103"
@@ -6529,6 +8788,10 @@
    "supply_total": 2078,
    "supply_sale": 1720,
    "supply_rent": 358,
+   "dates": {
+    "zone_first": "2026-03-12",
+    "union": "2026-06-25"
+   },
    "lon": 126.90161,
    "lat": 37.46747,
    "dong_cd": "11545102"
@@ -6550,6 +8813,10 @@
    "supply_total": 2065,
    "supply_sale": 1711,
    "supply_rent": 354,
+   "dates": {
+    "zone_first": "2026-03-12",
+    "committee": "2025-12-12"
+   },
    "lon": 126.89407,
    "lat": 37.47055,
    "dong_cd": "11545102"
@@ -6571,6 +8838,10 @@
    "supply_total": 2072,
    "supply_sale": 1730,
    "supply_rent": 342,
+   "dates": {
+    "zone_first": "2025-01-16",
+    "union": "2025-08-21"
+   },
    "lon": 126.91391,
    "lat": 37.45431,
    "dong_cd": "11545103"
@@ -6592,6 +8863,9 @@
    "supply_total": 1170,
    "supply_sale": 945,
    "supply_rent": 225,
+   "dates": {
+    "zone_first": "2024-07-11"
+   },
    "lon": 126.90986,
    "lat": 37.44448,
    "dong_cd": "11545103"
@@ -6613,6 +8887,19 @@
    "supply_total": 812,
    "supply_sale": 735,
    "supply_rent": 77,
+   "dates": {
+    "zone_first": "2007-11-29",
+    "zone_final": "2007-11-29",
+    "committee": "2004-02-25",
+    "union": "2018-01-18",
+    "review": "2019-10-08",
+    "permit_first": "2021-05-31",
+    "permit_final": "2026-06-08",
+    "disposal_first": "2022-11-10",
+    "move_start": "2023-03-01",
+    "move_end": "2024-05-30",
+    "start": "2026-06-22"
+   },
    "lon": 126.91389,
    "lat": 37.50365,
    "dong_cd": "11560132"
@@ -6634,6 +8921,11 @@
    "supply_total": 1314,
    "supply_sale": 1095,
    "supply_rent": 219,
+   "dates": {
+    "zone_first": "2006-01-12",
+    "committee": "2009-07-27",
+    "union": "2019-06-05"
+   },
    "lon": 126.92126,
    "lat": 37.53103,
    "dong_cd": "11560110"
@@ -6655,6 +8947,11 @@
    "supply_total": 414,
    "supply_sale": 242,
    "supply_rent": 172,
+   "dates": {
+    "zone_first": "2006-01-12",
+    "committee": "2023-01-19",
+    "union": "2024-08-06"
+   },
    "lon": 126.93537,
    "lat": 37.53068,
    "dong_cd": "11560110"
@@ -6676,6 +8973,14 @@
    "supply_total": 1012,
    "supply_sale": 866,
    "supply_rent": 146,
+   "dates": {
+    "zone_first": "2024-09-26",
+    "committee": "2023-02-28",
+    "union": "2024-02-06",
+    "review": "2025-02-27",
+    "permit_first": "2025-08-28",
+    "disposal_first": "2026-05-19"
+   },
    "lon": 126.92678,
    "lat": 37.53361,
    "dong_cd": "11560110"
@@ -6697,6 +9002,12 @@
    "supply_total": 401,
    "supply_sale": 325,
    "supply_rent": 76,
+   "dates": {
+    "zone_first": "2006-01-12",
+    "zone_final": "2026-01-02",
+    "committee": "2009-03-16",
+    "union": "2022-09-29"
+   },
    "lon": 126.93752,
    "lat": 37.5271,
    "dong_cd": "11560110"
@@ -6718,6 +9029,10 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2006-01-12",
+    "committee": "2009-09-16"
+   },
    "lon": 126.93133,
    "lat": 37.53165,
    "dong_cd": "11560110"
@@ -6739,6 +9054,10 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2006-01-12",
+    "committee": "2020-08-04"
+   },
    "lon": 126.92073,
    "lat": 37.52513,
    "dong_cd": "11560110"
@@ -6760,6 +9079,9 @@
    "supply_total": 648,
    "supply_sale": 550,
    "supply_rent": 98,
+   "dates": {
+    "union": "2023-11-02"
+   },
    "lon": 126.92527,
    "lat": 37.52381,
    "dong_cd": "11560110"
@@ -6781,6 +9103,12 @@
    "supply_total": 2491,
    "supply_sale": 2147,
    "supply_rent": 344,
+   "dates": {
+    "zone_first": "2025-02-13",
+    "committee": "2008-05-14",
+    "union": "2017-07-01",
+    "review": "2025-11-13"
+   },
    "lon": 126.93192,
    "lat": 37.5228,
    "dong_cd": "11560110"
@@ -6802,6 +9130,9 @@
    "supply_total": 699,
    "supply_sale": 594,
    "supply_rent": 105,
+   "dates": {
+    "union": "2023-11-30"
+   },
    "lon": 126.92318,
    "lat": 37.52794,
    "dong_cd": "11560110"
@@ -6823,6 +9154,11 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "1976-08-21",
+    "zone_final": "2006-01-12",
+    "union": "2026-05-21"
+   },
    "lon": 126.93345,
    "lat": 37.52616,
    "dong_cd": "11560110"
@@ -6844,6 +9180,12 @@
    "supply_total": 992,
    "supply_sale": 814,
    "supply_rent": 178,
+   "dates": {
+    "zone_first": "2024-03-21",
+    "union": "2022-08-04",
+    "review": "2024-12-23",
+    "permit_first": "2025-10-31"
+   },
    "lon": 126.93102,
    "lat": 37.53516,
    "dong_cd": "11560110"
@@ -6865,6 +9207,14 @@
    "supply_total": 818,
    "supply_sale": 647,
    "supply_rent": 171,
+   "dates": {
+    "zone_first": "2005-12-22",
+    "zone_final": "2005-12-22",
+    "committee": "2010-02-17",
+    "union": "2020-11-26",
+    "review": "2024-04-30",
+    "permit_first": "2025-05-14"
+   },
    "lon": 126.90707,
    "lat": 37.52108,
    "dong_cd": "11560106"
@@ -6886,6 +9236,12 @@
    "supply_total": 1182,
    "supply_sale": 947,
    "supply_rent": 235,
+   "dates": {
+    "zone_first": "2005-12-22",
+    "zone_final": "2005-12-22",
+    "committee": "2018-06-14",
+    "union": "2019-11-19"
+   },
    "lon": 126.90615,
    "lat": 37.52146,
    "dong_cd": "11560106"
@@ -6907,6 +9263,19 @@
    "supply_total": 659,
    "supply_sale": 398,
    "supply_rent": 261,
+   "dates": {
+    "zone_first": "2005-12-22",
+    "zone_final": "2005-12-22",
+    "committee": "2008-06-13",
+    "union": "2010-04-28",
+    "review": "2018-06-12",
+    "permit_first": "2019-12-30",
+    "permit_final": "2023-10-19",
+    "disposal_first": "2021-07-12",
+    "move_start": "2021-09-24",
+    "move_end": "2022-11-23",
+    "start": "2025-05-13"
+   },
    "lon": 126.90674,
    "lat": 37.52037,
    "dong_cd": "11560106"
@@ -6928,6 +9297,14 @@
    "supply_total": 218,
    "supply_sale": 149,
    "supply_rent": 69,
+   "dates": {
+    "zone_first": "2005-12-22",
+    "zone_final": "2005-12-22",
+    "committee": "2008-02-05",
+    "union": "2008-04-08",
+    "review": "2021-04-15",
+    "permit_first": "2024-06-07"
+   },
    "lon": 126.90714,
    "lat": 37.5243,
    "dong_cd": "11560108"
@@ -6949,6 +9326,12 @@
    "supply_total": 354,
    "supply_sale": 324,
    "supply_rent": 30,
+   "dates": {
+    "zone_first": "2020-12-03",
+    "zone_final": "2020-12-03",
+    "committee": "2022-01-19",
+    "union": "2024-11-28"
+   },
    "lon": 126.89683,
    "lat": 37.51727,
    "dong_cd": "11560121"
@@ -6970,6 +9353,14 @@
    "supply_total": 488,
    "supply_sale": 436,
    "supply_rent": 52,
+   "dates": {
+    "zone_first": "2013-09-05",
+    "zone_final": "2013-09-05",
+    "committee": "2009-08-26",
+    "union": "2017-08-26",
+    "review": "2020-10-13",
+    "permit_first": "2021-07-23"
+   },
    "lon": 126.89369,
    "lat": 37.51279,
    "dong_cd": "11560120"
@@ -6991,6 +9382,17 @@
    "supply_total": 324,
    "supply_sale": 284,
    "supply_rent": 40,
+   "dates": {
+    "zone_first": "2015-11-19",
+    "zone_final": "2015-11-19",
+    "union": "2017-12-21",
+    "review": "2020-09-15",
+    "permit_first": "2021-05-20",
+    "disposal_first": "2023-08-17",
+    "move_start": "2024-08-26",
+    "move_end": "2025-01-27",
+    "start": "2026-03-03"
+   },
    "lon": 126.88394,
    "lat": 37.51664,
    "dong_cd": "11560123"
@@ -7012,6 +9414,13 @@
    "supply_total": 562,
    "supply_sale": 468,
    "supply_rent": 94,
+   "dates": {
+    "zone_first": "2015-08-13",
+    "zone_final": "2015-08-13",
+    "committee": "2016-06-11",
+    "union": "2018-01-26",
+    "review": "2020-09-15"
+   },
    "lon": 126.915,
    "lat": 37.50608,
    "dong_cd": "11560132"
@@ -7033,6 +9442,13 @@
    "supply_total": 1212,
    "supply_sale": 1104,
    "supply_rent": 108,
+   "dates": {
+    "zone_first": "2020-07-02",
+    "zone_final": "2020-07-02",
+    "union": "2020-09-24",
+    "review": "2023-07-25",
+    "permit_first": "2024-11-14"
+   },
    "lon": 126.91187,
    "lat": 37.50735,
    "dong_cd": "11560132"
@@ -7054,6 +9470,15 @@
    "supply_total": 557,
    "supply_sale": 353,
    "supply_rent": 204,
+   "dates": {
+    "zone_first": "2009-09-24",
+    "zone_final": "2023-12-28",
+    "committee": "2008-08-29",
+    "union": "2010-04-12",
+    "review": "2025-02-27",
+    "permit_first": "2010-12-02",
+    "permit_final": "2025-12-18"
+   },
    "lon": 126.88449,
    "lat": 37.52342,
    "dong_cd": "11560126"
@@ -7075,6 +9500,13 @@
    "supply_total": 563,
    "supply_sale": 507,
    "supply_rent": 56,
+   "dates": {
+    "zone_first": "2011-06-30",
+    "zone_final": "2011-06-30",
+    "committee": "2009-04-24",
+    "union": "2020-12-08",
+    "review": "2026-03-05"
+   },
    "lon": 126.88871,
    "lat": 37.5232,
    "dong_cd": "11560125"
@@ -7096,6 +9528,11 @@
    "supply_total": 585,
    "supply_sale": 499,
    "supply_rent": 86,
+   "dates": {
+    "zone_first": "2022-11-17",
+    "zone_final": "2022-11-17",
+    "union": "2023-02-23"
+   },
    "lon": 126.92617,
    "lat": 37.53033,
    "dong_cd": "11560110"
@@ -7117,6 +9554,9 @@
    "supply_total": 498,
    "supply_sale": 437,
    "supply_rent": 61,
+   "dates": {
+    "zone_first": "2025-05-22"
+   },
    "lon": 126.93024,
    "lat": 37.52868,
    "dong_cd": "11560110"
@@ -7138,6 +9578,10 @@
    "supply_total": 578,
    "supply_sale": 490,
    "supply_rent": 88,
+   "dates": {
+    "zone_first": "2025-04-03",
+    "committee": "2025-06-02"
+   },
    "lon": 126.9288,
    "lat": 37.52552,
    "dong_cd": "11560110"
@@ -7159,6 +9603,20 @@
    "supply_total": 550,
    "supply_sale": 479,
    "supply_rent": 71,
+   "dates": {
+    "zone_first": "2014-07-10",
+    "zone_final": "2014-07-10",
+    "committee": "2009-09-03",
+    "union": "2017-11-24",
+    "review": "2019-03-12",
+    "permit_first": "2019-12-30",
+    "permit_final": "2024-01-15",
+    "disposal_first": "2022-04-13",
+    "disposal_final": "2025-01-20",
+    "move_start": "2022-09-05",
+    "move_end": "2023-02-28",
+    "start": "2024-08-05"
+   },
    "lon": 126.89915,
    "lat": 37.52905,
    "dong_cd": "11560114"
@@ -7180,6 +9638,14 @@
    "supply_total": 703,
    "supply_sale": 628,
    "supply_rent": 75,
+   "dates": {
+    "zone_first": "2015-07-30",
+    "zone_final": "2015-07-30",
+    "committee": "2016-06-10",
+    "union": "2018-08-20",
+    "review": "2023-08-26",
+    "permit_first": "2025-03-13"
+   },
    "lon": 126.90121,
    "lat": 37.5321,
    "dong_cd": "11560115"
@@ -7201,6 +9667,9 @@
    "supply_total": 2500,
    "supply_sale": 1874,
    "supply_rent": 626,
+   "dates": {
+    "zone_first": "2026-01-08"
+   },
    "lon": 126.90061,
    "lat": 37.50914,
    "dong_cd": "11560118"
@@ -7222,6 +9691,11 @@
    "supply_total": 737,
    "supply_sale": 518,
    "supply_rent": 219,
+   "dates": {
+    "zone_first": "2025-04-10",
+    "zone_final": "2025-04-10",
+    "committee": "2025-12-10"
+   },
    "lon": 126.90274,
    "lat": 37.53473,
    "dong_cd": "11560116"
@@ -7243,6 +9717,15 @@
    "supply_total": 2550,
    "supply_sale": 1901,
    "supply_rent": 649,
+   "dates": {
+    "zone_first": "2009-08-20",
+    "zone_final": "2024-09-26",
+    "committee": "2007-08-24",
+    "union": "2020-03-04",
+    "review": "2024-03-04",
+    "permit_first": "2025-09-12",
+    "permit_final": "2026-01-12"
+   },
    "lon": 126.91584,
    "lat": 37.50837,
    "dong_cd": "11560132"
@@ -7264,6 +9747,20 @@
    "supply_total": 2451,
    "supply_sale": 2083,
    "supply_rent": 368,
+   "dates": {
+    "zone_first": "2009-05-07",
+    "zone_final": "2024-11-07",
+    "committee": "2005-04-27",
+    "union": "2011-12-01",
+    "review": "2019-06-19",
+    "permit_first": "2017-01-26",
+    "permit_final": "2020-10-21",
+    "disposal_first": "2019-05-23",
+    "disposal_final": "2023-05-11",
+    "move_start": "2019-08-07",
+    "move_end": "2019-11-07",
+    "start": "2022-09-21"
+   },
    "lon": 126.92468,
    "lat": 37.61225,
    "dong_cd": "11380106"
@@ -7285,6 +9782,12 @@
    "supply_total": 999,
    "supply_sale": 804,
    "supply_rent": 195,
+   "dates": {
+    "zone_first": "2021-06-10",
+    "zone_final": "2021-06-10",
+    "committee": "2022-08-09",
+    "union": "2023-07-28"
+   },
    "lon": 126.90362,
    "lat": 37.51791,
    "dong_cd": "11560105"
@@ -7306,6 +9809,13 @@
    "supply_total": 141,
    "supply_sale": 125,
    "supply_rent": 16,
+   "dates": {
+    "zone_first": "2020-11-26",
+    "zone_final": "2020-11-26",
+    "union": "2021-03-11",
+    "review": "2021-05-13",
+    "permit_first": "2022-03-04"
+   },
    "lon": 126.89436,
    "lat": 37.51827,
    "dong_cd": "11560121"
@@ -7327,6 +9837,12 @@
    "supply_total": 1114,
    "supply_sale": 915,
    "supply_rent": 199,
+   "dates": {
+    "zone_first": "2013-07-11",
+    "zone_final": "2013-07-11",
+    "committee": "2019-05-28",
+    "union": "2023-04-04"
+   },
    "lon": 126.88992,
    "lat": 37.51454,
    "dong_cd": "11560122"
@@ -7348,6 +9864,10 @@
    "supply_total": 1026,
    "supply_sale": 868,
    "supply_rent": 158,
+   "dates": {
+    "zone_first": "2025-03-27",
+    "committee": "2025-11-13"
+   },
    "lon": 126.90015,
    "lat": 37.49543,
    "dong_cd": "11560133"
@@ -7369,6 +9889,10 @@
    "supply_total": 654,
    "supply_sale": 428,
    "supply_rent": 226,
+   "dates": {
+    "zone_first": "2025-06-19",
+    "committee": "2026-03-09"
+   },
    "lon": 126.91117,
    "lat": 37.50233,
    "dong_cd": "11560132"
@@ -7390,6 +9914,13 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2020-11-26",
+    "zone_final": "2024-08-29",
+    "review": "2024-12-23",
+    "permit_first": "2025-06-19",
+    "disposal_first": "2026-03-16"
+   },
    "lon": 126.89596,
    "lat": 37.51536,
    "dong_cd": "11560121"
@@ -7411,6 +9942,10 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2013-07-11",
+    "zone_final": "2025-03-13"
+   },
    "lon": 126.89642,
    "lat": 37.51269,
    "dong_cd": "11560119"
@@ -7432,6 +9967,15 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2013-07-11",
+    "zone_final": "2022-08-08",
+    "union": "2023-02-07",
+    "review": "2022-09-22",
+    "permit_first": "2023-02-27",
+    "permit_final": "2025-07-11",
+    "disposal_first": "2023-06-01"
+   },
    "lon": 126.89767,
    "lat": 37.51226,
    "dong_cd": "11560119"
@@ -7453,6 +9997,10 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2013-07-11",
+    "zone_final": "2023-05-25"
+   },
    "lon": 126.89228,
    "lat": 37.51337,
    "dong_cd": "11560120"
@@ -7474,6 +10022,11 @@
    "supply_total": 1483,
    "supply_sale": 1042,
    "supply_rent": 441,
+   "dates": {
+    "zone_first": "2007-11-29",
+    "zone_final": "2024-12-26",
+    "union": "2025-05-01"
+   },
    "lon": 126.90957,
    "lat": 37.50551,
    "dong_cd": "11560132"
@@ -7495,6 +10048,17 @@
    "supply_total": 792,
    "supply_sale": 698,
    "supply_rent": 94,
+   "dates": {
+    "zone_first": "2017-03-16",
+    "zone_final": "2026-04-02",
+    "committee": "2003-11-14",
+    "union": "2017-11-24",
+    "review": "2020-07-28",
+    "permit_first": "2022-12-28",
+    "disposal_first": "2025-12-19",
+    "move_start": "2026-07-01",
+    "move_end": "2026-10-31"
+   },
    "lon": 127.04342,
    "lat": 37.48995,
    "dong_cd": "11680118"
@@ -7516,6 +10080,9 @@
    "supply_total": 937,
    "supply_sale": 702,
    "supply_rent": 235,
+   "dates": {
+    "zone_first": "2026-06-12"
+   },
    "lon": 126.90809,
    "lat": 37.50789,
    "dong_cd": "11560132"
@@ -7537,6 +10104,13 @@
    "supply_total": 999,
    "supply_sale": 599,
    "supply_rent": 400,
+   "dates": {
+    "zone_first": "2018-06-28",
+    "zone_final": "2024-05-16",
+    "committee": "2019-05-27",
+    "union": "2021-07-05",
+    "review": "2024-02-07"
+   },
    "lon": 126.91234,
    "lat": 37.50987,
    "dong_cd": "11560132"
@@ -7558,6 +10132,11 @@
    "supply_total": 258,
    "supply_sale": 198,
    "supply_rent": 60,
+   "dates": {
+    "zone_first": "2013-11-07",
+    "zone_final": "2013-11-07",
+    "committee": "2018-07-31"
+   },
    "lon": 126.88289,
    "lat": 37.52407,
    "dong_cd": "11560126"
@@ -7579,6 +10158,10 @@
    "supply_total": 592,
    "supply_sale": 381,
    "supply_rent": 211,
+   "dates": {
+    "zone_first": "2026-05-22",
+    "committee": "2026-06-15"
+   },
    "lon": 126.91895,
    "lat": 37.50762,
    "dong_cd": "11560132"
@@ -7600,6 +10183,15 @@
    "supply_total": 1098,
    "supply_sale": 978,
    "supply_rent": 120,
+   "dates": {
+    "zone_first": "2017-11-16",
+    "zone_final": "2024-11-21",
+    "committee": "2018-05-23",
+    "union": "2019-04-29",
+    "review": "2022-04-26",
+    "permit_first": "2024-02-28",
+    "disposal_first": "2026-02-03"
+   },
    "lon": 127.11602,
    "lat": 37.49746,
    "dong_cd": "11710107"
@@ -7621,6 +10213,14 @@
    "supply_total": 1104,
    "supply_sale": 914,
    "supply_rent": 190,
+   "dates": {
+    "zone_first": "2006-03-30",
+    "zone_final": "2006-03-30",
+    "committee": "2005-12-26",
+    "union": "2007-06-22",
+    "review": "2023-09-26",
+    "permit_first": "2024-12-26"
+   },
    "lon": 127.0539,
    "lat": 37.58113,
    "dong_cd": "11230104"
@@ -7642,6 +10242,20 @@
    "supply_total": 1499,
    "supply_sale": 1237,
    "supply_rent": 262,
+   "dates": {
+    "zone_first": "2009-12-10",
+    "zone_final": "2023-10-12",
+    "committee": "2010-03-25",
+    "union": "2011-03-17",
+    "review": "2017-10-24",
+    "permit_first": "2014-09-01",
+    "permit_final": "2025-12-24",
+    "disposal_first": "2021-01-25",
+    "disposal_final": "2026-03-11",
+    "move_start": "2021-06-01",
+    "move_end": "2023-02-17",
+    "start": "2025-06-27"
+   },
    "lon": 126.94504,
    "lat": 37.50999,
    "dong_cd": "11590101"
@@ -7663,6 +10277,16 @@
    "supply_total": 727,
    "supply_sale": 597,
    "supply_rent": 130,
+   "dates": {
+    "zone_first": "2009-12-10",
+    "committee": "2010-02-26",
+    "union": "2016-02-11",
+    "review": "2019-05-28",
+    "permit_first": "2021-02-26",
+    "disposal_first": "2023-09-25",
+    "move_start": "2024-04-22",
+    "move_end": "2026-03-31"
+   },
    "lon": 126.93854,
    "lat": 37.51112,
    "dong_cd": "11590101"
@@ -7684,6 +10308,20 @@
    "supply_total": 404,
    "supply_sale": 299,
    "supply_rent": 105,
+   "dates": {
+    "zone_first": "2009-12-10",
+    "zone_final": "2023-01-26",
+    "committee": "2010-02-04",
+    "union": "2010-06-24",
+    "review": "2024-01-09",
+    "permit_first": "2014-08-08",
+    "permit_final": "2025-05-01",
+    "disposal_first": "2021-03-08",
+    "disposal_final": "2021-03-08",
+    "move_start": "2021-09-01",
+    "move_end": "2022-06-30",
+    "start": "2025-11-14"
+   },
    "lon": 126.94044,
    "lat": 37.51264,
    "dong_cd": "11590101"
@@ -7705,6 +10343,17 @@
    "supply_total": 835,
    "supply_sale": 709,
    "supply_rent": 126,
+   "dates": {
+    "zone_first": "2009-12-10",
+    "committee": "2010-06-29",
+    "union": "2015-04-02",
+    "review": "2017-06-13",
+    "permit_first": "2018-04-30",
+    "permit_final": "2025-02-25",
+    "disposal_first": "2022-12-19",
+    "move_start": "2023-12-12",
+    "move_end": "2024-08-31"
+   },
    "lon": 126.9437,
    "lat": 37.51347,
    "dong_cd": "11590101"
@@ -7726,6 +10375,20 @@
    "supply_total": 987,
    "supply_sale": 815,
    "supply_rent": 172,
+   "dates": {
+    "zone_first": "2010-06-03",
+    "zone_final": "2026-02-13",
+    "committee": "2010-07-14",
+    "union": "2011-11-14",
+    "review": "2017-08-01",
+    "permit_first": "2018-09-19",
+    "permit_final": "2025-05-27",
+    "disposal_first": "2021-12-29",
+    "disposal_final": "2021-12-29",
+    "move_start": "2022-09-26",
+    "move_end": "2024-11-22",
+    "start": "2025-10-30"
+   },
    "lon": 126.92548,
    "lat": 37.50877,
    "dong_cd": "11590108"
@@ -7747,6 +10410,17 @@
    "supply_total": 576,
    "supply_sale": 478,
    "supply_rent": 98,
+   "dates": {
+    "zone_first": "2010-06-03",
+    "committee": "2011-06-03",
+    "union": "2013-02-07",
+    "review": "2015-08-18",
+    "permit_first": "2017-06-09",
+    "permit_final": "2025-08-21",
+    "disposal_first": "2024-05-07",
+    "move_start": "2024-11-01",
+    "move_end": "2025-12-31"
+   },
    "lon": 126.93003,
    "lat": 37.50691,
    "dong_cd": "11590108"
@@ -7768,6 +10442,12 @@
    "supply_total": 493,
    "supply_sale": 493,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2008-09-11",
+    "zone_final": "2020-01-23",
+    "committee": "2009-01-15",
+    "union": "2022-03-31"
+   },
    "lon": 126.96383,
    "lat": 37.5055,
    "dong_cd": "11590105"
@@ -7789,6 +10469,20 @@
    "supply_total": 1540,
    "supply_sale": 1278,
    "supply_rent": 262,
+   "dates": {
+    "zone_first": "2009-09-11",
+    "zone_final": "2025-11-27",
+    "committee": "2008-06-20",
+    "union": "2013-03-28",
+    "review": "2024-04-09",
+    "permit_first": "2017-11-30",
+    "permit_final": "2025-11-27",
+    "disposal_first": "2019-10-23",
+    "disposal_final": "2024-01-11",
+    "move_start": "2022-08-18",
+    "move_end": "2023-02-18",
+    "start": "2025-04-04"
+   },
    "lon": 126.96264,
    "lat": 37.50289,
    "dong_cd": "11590105"
@@ -7810,6 +10504,11 @@
    "supply_total": 1012,
    "supply_sale": 660,
    "supply_rent": 352,
+   "dates": {
+    "zone_first": "2008-09-11",
+    "zone_final": "2025-11-27",
+    "union": "2021-09-13"
+   },
    "lon": 126.96046,
    "lat": 37.50688,
    "dong_cd": "11590105"
@@ -7831,6 +10530,20 @@
    "supply_total": 1515,
    "supply_sale": 1249,
    "supply_rent": 266,
+   "dates": {
+    "zone_first": "2012-07-26",
+    "zone_final": "2025-08-21",
+    "committee": "2014-07-28",
+    "union": "2015-12-01",
+    "review": "2020-06-23",
+    "permit_first": "2021-03-18",
+    "permit_final": "2025-08-28",
+    "disposal_first": "2022-08-16",
+    "disposal_final": "2023-06-14",
+    "move_start": "2022-11-24",
+    "move_end": "2024-01-08",
+    "start": "2026-02-06"
+   },
    "lon": 126.96473,
    "lat": 37.50797,
    "dong_cd": "11590105"
@@ -7852,6 +10565,10 @@
    "supply_total": 1080,
    "supply_sale": 828,
    "supply_rent": 252,
+   "dates": {
+    "zone_first": "2025-10-02",
+    "union": "2025-11-20"
+   },
    "lon": 126.95364,
    "lat": 37.51247,
    "dong_cd": "11590104"
@@ -7873,6 +10590,10 @@
    "supply_total": 642,
    "supply_sale": 527,
    "supply_rent": 115,
+   "dates": {
+    "zone_first": "2026-01-15",
+    "committee": "2026-01-28"
+   },
    "lon": 126.9697,
    "lat": 37.48757,
    "dong_cd": "11590107"
@@ -7894,6 +10615,10 @@
    "supply_total": 856,
    "supply_sale": 715,
    "supply_rent": 141,
+   "dates": {
+    "zone_first": "2026-01-22",
+    "committee": "2026-01-07"
+   },
    "lon": 126.97275,
    "lat": 37.48198,
    "dong_cd": "11590107"
@@ -7915,6 +10640,14 @@
    "supply_total": 530,
    "supply_sale": 495,
    "supply_rent": 35,
+   "dates": {
+    "zone_first": "2017-03-02",
+    "zone_final": "2025-06-12",
+    "committee": "2017-11-15",
+    "union": "2018-11-21",
+    "review": "2022-12-21",
+    "permit_first": "2024-02-14"
+   },
    "lon": 126.97442,
    "lat": 37.48564,
    "dong_cd": "11590107"
@@ -7936,6 +10669,10 @@
    "supply_total": 1191,
    "supply_sale": 1040,
    "supply_rent": 151,
+   "dates": {
+    "zone_first": "2025-04-03",
+    "union": "2025-10-02"
+   },
    "lon": 126.94711,
    "lat": 37.49873,
    "dong_cd": "11590102"
@@ -7957,6 +10694,11 @@
    "supply_total": 3204,
    "supply_sale": 2704,
    "supply_rent": 500,
+   "dates": {
+    "zone_first": "2025-04-03",
+    "union": "2025-06-05",
+    "review": "2026-05-21"
+   },
    "lon": 126.94018,
    "lat": 37.50156,
    "dong_cd": "11590102"
@@ -7978,6 +10720,19 @@
    "supply_total": 1430,
    "supply_sale": 1246,
    "supply_rent": 184,
+   "dates": {
+    "zone_first": "2008-04-10",
+    "zone_final": "2019-10-31",
+    "committee": "2008-04-24",
+    "union": "2008-08-27",
+    "review": "2017-08-22",
+    "permit_first": "2018-09-20",
+    "permit_final": "2025-07-03",
+    "disposal_first": "2021-04-29",
+    "move_start": "2021-10-25",
+    "move_end": "2022-12-30",
+    "start": "2026-05-06"
+   },
    "lon": 126.92624,
    "lat": 37.46186,
    "dong_cd": "11620102"
@@ -7999,6 +10754,14 @@
    "supply_total": 4185,
    "supply_sale": 3554,
    "supply_rent": 631,
+   "dates": {
+    "zone_first": "2008-04-10",
+    "zone_final": "2024-06-20",
+    "committee": "2016-03-24",
+    "union": "2019-11-21",
+    "review": "2023-02-27",
+    "permit_first": "2025-03-11"
+   },
    "lon": 126.94103,
    "lat": 37.46861,
    "dong_cd": "11620102"
@@ -8020,6 +10783,14 @@
    "supply_total": 807,
    "supply_sale": 740,
    "supply_rent": 67,
+   "dates": {
+    "zone_first": "2009-11-26",
+    "zone_final": "2022-08-26",
+    "committee": "2007-12-17",
+    "union": "2019-11-13",
+    "review": "2023-07-25",
+    "permit_first": "2025-05-14"
+   },
    "lon": 126.95675,
    "lat": 37.478,
    "dong_cd": "11620101"
@@ -8041,6 +10812,14 @@
    "supply_total": 920,
    "supply_sale": 681,
    "supply_rent": 239,
+   "dates": {
+    "zone_first": "2023-04-27",
+    "zone_final": "2023-04-27",
+    "union": "2023-06-16",
+    "review": "2024-03-04",
+    "permit_first": "2024-10-25",
+    "disposal_first": "2026-04-03"
+   },
    "lon": 127.02088,
    "lat": 37.61649,
    "dong_cd": "11305101"
@@ -8062,6 +10841,14 @@
    "supply_total": 1571,
    "supply_sale": 1311,
    "supply_rent": 260,
+   "dates": {
+    "zone_first": "2014-06-19",
+    "zone_final": "2024-04-18",
+    "committee": "2009-09-09",
+    "union": "2020-09-29",
+    "review": "2023-08-29",
+    "permit_first": "2025-05-30"
+   },
    "lon": 126.95413,
    "lat": 37.47223,
    "dong_cd": "11620101"
@@ -8083,6 +10870,15 @@
    "supply_total": 490,
    "supply_sale": 437,
    "supply_rent": 53,
+   "dates": {
+    "zone_first": "2010-12-16",
+    "zone_final": "2022-09-29",
+    "committee": "2004-02-27",
+    "union": "2010-10-27",
+    "review": "2023-11-28",
+    "permit_first": "2025-03-13",
+    "permit_final": "2025-03-13"
+   },
    "lon": 126.93168,
    "lat": 37.46622,
    "dong_cd": "11620102"
@@ -8104,6 +10900,12 @@
    "supply_total": 601,
    "supply_sale": 551,
    "supply_rent": 50,
+   "dates": {
+    "zone_first": "2018-11-08",
+    "zone_final": "2022-11-24",
+    "committee": "2019-10-28",
+    "union": "2020-12-30"
+   },
    "lon": 126.93645,
    "lat": 37.45748,
    "dong_cd": "11620102"
@@ -8125,6 +10927,14 @@
    "supply_total": 306,
    "supply_sale": 275,
    "supply_rent": 31,
+   "dates": {
+    "zone_first": "2019-12-16",
+    "zone_final": "2022-11-03",
+    "committee": "2007-06-05",
+    "union": "2020-11-05",
+    "review": "2022-05-26",
+    "permit_first": "2023-07-13"
+   },
    "lon": 126.93906,
    "lat": 37.46321,
    "dong_cd": "11620102"
@@ -8146,6 +10956,12 @@
    "supply_total": 464,
    "supply_sale": 299,
    "supply_rent": 165,
+   "dates": {
+    "zone_first": "2009-12-24",
+    "zone_final": "2025-10-23",
+    "committee": "2006-03-30",
+    "union": "2022-02-10"
+   },
    "lon": 126.95874,
    "lat": 37.48343,
    "dong_cd": "11620101"
@@ -8167,6 +10983,10 @@
    "supply_total": 3973,
    "supply_sale": 3349,
    "supply_rent": 624,
+   "dates": {
+    "zone_first": "2026-02-26",
+    "union": "2026-06-04"
+   },
    "lon": 126.93278,
    "lat": 37.47217,
    "dong_cd": "11620102"
@@ -8188,6 +11008,9 @@
    "supply_total": 957,
    "supply_sale": 768,
    "supply_rent": 189,
+   "dates": {
+    "zone_first": "2026-05-28"
+   },
    "lon": 126.94837,
    "lat": 37.46685,
    "dong_cd": "11620102"
@@ -8209,6 +11032,9 @@
    "supply_total": 1402,
    "supply_sale": 1111,
    "supply_rent": 291,
+   "dates": {
+    "zone_first": "2024-09-26"
+   },
    "lon": 126.94489,
    "lat": 37.45863,
    "dong_cd": "11620102"
@@ -8230,6 +11056,10 @@
    "supply_total": 2257,
    "supply_sale": 1917,
    "supply_rent": 340,
+   "dates": {
+    "zone_first": "2026-02-26",
+    "committee": "2026-02-10"
+   },
    "lon": 126.93003,
    "lat": 37.45437,
    "dong_cd": "11620102"
@@ -8251,6 +11081,20 @@
    "supply_total": 5007,
    "supply_sale": 4794,
    "supply_rent": 213,
+   "dates": {
+    "zone_first": "2017-04-27",
+    "zone_final": "2022-06-23",
+    "committee": "2011-12-28",
+    "union": "2013-09-11",
+    "review": "2017-07-04",
+    "permit_first": "2017-09-27",
+    "permit_final": "2024-09-03",
+    "disposal_first": "2018-12-03",
+    "disposal_final": "2026-02-12",
+    "move_start": "2021-06-01",
+    "move_end": "2021-11-30",
+    "start": "2024-03-29"
+   },
    "lon": 127.00169,
    "lat": 37.50492,
    "dong_cd": "11650107"
@@ -8272,6 +11116,20 @@
    "supply_total": 543,
    "supply_sale": 517,
    "supply_rent": 26,
+   "dates": {
+    "zone_first": "2008-10-23",
+    "zone_final": "2020-11-11",
+    "committee": "2006-08-03",
+    "union": "2009-11-26",
+    "review": "2021-03-16",
+    "permit_first": "2013-01-09",
+    "permit_final": "2024-05-27",
+    "disposal_first": "2018-05-02",
+    "disposal_final": "2024-10-02",
+    "move_start": "2020-10-28",
+    "move_end": "2022-11-04",
+    "start": "2023-08-25"
+   },
    "lon": 126.85589,
    "lat": 37.55033,
    "dong_cd": "11500102"
@@ -8293,6 +11151,19 @@
    "supply_total": 2228,
    "supply_sale": 1903,
    "supply_rent": 325,
+   "dates": {
+    "zone_first": "2015-02-17",
+    "zone_final": "2023-07-20",
+    "committee": "2015-11-23",
+    "union": "2016-07-29",
+    "review": "2017-04-25",
+    "permit_first": "2017-09-06",
+    "permit_final": "2025-10-02",
+    "disposal_first": "2018-09-03",
+    "disposal_final": "2025-12-26",
+    "move_start": "2021-03-30",
+    "move_end": "2024-12-04"
+   },
    "lon": 126.99348,
    "lat": 37.47637,
    "dong_cd": "11650101"
@@ -8314,6 +11185,18 @@
    "supply_total": 492,
    "supply_sale": 440,
    "supply_rent": 52,
+   "dates": {
+    "zone_first": "2014-07-10",
+    "zone_final": "2022-10-06",
+    "committee": "2015-01-22",
+    "union": "2016-04-25",
+    "review": "2024-08-27",
+    "permit_first": "2017-06-20",
+    "permit_final": "2025-07-29",
+    "disposal_first": "2017-12-28",
+    "move_start": "2021-10-01",
+    "move_end": "2022-09-07"
+   },
    "lon": 126.99599,
    "lat": 37.48248,
    "dong_cd": "11650101"
@@ -8335,6 +11218,19 @@
    "supply_total": 308,
    "supply_sale": 260,
    "supply_rent": 48,
+   "dates": {
+    "zone_first": "2017-07-20",
+    "zone_final": "2022-04-22",
+    "committee": "2018-01-10",
+    "union": "2018-06-19",
+    "review": "2019-09-10",
+    "permit_first": "2020-09-16",
+    "permit_final": "2025-12-30",
+    "disposal_first": "2022-10-25",
+    "move_start": "2022-12-12",
+    "move_end": "2023-01-31",
+    "start": "2024-02-06"
+   },
    "lon": 127.04557,
    "lat": 37.48601,
    "dong_cd": "11680118"
@@ -8356,6 +11252,14 @@
    "supply_total": 316,
    "supply_sale": 299,
    "supply_rent": 17,
+   "dates": {
+    "zone_first": "2012-07-26",
+    "zone_final": "2023-12-28",
+    "committee": "2006-05-04",
+    "union": "2021-01-11",
+    "review": "2023-06-28",
+    "permit_first": "2024-06-25"
+   },
    "lon": 126.99086,
    "lat": 37.48117,
    "dong_cd": "11650101"
@@ -8377,6 +11281,20 @@
    "supply_total": 707,
    "supply_sale": 621,
    "supply_rent": 86,
+   "dates": {
+    "zone_first": "2012-02-09",
+    "zone_final": "2025-09-11",
+    "committee": "2009-09-28",
+    "union": "2017-12-04",
+    "review": "2018-09-18",
+    "permit_first": "2019-05-23",
+    "permit_final": "2024-09-25",
+    "disposal_first": "2021-12-16",
+    "disposal_final": "2025-12-12",
+    "move_start": "2022-06-13",
+    "move_end": "2022-11-08",
+    "start": "2023-11-21"
+   },
    "lon": 126.98788,
    "lat": 37.47878,
    "dong_cd": "11650101"
@@ -8398,6 +11316,9 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "committee": "2005-06-29"
+   },
    "lon": 126.98996,
    "lat": 37.47466,
    "dong_cd": "11650101"
@@ -8419,6 +11340,18 @@
    "supply_total": 843,
    "supply_sale": 734,
    "supply_rent": 109,
+   "dates": {
+    "zone_first": "2020-05-14",
+    "zone_final": "2024-05-09",
+    "committee": "2020-09-02",
+    "union": "2020-12-31",
+    "review": "2025-07-07",
+    "permit_first": "2022-07-08",
+    "permit_final": "2026-03-12",
+    "disposal_first": "2023-10-12",
+    "move_start": "2023-10-12",
+    "move_end": "2024-01-12"
+   },
    "lon": 126.99146,
    "lat": 37.48443,
    "dong_cd": "11650101"
@@ -8440,6 +11373,12 @@
    "supply_total": 920,
    "supply_sale": 785,
    "supply_rent": 135,
+   "dates": {
+    "zone_first": "2016-09-08",
+    "zone_final": "2024-12-26",
+    "committee": "2004-05-14",
+    "union": "2019-03-15"
+   },
    "lon": 126.99811,
    "lat": 37.477,
    "dong_cd": "11650101"
@@ -8461,6 +11400,12 @@
    "supply_total": 317,
    "supply_sale": 271,
    "supply_rent": 46,
+   "dates": {
+    "zone_first": "2022-10-06",
+    "committee": "2017-03-02",
+    "union": "2020-09-09",
+    "review": "2024-02-13"
+   },
    "lon": 126.99837,
    "lat": 37.50573,
    "dong_cd": "11650107"
@@ -8482,6 +11427,20 @@
    "supply_total": 1161,
    "supply_sale": 1161,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2004-12-27",
+    "zone_final": "2024-04-11",
+    "committee": "2003-12-19",
+    "union": "2015-04-10",
+    "review": "2016-08-23",
+    "permit_first": "2017-03-31",
+    "permit_final": "2024-04-15",
+    "disposal_first": "2018-05-15",
+    "disposal_final": "2025-05-01",
+    "move_start": "2023-08-07",
+    "move_end": "2023-12-03",
+    "start": "2024-12-31"
+   },
    "lon": 127.0209,
    "lat": 37.48838,
    "dong_cd": "11650108"
@@ -8503,6 +11462,15 @@
    "supply_total": 2200,
    "supply_sale": 1774,
    "supply_rent": 426,
+   "dates": {
+    "zone_first": "2008-09-11",
+    "zone_final": "2026-03-19",
+    "committee": "2009-08-24",
+    "union": "2010-05-07",
+    "review": "2020-04-14",
+    "permit_first": "2021-09-01",
+    "permit_final": "2023-07-17"
+   },
    "lon": 127.06564,
    "lat": 37.6765,
    "dong_cd": "11350105"
@@ -8524,6 +11492,17 @@
    "supply_total": 1029,
    "supply_sale": 1029,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2009-09-24",
+    "zone_final": "2026-02-12",
+    "committee": "2006-12-04",
+    "union": "2017-08-10",
+    "review": "2020-02-11",
+    "permit_first": "2021-06-14",
+    "permit_final": "2021-06-14",
+    "disposal_first": "2023-09-06",
+    "disposal_final": "2023-09-06"
+   },
    "lon": 127.06011,
    "lat": 37.62823,
    "dong_cd": "11350102"
@@ -8545,6 +11524,20 @@
    "supply_total": 1670,
    "supply_sale": 1365,
    "supply_rent": 305,
+   "dates": {
+    "zone_first": "2007-09-27",
+    "zone_final": "2022-12-01",
+    "committee": "2006-07-30",
+    "union": "2007-11-16",
+    "review": "2015-08-01",
+    "permit_first": "2017-01-12",
+    "permit_final": "2024-05-13",
+    "disposal_first": "2018-07-06",
+    "disposal_final": "2024-04-04",
+    "move_start": "2018-09-27",
+    "move_end": "2020-10-30",
+    "start": "2023-10-24"
+   },
    "lon": 127.05374,
    "lat": 37.56338,
    "dong_cd": "11200122"
@@ -8566,6 +11559,11 @@
    "supply_total": 639,
    "supply_sale": 556,
    "supply_rent": 83,
+   "dates": {
+    "zone_first": "2022-03-03",
+    "zone_final": "2025-11-13",
+    "union": "2022-03-07"
+   },
    "lon": 127.01136,
    "lat": 37.51744,
    "dong_cd": "11650106"
@@ -8587,6 +11585,19 @@
    "supply_total": 160,
    "supply_sale": 160,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2017-03-02",
+    "committee": "2016-02-23",
+    "union": "2017-04-06",
+    "review": "2017-06-20",
+    "permit_first": "2017-09-22",
+    "permit_final": "2022-06-23",
+    "disposal_first": "2018-04-13",
+    "disposal_final": "2018-04-13",
+    "move_start": "2022-05-06",
+    "move_end": "2022-08-06",
+    "start": "2024-04-24"
+   },
    "lon": 127.00496,
    "lat": 37.51453,
    "dong_cd": "11650106"
@@ -8608,6 +11619,17 @@
    "supply_total": 210,
    "supply_sale": 177,
    "supply_rent": 33,
+   "dates": {
+    "zone_first": "2021-02-15",
+    "committee": "2017-02-28",
+    "union": "2018-06-06",
+    "review": "2022-04-26",
+    "permit_first": "2023-01-12",
+    "disposal_first": "2025-09-23",
+    "disposal_final": "2025-12-26",
+    "move_start": "2025-11-01",
+    "move_end": "2026-04-30"
+   },
    "lon": 127.01302,
    "lat": 37.51313,
    "dong_cd": "11650106"
@@ -8629,6 +11651,13 @@
    "supply_total": 2057,
    "supply_sale": 1797,
    "supply_rent": 260,
+   "dates": {
+    "zone_first": "2024-07-11",
+    "zone_final": "2025-02-20",
+    "committee": "2003-09-01",
+    "union": "2020-11-16",
+    "review": "2026-04-16"
+   },
    "lon": 127.00779,
    "lat": 37.51898,
    "dong_cd": "11650106"
@@ -8650,6 +11679,12 @@
    "supply_total": 1828,
    "supply_sale": 1543,
    "supply_rent": 285,
+   "dates": {
+    "zone_first": "2023-09-21",
+    "zone_final": "2024-08-22",
+    "committee": "2003-11-24",
+    "union": "2019-12-31"
+   },
    "lon": 127.0105,
    "lat": 37.51511,
    "dong_cd": "11650106"
@@ -8671,6 +11706,9 @@
    "supply_total": 857,
    "supply_sale": 652,
    "supply_rent": 205,
+   "dates": {
+    "union": "2002-12-24"
+   },
    "lon": 127.0066,
    "lat": 37.51129,
    "dong_cd": "11650106"
@@ -8692,6 +11730,11 @@
    "supply_total": 249,
    "supply_sale": 208,
    "supply_rent": 41,
+   "dates": {
+    "zone_first": "2014-08-21",
+    "committee": "2015-05-07",
+    "union": "2025-11-21"
+   },
    "lon": 127.00267,
    "lat": 37.50398,
    "dong_cd": "11650107"
@@ -8713,6 +11756,12 @@
    "supply_total": 103,
    "supply_sale": 103,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2021-01-21",
+    "zone_final": "2021-01-21",
+    "committee": "2022-01-06",
+    "union": "2022-12-19"
+   },
    "lon": 127.00607,
    "lat": 37.50131,
    "dong_cd": "11650107"
@@ -8734,6 +11783,9 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "committee": "2026-04-02"
+   },
    "lon": 126.99658,
    "lat": 37.47366,
    "dong_cd": "11650101"
@@ -8755,6 +11807,12 @@
    "supply_total": 1739,
    "supply_sale": 1531,
    "supply_rent": 208,
+   "dates": {
+    "zone_first": "2024-04-25",
+    "committee": "2025-01-24",
+    "union": "2025-09-30",
+    "review": "2026-06-18"
+   },
    "lon": 126.9952,
    "lat": 37.50319,
    "dong_cd": "11650107"
@@ -8776,6 +11834,9 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "committee": "2026-02-13"
+   },
    "lon": 126.99901,
    "lat": 37.5092,
    "dong_cd": "11650107"
@@ -8797,6 +11858,13 @@
    "supply_total": 1688,
    "supply_sale": 1378,
    "supply_rent": 310,
+   "dates": {
+    "zone_first": "2022-09-08",
+    "zone_final": "2022-09-08",
+    "committee": "2023-04-06",
+    "union": "2023-12-19",
+    "review": "2025-09-30"
+   },
    "lon": 127.00002,
    "lat": 37.48151,
    "dong_cd": "11650101"
@@ -8818,6 +11886,10 @@
    "supply_total": 379,
    "supply_sale": 332,
    "supply_rent": 47,
+   "dates": {
+    "zone_first": "2025-07-17",
+    "committee": "2026-01-23"
+   },
    "lon": 126.98596,
    "lat": 37.48186,
    "dong_cd": "11650101"
@@ -8839,6 +11911,11 @@
    "supply_total": 857,
    "supply_sale": 763,
    "supply_rent": 94,
+   "dates": {
+    "zone_first": "2025-01-23",
+    "committee": "2004-05-13",
+    "union": "2020-03-12"
+   },
    "lon": 127.0116,
    "lat": 37.49217,
    "dong_cd": "11650108"
@@ -8860,6 +11937,14 @@
    "supply_total": 647,
    "supply_sale": 574,
    "supply_rent": 73,
+   "dates": {
+    "zone_first": "2020-01-09",
+    "zone_final": "2022-06-24",
+    "committee": "2005-03-11",
+    "union": "2017-08-31",
+    "review": "2021-04-15",
+    "permit_first": "2024-03-29"
+   },
    "lon": 126.95086,
    "lat": 37.53259,
    "dong_cd": "11170118"
@@ -8881,6 +11966,11 @@
    "supply_total": 369,
    "supply_sale": 318,
    "supply_rent": 51,
+   "dates": {
+    "zone_first": "2012-06-21",
+    "zone_final": "2012-06-21",
+    "committee": "2003-12-29"
+   },
    "lon": 127.04675,
    "lat": 37.4886,
    "dong_cd": "11680118"
@@ -8902,6 +11992,13 @@
    "supply_total": 5850,
    "supply_sale": 4941,
    "supply_rent": 909,
+   "dates": {
+    "zone_first": "2023-02-16",
+    "zone_final": "2023-11-27",
+    "committee": "2003-12-31",
+    "union": "2023-09-26",
+    "review": "2025-02-26"
+   },
    "lon": 127.06535,
    "lat": 37.4992,
    "dong_cd": "11680106"
@@ -8923,6 +12020,15 @@
    "supply_total": 999,
    "supply_sale": 867,
    "supply_rent": 132,
+   "dates": {
+    "zone_first": "2013-10-04",
+    "zone_final": "2021-11-25",
+    "committee": "2014-11-20",
+    "union": "2016-01-06",
+    "review": "2018-01-23",
+    "permit_first": "2018-10-12",
+    "permit_final": "2022-05-15"
+   },
    "lon": 127.06375,
    "lat": 37.49568,
    "dong_cd": "11680106"
@@ -8944,6 +12050,15 @@
    "supply_total": 1324,
    "supply_sale": 1165,
    "supply_rent": 159,
+   "dates": {
+    "zone_first": "2013-10-04",
+    "zone_final": "2013-10-04",
+    "committee": "2014-11-14",
+    "union": "2015-07-02",
+    "review": "2016-12-27",
+    "permit_first": "2017-09-12",
+    "permit_final": "2022-09-23"
+   },
    "lon": 127.06657,
    "lat": 37.50251,
    "dong_cd": "11680106"
@@ -8965,6 +12080,14 @@
    "supply_total": 1332,
    "supply_sale": 1173,
    "supply_rent": 159,
+   "dates": {
+    "zone_first": "2015-06-25",
+    "zone_final": "2018-12-06",
+    "committee": "2016-01-26",
+    "union": "2017-01-17",
+    "review": "2021-10-26",
+    "permit_first": "2022-09-08"
+   },
    "lon": 127.06082,
    "lat": 37.50104,
    "dong_cd": "11680106"
@@ -8986,6 +12109,11 @@
    "supply_total": 1095,
    "supply_sale": 933,
    "supply_rent": 162,
+   "dates": {
+    "zone_first": "2026-01-29",
+    "zone_final": "2026-01-29",
+    "committee": "2026-03-11"
+   },
    "lon": 127.06499,
    "lat": 37.48027,
    "dong_cd": "11680103"
@@ -9007,6 +12135,18 @@
    "supply_total": 483,
    "supply_sale": 422,
    "supply_rent": 61,
+   "dates": {
+    "zone_first": "2017-07-13",
+    "zone_final": "2024-05-02",
+    "committee": "2018-01-25",
+    "union": "2018-11-05",
+    "review": "2020-04-28",
+    "permit_first": "2021-08-06",
+    "permit_final": "2026-02-10",
+    "disposal_first": "2023-11-10",
+    "move_start": "2025-10-30",
+    "move_end": "2026-03-31"
+   },
    "lon": 127.08492,
    "lat": 37.48802,
    "dong_cd": "11680114"
@@ -9028,6 +12168,10 @@
    "supply_total": 1401,
    "supply_sale": 1261,
    "supply_rent": 140,
+   "dates": {
+    "committee": "2017-08-19",
+    "union": "2021-02-22"
+   },
    "lon": 127.02397,
    "lat": 37.5301,
    "dong_cd": "11680110"
@@ -9049,6 +12193,10 @@
    "supply_total": 5175,
    "supply_sale": 4534,
    "supply_rent": 641,
+   "dates": {
+    "committee": "2018-09-12",
+    "union": "2021-04-19"
+   },
    "lon": 127.02879,
    "lat": 37.52803,
    "dong_cd": "11680110"
@@ -9070,6 +12218,14 @@
    "supply_total": 855,
    "supply_sale": 694,
    "supply_rent": 161,
+   "dates": {
+    "zone_final": "2009-11-19",
+    "committee": "2008-07-15",
+    "union": "2014-05-15",
+    "review": "2023-02-14",
+    "permit_first": "2024-05-30",
+    "permit_final": "2024-05-30"
+   },
    "lon": 126.94933,
    "lat": 37.48102,
    "dong_cd": "11620101"
@@ -9091,6 +12247,12 @@
    "supply_total": 1664,
    "supply_sale": 1471,
    "supply_rent": 193,
+   "dates": {
+    "zone_first": "2025-04-11",
+    "zone_final": "2025-04-11",
+    "committee": "2017-11-01",
+    "union": "2021-02-10"
+   },
    "lon": 127.03095,
    "lat": 37.53328,
    "dong_cd": "11680110"
@@ -9112,6 +12274,14 @@
    "supply_total": 2698,
    "supply_sale": 2353,
    "supply_rent": 345,
+   "dates": {
+    "zone_first": "2017-11-23",
+    "zone_final": "2024-04-26",
+    "committee": "2019-02-12",
+    "union": "2021-01-22",
+    "review": "2023-06-13",
+    "permit_first": "2024-11-11"
+   },
    "lon": 127.06307,
    "lat": 37.47606,
    "dong_cd": "11680103"
@@ -9133,6 +12303,12 @@
    "supply_total": 1080,
    "supply_sale": 952,
    "supply_rent": 128,
+   "dates": {
+    "zone_first": "2022-04-14",
+    "zone_final": "2022-04-14",
+    "committee": "2022-09-28",
+    "union": "2023-09-22"
+   },
    "lon": 127.04764,
    "lat": 37.49103,
    "dong_cd": "11680118"
@@ -9154,6 +12330,12 @@
    "supply_total": 417,
    "supply_sale": 395,
    "supply_rent": 22,
+   "dates": {
+    "zone_first": "2022-03-10",
+    "zone_final": "2022-03-10",
+    "committee": "2022-09-28",
+    "union": "2024-04-24"
+   },
    "lon": 127.06645,
    "lat": 37.48425,
    "dong_cd": "11680103"
@@ -9175,6 +12357,12 @@
    "supply_total": 1234,
    "supply_sale": 1055,
    "supply_rent": 179,
+   "dates": {
+    "zone_first": "2022-04-14",
+    "zone_final": "2022-04-14",
+    "committee": "2022-11-11",
+    "union": "2024-02-02"
+   },
    "lon": 127.08033,
    "lat": 37.48989,
    "dong_cd": "11680114"
@@ -9196,6 +12384,9 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "committee": "2020-11-06"
+   },
    "lon": 127.03002,
    "lat": 37.53073,
    "dong_cd": "11680110"
@@ -9217,6 +12408,12 @@
    "supply_total": 2381,
    "supply_sale": 2078,
    "supply_rent": 303,
+   "dates": {
+    "zone_first": "2025-03-13",
+    "zone_final": "2025-03-13",
+    "committee": "2020-11-06",
+    "union": "2021-04-12"
+   },
    "lon": 127.02654,
    "lat": 37.53215,
    "dong_cd": "11680110"
@@ -9238,6 +12435,10 @@
    "supply_total": 2343,
    "supply_sale": 1978,
    "supply_rent": 365,
+   "dates": {
+    "zone_first": "2025-06-26",
+    "committee": "2026-04-28"
+   },
    "lon": 127.05557,
    "lat": 37.47929,
    "dong_cd": "11680103"
@@ -9259,6 +12460,11 @@
    "supply_total": 905,
    "supply_sale": 779,
    "supply_rent": 126,
+   "dates": {
+    "zone_first": "2023-10-19",
+    "zone_final": "2025-10-16",
+    "committee": "2026-04-10"
+   },
    "lon": 127.03173,
    "lat": 37.51368,
    "dong_cd": "11680108"
@@ -9280,6 +12486,11 @@
    "supply_total": 3914,
    "supply_sale": 3158,
    "supply_rent": 756,
+   "dates": {
+    "zone_first": "2025-07-17",
+    "zone_final": "2017-03-16",
+    "committee": "2026-03-20"
+   },
    "lon": 127.05749,
    "lat": 37.49837,
    "dong_cd": "11680106"
@@ -9301,6 +12512,12 @@
    "supply_total": 548,
    "supply_sale": 460,
    "supply_rent": 88,
+   "dates": {
+    "zone_first": "2023-07-20",
+    "zone_final": "2025-11-13",
+    "committee": "2024-03-08",
+    "union": "2025-03-31"
+   },
    "lon": 127.04097,
    "lat": 37.48799,
    "dong_cd": "11680118"
@@ -9322,6 +12539,9 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "union": "2002-09-13"
+   },
    "lon": 127.03149,
    "lat": 37.52922,
    "dong_cd": "11680110"
@@ -9343,6 +12563,20 @@
    "supply_total": 237,
    "supply_sale": 237,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2018-05-31",
+    "zone_final": "2023-09-14",
+    "committee": "2010-07-08",
+    "union": "2018-11-14",
+    "review": "2019-11-26",
+    "permit_first": "2021-06-02",
+    "permit_final": "2025-10-02",
+    "disposal_first": "2022-10-31",
+    "disposal_final": "2025-03-24",
+    "move_start": "2023-09-01",
+    "move_end": "2024-02-29",
+    "start": "2025-04-15"
+   },
    "lon": 127.03857,
    "lat": 37.50009,
    "dong_cd": "11680101"
@@ -9364,6 +12598,10 @@
    "supply_total": 818,
    "supply_sale": 757,
    "supply_rent": 61,
+   "dates": {
+    "zone_first": "2026-04-16",
+    "committee": "2026-02-09"
+   },
    "lon": 127.08616,
    "lat": 37.49138,
    "dong_cd": "11680114"
@@ -9385,6 +12623,9 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2026-06-04"
+   },
    "lon": 127.0833,
    "lat": 37.48445,
    "dong_cd": "11680114"
@@ -9406,6 +12647,10 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2026-04-16",
+    "committee": "2026-02-09"
+   },
    "lon": 127.05049,
    "lat": 37.52439,
    "dong_cd": "11680104"
@@ -9427,6 +12672,12 @@
    "supply_total": 3113,
    "supply_sale": 2416,
    "supply_rent": 697,
+   "dates": {
+    "zone_first": "2020-01-02",
+    "zone_final": "2026-05-28",
+    "committee": "2020-11-26",
+    "union": "2022-05-25"
+   },
    "lon": 127.15403,
    "lat": 37.4985,
    "dong_cd": "11710114"
@@ -9448,6 +12699,11 @@
    "supply_total": 1729,
    "supply_sale": 1273,
    "supply_rent": 456,
+   "dates": {
+    "zone_first": "2012-07-26",
+    "zone_final": "2025-05-15",
+    "committee": "2020-11-26"
+   },
    "lon": 127.15478,
    "lat": 37.50056,
    "dong_cd": "11710114"
@@ -9469,6 +12725,14 @@
    "supply_total": 2364,
    "supply_sale": 1969,
    "supply_rent": 395,
+   "dates": {
+    "zone_first": "2017-06-01",
+    "zone_final": "2022-10-20",
+    "committee": "2018-05-03",
+    "union": "2020-06-22",
+    "review": "2024-04-30",
+    "permit_first": "2026-03-31"
+   },
    "lon": 127.15121,
    "lat": 37.49965,
    "dong_cd": "11710114"
@@ -9490,6 +12754,18 @@
    "supply_total": 1254,
    "supply_sale": 968,
    "supply_rent": 286,
+   "dates": {
+    "zone_first": "2012-07-26",
+    "zone_final": "2025-02-27",
+    "committee": "2014-04-17",
+    "union": "2015-07-24",
+    "review": "2019-02-26",
+    "permit_first": "2021-04-02",
+    "disposal_first": "2024-01-30",
+    "disposal_final": "2024-06-13",
+    "move_start": "2024-09-01",
+    "move_end": "2025-11-30"
+   },
    "lon": 127.15303,
    "lat": 37.49631,
    "dong_cd": "11710114"
@@ -9511,6 +12787,14 @@
    "supply_total": 942,
    "supply_sale": 782,
    "supply_rent": 160,
+   "dates": {
+    "zone_first": "2017-11-16",
+    "zone_final": "2023-06-29",
+    "committee": "2018-07-06",
+    "union": "2019-07-19",
+    "review": "2023-02-28",
+    "permit_first": "2025-01-24"
+   },
    "lon": 127.12251,
    "lat": 37.48582,
    "dong_cd": "11710108"
@@ -9532,6 +12816,13 @@
    "supply_total": 999,
    "supply_sale": 876,
    "supply_rent": 123,
+   "dates": {
+    "zone_first": "2017-11-23",
+    "zone_final": "2024-11-28",
+    "committee": "2018-07-03",
+    "union": "2020-06-26",
+    "review": "2025-12-29"
+   },
    "lon": 127.11881,
    "lat": 37.49236,
    "dong_cd": "11710107"
@@ -9553,6 +12844,15 @@
    "supply_total": 825,
    "supply_sale": 732,
    "supply_rent": 93,
+   "dates": {
+    "zone_first": "2017-07-06",
+    "zone_final": "2023-08-24",
+    "committee": "2009-12-07",
+    "union": "2018-04-02",
+    "review": "2022-12-13",
+    "permit_first": "2023-08-31",
+    "disposal_first": "2025-12-31"
+   },
    "lon": 127.07956,
    "lat": 37.51477,
    "dong_cd": "11710101"
@@ -9574,6 +12874,14 @@
    "supply_total": 499,
    "supply_sale": 499,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2012-09-27",
+    "zone_final": "2024-05-23",
+    "committee": "2006-09-04",
+    "union": "2020-08-27",
+    "review": "2023-12-21",
+    "permit_first": "2024-12-26"
+   },
    "lon": 126.93281,
    "lat": 37.62118,
    "dong_cd": "11380103"
@@ -9595,6 +12903,17 @@
    "supply_total": 405,
    "supply_sale": 342,
    "supply_rent": 63,
+   "dates": {
+    "zone_first": "2017-12-29",
+    "zone_final": "2021-10-14",
+    "committee": "2019-01-28",
+    "union": "2020-06-19",
+    "review": "2021-05-25",
+    "permit_first": "2022-05-20",
+    "disposal_first": "2025-01-16",
+    "move_start": "2025-07-01",
+    "move_end": "2025-10-31"
+   },
    "lon": 127.13574,
    "lat": 37.50402,
    "dong_cd": "11710112"
@@ -9616,6 +12935,12 @@
    "supply_total": 967,
    "supply_sale": 875,
    "supply_rent": 92,
+   "dates": {
+    "zone_first": "2024-02-29",
+    "zone_final": "2024-02-29",
+    "committee": "2024-12-24",
+    "union": "2026-03-12"
+   },
    "lon": 127.11285,
    "lat": 37.49492,
    "dong_cd": "11710107"
@@ -9637,6 +12962,12 @@
    "supply_total": 471,
    "supply_sale": 399,
    "supply_rent": 72,
+   "dates": {
+    "zone_first": "2025-10-02",
+    "zone_final": "2025-10-02",
+    "committee": "2026-02-05",
+    "union": "2026-03-12"
+   },
    "lon": 127.13438,
    "lat": 37.50102,
    "dong_cd": "11710112"
@@ -9658,6 +12989,18 @@
    "supply_total": 1068,
    "supply_sale": 953,
    "supply_rent": 115,
+   "dates": {
+    "zone_first": "2017-07-20",
+    "zone_final": "2025-07-17",
+    "committee": "2017-12-01",
+    "union": "2019-03-28",
+    "review": "2026-03-05",
+    "permit_first": "2024-01-11",
+    "disposal_first": "2025-03-14",
+    "disposal_final": "2025-03-14",
+    "move_start": "2025-09-30",
+    "move_end": "2025-12-31"
+   },
    "lon": 127.12033,
    "lat": 37.4957,
    "dong_cd": "11710107"
@@ -9679,6 +13022,13 @@
    "supply_total": 1678,
    "supply_sale": 1207,
    "supply_rent": 471,
+   "dates": {
+    "zone_first": "2023-01-12",
+    "zone_final": "2023-01-12",
+    "union": "2023-02-23",
+    "review": "2025-09-30",
+    "permit_first": "2026-02-12"
+   },
    "lon": 127.1457,
    "lat": 37.48957,
    "dong_cd": "11710113"
@@ -9700,6 +13050,13 @@
    "supply_total": 890,
    "supply_sale": 757,
    "supply_rent": 133,
+   "dates": {
+    "zone_first": "2021-10-07",
+    "zone_final": "2021-10-07",
+    "committee": "2022-04-08",
+    "union": "2023-02-09",
+    "review": "2026-04-16"
+   },
    "lon": 127.12105,
    "lat": 37.51885,
    "dong_cd": "11710111"
@@ -9721,6 +13078,12 @@
    "supply_total": 2041,
    "supply_sale": 1633,
    "supply_rent": 408,
+   "dates": {
+    "zone_first": "2024-09-12",
+    "zone_final": "2024-09-12",
+    "committee": "2025-04-22",
+    "union": "2026-01-08"
+   },
    "lon": 127.14914,
    "lat": 37.49799,
    "dong_cd": "11710114"
@@ -9742,6 +13105,16 @@
    "supply_total": 2320,
    "supply_sale": 1919,
    "supply_rent": 401,
+   "dates": {
+    "zone_first": "2008-02-05",
+    "zone_final": "2008-02-05",
+    "committee": "2008-02-29",
+    "union": "2009-03-27",
+    "review": "2020-11-10",
+    "permit_first": "2009-12-08",
+    "permit_final": "2022-03-17",
+    "disposal_first": "2026-04-23"
+   },
    "lon": 126.95565,
    "lat": 37.56245,
    "dong_cd": "11410110"
@@ -9763,6 +13136,12 @@
    "supply_total": 773,
    "supply_sale": 653,
    "supply_rent": 120,
+   "dates": {
+    "zone_first": "2021-03-25",
+    "zone_final": "2021-03-25",
+    "committee": "2022-01-27",
+    "union": "2023-05-31"
+   },
    "lon": 127.11385,
    "lat": 37.50245,
    "dong_cd": "11710104"
@@ -9784,6 +13163,12 @@
    "supply_total": 2436,
    "supply_sale": 2029,
    "supply_rent": 407,
+   "dates": {
+    "zone_first": "2024-07-25",
+    "zone_final": "2024-07-25",
+    "committee": "2025-03-19",
+    "union": "2026-01-21"
+   },
    "lon": 127.13188,
    "lat": 37.50559,
    "dong_cd": "11710112"
@@ -9805,6 +13190,13 @@
    "supply_total": 2646,
    "supply_sale": 2328,
    "supply_rent": 318,
+   "dates": {
+    "zone_first": "2015-12-01",
+    "zone_final": "2024-01-11",
+    "committee": "2006-10-04",
+    "union": "2021-06-11",
+    "review": "2026-05-28"
+   },
    "lon": 127.08642,
    "lat": 37.51198,
    "dong_cd": "11710101"
@@ -9826,6 +13218,17 @@
    "supply_total": 746,
    "supply_sale": 641,
    "supply_rent": 105,
+   "dates": {
+    "zone_first": "2017-09-14",
+    "zone_final": "2022-12-01",
+    "committee": "2018-06-12",
+    "union": "2020-07-10",
+    "review": "2022-06-14",
+    "permit_first": "2024-08-13",
+    "permit_final": "2024-08-13",
+    "disposal_first": "2026-06-18",
+    "disposal_final": "2026-06-18"
+   },
    "lon": 127.07006,
    "lat": 37.57022,
    "dong_cd": "11230106"
@@ -9847,6 +13250,13 @@
    "supply_total": 6411,
    "supply_sale": 5580,
    "supply_rent": 831,
+   "dates": {
+    "zone_first": "2005-12-15",
+    "zone_final": "2025-12-11",
+    "committee": "2003-12-29",
+    "union": "2013-12-19",
+    "review": "2025-06-19"
+   },
    "lon": 127.08399,
    "lat": 37.50666,
    "dong_cd": "11710101"
@@ -9868,6 +13278,11 @@
    "supply_total": 5105,
    "supply_sale": 4554,
    "supply_rent": 551,
+   "dates": {
+    "zone_first": "2005-12-25",
+    "committee": "2016-06-28",
+    "union": "2020-03-24"
+   },
    "lon": 127.09901,
    "lat": 37.52393,
    "dong_cd": "11710102"
@@ -9889,6 +13304,11 @@
    "supply_total": 444,
    "supply_sale": 402,
    "supply_rent": 42,
+   "dates": {
+    "zone_first": "2026-04-02",
+    "zone_final": "2026-04-02",
+    "committee": "2026-01-08"
+   },
    "lon": 127.11402,
    "lat": 37.53319,
    "dong_cd": "11710103"
@@ -9910,6 +13330,12 @@
    "supply_total": 1346,
    "supply_sale": 1092,
    "supply_rent": 254,
+   "dates": {
+    "zone_first": "2005-12-15",
+    "zone_final": "2025-05-01",
+    "committee": "2010-07-26",
+    "union": "2020-11-02"
+   },
    "lon": 127.11162,
    "lat": 37.50652,
    "dong_cd": "11710104"
@@ -9931,6 +13357,15 @@
    "supply_total": 507,
    "supply_sale": 430,
    "supply_rent": 77,
+   "dates": {
+    "zone_first": "2019-08-29",
+    "zone_final": "2023-09-27",
+    "committee": "2020-01-29",
+    "union": "2021-03-03",
+    "review": "2022-12-20",
+    "permit_first": "2024-05-14",
+    "disposal_first": "2026-06-17"
+   },
    "lon": 127.12882,
    "lat": 37.51568,
    "dong_cd": "11710111"
@@ -9952,6 +13387,13 @@
    "supply_total": 520,
    "supply_sale": 363,
    "supply_rent": 157,
+   "dates": {
+    "zone_first": "2006-10-19",
+    "zone_final": "2021-11-04",
+    "committee": "2022-08-04",
+    "union": "2024-01-16",
+    "review": "2025-09-30"
+   },
    "lon": 127.12572,
    "lat": 37.54579,
    "dong_cd": "11740109"
@@ -9973,6 +13415,10 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2025-11-06",
+    "committee": "2026-04-15"
+   },
    "lon": 127.15272,
    "lat": 37.551,
    "dong_cd": "11740101"
@@ -9994,6 +13440,9 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "committee": "2026-06-24"
+   },
    "lon": 127.14738,
    "lat": 37.54857,
    "dong_cd": "11740101"
@@ -10015,6 +13464,9 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "committee": "2026-06-24"
+   },
    "lon": 127.15411,
    "lat": 37.54741,
    "dong_cd": "11740101"
@@ -10036,6 +13488,10 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2025-11-06",
+    "committee": "2026-04-17"
+   },
    "lon": 127.15106,
    "lat": 37.54699,
    "dong_cd": "11740101"
@@ -10057,6 +13513,12 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2018-10-17",
+    "zone_final": "2018-10-17",
+    "committee": "2019-12-13",
+    "union": "2021-07-05"
+   },
    "lon": 127.14934,
    "lat": 37.55014,
    "dong_cd": "11740101"
@@ -10078,6 +13540,12 @@
    "supply_total": 1169,
    "supply_sale": 1014,
    "supply_rent": 155,
+   "dates": {
+    "zone_first": "2020-02-13",
+    "zone_final": "2022-11-16",
+    "committee": "2020-08-27",
+    "union": "2021-07-12"
+   },
    "lon": 127.152,
    "lat": 37.54906,
    "dong_cd": "11740101"
@@ -10099,6 +13567,13 @@
    "supply_total": 299,
    "supply_sale": 189,
    "supply_rent": 110,
+   "dates": {
+    "zone_first": "2008-10-30",
+    "zone_final": "2024-08-08",
+    "union": "2021-07-22",
+    "review": "2024-08-20",
+    "permit_first": "2025-03-20"
+   },
    "lon": 127.02653,
    "lat": 37.5749,
    "dong_cd": "11230101"
@@ -10120,6 +13595,9 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "committee": "2026-03-13"
+   },
    "lon": 127.16921,
    "lat": 37.54731,
    "dong_cd": "11740103"
@@ -10141,6 +13619,9 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "committee": "2026-03-13"
+   },
    "lon": 127.17184,
    "lat": 37.5537,
    "dong_cd": "11740103"
@@ -10162,6 +13643,9 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "committee": "2026-03-13"
+   },
    "lon": 127.16646,
    "lat": 37.55232,
    "dong_cd": "11740103"
@@ -10183,6 +13667,9 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "committee": "2026-03-13"
+   },
    "lon": 127.1707,
    "lat": 37.5506,
    "dong_cd": "11740103"
@@ -10204,6 +13691,10 @@
    "supply_total": 390,
    "supply_sale": 390,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2025-09-04",
+    "committee": "2026-05-13"
+   },
    "lon": 127.12318,
    "lat": 37.54376,
    "dong_cd": "11740109"
@@ -10225,6 +13716,13 @@
    "supply_total": 420,
    "supply_sale": 343,
    "supply_rent": 77,
+   "dates": {
+    "zone_first": "2022-07-21",
+    "zone_final": "2022-07-21",
+    "committee": "2023-04-07",
+    "union": "2024-04-26",
+    "review": "2026-01-15"
+   },
    "lon": 127.12794,
    "lat": 37.54171,
    "dong_cd": "11740109"
@@ -10246,6 +13744,12 @@
    "supply_total": 568,
    "supply_sale": 461,
    "supply_rent": 107,
+   "dates": {
+    "zone_first": "2023-07-27",
+    "zone_final": "2023-07-27",
+    "committee": "2024-02-20",
+    "union": "2024-12-02"
+   },
    "lon": 127.13008,
    "lat": 37.5469,
    "dong_cd": "11740109"
@@ -10267,6 +13771,10 @@
    "supply_total": 747,
    "supply_sale": 480,
    "supply_rent": 267,
+   "dates": {
+    "zone_first": "2024-11-28",
+    "union": "2024-12-18"
+   },
    "lon": 127.12666,
    "lat": 37.5473,
    "dong_cd": "11740109"
@@ -10288,6 +13796,10 @@
    "supply_total": 781,
    "supply_sale": 645,
    "supply_rent": 136,
+   "dates": {
+    "zone_first": "2024-03-14",
+    "union": "2025-09-15"
+   },
    "lon": 127.13188,
    "lat": 37.54225,
    "dong_cd": "11740109"
@@ -10309,6 +13821,14 @@
    "supply_total": 586,
    "supply_sale": 476,
    "supply_rent": 110,
+   "dates": {
+    "zone_first": "2007-11-29",
+    "zone_final": "2007-11-29",
+    "committee": "2020-03-19",
+    "union": "2021-03-11",
+    "review": "2024-10-11",
+    "permit_first": "2025-11-24"
+   },
    "lon": 126.91747,
    "lat": 37.50414,
    "dong_cd": "11560132"
@@ -10330,6 +13850,10 @@
    "supply_total": 1919,
    "supply_sale": 1594,
    "supply_rent": 325,
+   "dates": {
+    "zone_first": "2026-04-02",
+    "committee": "2026-06-18"
+   },
    "lon": 127.02754,
    "lat": 37.64948,
    "dong_cd": "11320105"
@@ -10351,6 +13875,10 @@
    "supply_total": 0,
    "supply_sale": 0,
    "supply_rent": 0,
+   "dates": {
+    "zone_first": "2026-03-19",
+    "zone_final": "2026-04-30"
+   },
    "lon": 127.00307,
    "lat": 37.57303,
    "dong_cd": "11110162"
@@ -10372,6 +13900,9 @@
    "supply_total": 1364,
    "supply_sale": 1144,
    "supply_rent": 220,
+   "dates": {
+    "zone_first": "2026-04-09"
+   },
    "lon": 126.85089,
    "lat": 37.49503,
    "dong_cd": "11530107"
@@ -10393,6 +13924,11 @@
    "supply_total": 2993,
    "supply_sale": 1800,
    "supply_rent": 1193,
+   "dates": {
+    "zone_first": "2026-04-16",
+    "zone_final": "2026-04-16",
+    "committee": "2026-04-03"
+   },
    "lon": 126.96089,
    "lat": 37.54281,
    "dong_cd": "11170119"
@@ -10414,6 +13950,9 @@
    "supply_total": 659,
    "supply_sale": 492,
    "supply_rent": 167,
+   "dates": {
+    "zone_first": "2025-01-09"
+   },
    "lon": 126.97568,
    "lat": 37.48909,
    "dong_cd": "11590107"
@@ -10435,6 +13974,9 @@
    "supply_total": 1292,
    "supply_sale": 1085,
    "supply_rent": 207,
+   "dates": {
+    "zone_first": "2026-04-30"
+   },
    "lon": 126.839,
    "lat": 37.48805,
    "dong_cd": "11530108"
@@ -10456,6 +13998,9 @@
    "supply_total": 704,
    "supply_sale": 617,
    "supply_rent": 87,
+   "dates": {
+    "zone_first": "2026-05-28"
+   },
    "lon": 127.09101,
    "lat": 37.63051,
    "dong_cd": "11350103"

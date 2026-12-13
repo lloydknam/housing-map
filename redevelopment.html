@@ -71,6 +71,55 @@
   .zoom { position: absolute; right: 8px; top: 8px; display: flex; flex-direction: column; gap: 4px; z-index: 1; }
   .zbtn { width: 34px; height: 34px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); font: inherit; font-size: 17px; font-weight: 700; cursor: pointer; box-shadow: var(--shadow); }
   .zbtn.r { font-size: 12px; }
+  .hint { font-size: 13px; color: var(--muted); margin: -6px 0 12px; }
+  .stages { display: grid; grid-template-columns: repeat(auto-fit, minmax(112px, 1fr)); gap: 8px; margin-bottom: 4px; }
+  .sbox { text-align: left; font: inherit; color: var(--ink); background: var(--bg); border: 1.5px solid var(--line); border-radius: 12px; padding: 9px 11px; cursor: pointer; transition: border-color .15s, background .15s, transform .15s; position: relative; }
+  .sbox:hover { transform: translateY(-1px); border-color: var(--accent); }
+  .sbox[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--panel)); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 30%, transparent); }
+  .sbox .sn { font-size: 12.5px; font-weight: 700; color: var(--ink2); display: flex; align-items: center; gap: 6px; }
+  .sbox .sn i { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+  .sbox .sn em { font-style: normal; font-size: 10.5px; color: var(--muted); font-weight: 600; }
+  .sbox .sc { font-size: 24px; font-weight: 800; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; line-height: 1.2; }
+  .sbox .sc small { font-size: 12px; font-weight: 600; color: var(--muted); margin-left: 3px; }
+  .sbox .ss { font-size: 11.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .sbox .sbar { height: 4px; border-radius: 3px; background: var(--line); margin-top: 6px; overflow: hidden; }
+  .sbox .sbar span { display: block; height: 100%; border-radius: 3px; }
+  #map .pt.off { display: none; }
+  tbody tr { cursor: pointer; }
+  tbody tr:hover td { background: color-mix(in srgb, var(--accent) 7%, transparent); }
+  dialog#detail { border: 1px solid var(--line); border-radius: 18px; padding: 0; width: min(560px, calc(100vw - 24px)); max-height: min(86vh, 760px); background: var(--panel); color: var(--ink); box-shadow: 0 30px 80px -20px rgba(0,0,0,.45); }
+  dialog#detail::backdrop { background: rgba(8, 16, 32, .45); }
+  .d-head { display: flex; justify-content: space-between; gap: 12px; padding: 18px 20px 12px; border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--panel); }
+  .d-head h3 { margin: 2px 0 6px; font-size: 21px; letter-spacing: -0.02em; }
+  .d-sub { font-size: 13px; color: var(--muted); }
+  .d-stage { display: inline-block; font-size: 12.5px; font-weight: 700; padding: 3px 10px; border-radius: 999px; color: #fff; }
+  .d-close { width: 36px; height: 36px; flex: none; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); font-size: 15px; cursor: pointer; }
+  .d-body { padding: 6px 20px 20px; overflow-y: auto; }
+  .d-body h4 { font-size: 13.5px; margin: 16px 0 6px; color: var(--ink2); }
+  .d-body dl { display: grid; grid-template-columns: 128px 1fr; margin: 0; font-size: 13.5px; }
+  .d-body dt, .d-body dd { padding: 6px 0; border-bottom: 1px solid var(--line); margin: 0; }
+  .d-body dt { color: var(--muted); }
+  .d-body dd { font-variant-numeric: tabular-nums; }
+  .d-sizes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .d-sizes div { background: var(--bg); border-radius: 10px; padding: 8px 10px; }
+  .d-sizes span { display: block; font-size: 11.5px; color: var(--muted); }
+  .d-sizes b { font-size: 17px; font-variant-numeric: tabular-nums; }
+  .tl { list-style: none; margin: 0; padding: 0 0 0 4px; }
+  .tl li { position: relative; padding: 5px 0 5px 22px; font-size: 13.5px; display: flex; justify-content: space-between; gap: 10px; }
+  .tl li::before { content: ""; position: absolute; left: 4px; top: 11px; width: 9px; height: 9px; border-radius: 50%; background: var(--line); }
+  .tl li::after { content: ""; position: absolute; left: 8px; top: 21px; bottom: -6px; width: 1px; background: var(--line); }
+  .tl li:last-child::after { display: none; }
+  .tl li.done::before { background: var(--accent); }
+  .tl li.cur { font-weight: 800; }
+  .tl li.cur::before { box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 30%, transparent); }
+  .tl li.none { color: var(--muted); }
+  .tl time { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .d-note { font-size: 12px; color: var(--muted); margin-top: 14px; line-height: 1.6; }
+  @media (max-width: 560px) {
+    .d-sizes { grid-template-columns: repeat(2, 1fr); }
+    .d-body dl { grid-template-columns: 104px 1fr; }
+    dialog#detail { margin: auto auto 0; width: 100vw; max-width: 100vw; border-radius: 18px 18px 0 0; max-height: 88vh; }
+  }
   .map-note { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
 </style>
 </head>
@@ -99,6 +148,8 @@
 
   <section class="card">
     <h2>정비구역 지도</h2>
+    <p class="hint">단계 상자를 누르면 그 단계의 지구만 지도에 표시됩니다. 지구(점)를 누르면 상세 정보가 열립니다.</p>
+    <div class="stages" id="stageBoxes" role="group" aria-label="추진단계 선택"></div>
     <div class="legend" id="legend"></div>
     <div class="map-wrap">
       <svg id="map" role="img" aria-label="서울 정비구역 위치 지도"></svg>
@@ -139,6 +190,18 @@
       </table>
     </div>
   </section>
+
+  <dialog id="detail" aria-labelledby="dTitle">
+    <div class="d-head">
+      <div>
+        <div class="d-sub" id="dSub"></div>
+        <h3 id="dTitle"></h3>
+        <span class="d-stage" id="dStage"></span>
+      </div>
+      <button class="d-close" id="dClose" aria-label="닫기">✕</button>
+    </div>
+    <div class="d-body" id="dBody"></div>
+  </dialog>
 
   <footer>
     <div class="credit">
@@ -189,8 +252,8 @@
     });
   }
 
-  function filteredRows() {
-    var gu = el('fGu').value, stage = el('fStage').value, q = el('fQ').value.trim();
+  function filteredRows(ignoreStage) {
+    var gu = el('fGu').value, stage = ignoreStage ? '' : el('fStage').value, q = el('fQ').value.trim();
     return state.rows.filter(function (r) {
       if (gu && r.gu !== gu) return false;
       if (stage && r.stage !== stage) return false;
@@ -220,16 +283,145 @@
       tr.appendChild(cell(r.zone_date || '–'));
       tr.appendChild(cell(fmt(r.old_households), 'num'));
       tr.appendChild(cell(fmt(r.supply_total), 'num'));
+      tr.tabIndex = 0;
+      tr.addEventListener('click', function () { openDetail(r); });
+      tr.addEventListener('keydown', function (ev) { if (ev.key === 'Enter') openDetail(r); });
       tbody.appendChild(tr);
     });
     var msg = '검색 결과 ' + fmt(rows.length) + '건';
     if (rows.length > LIMIT) msg += ' (상위 ' + LIMIT + '건 표시, 필터로 좁혀 주세요)';
     el('listMeta').textContent = msg;
     if (state.pts) {
+      // 단계 선택 → 그 단계 지구만 표시, 자치구·검색 → 나머지는 흐리게
+      var stage = el('fStage').value;
       var keep = new Set(rows);
-      state.pts.classed('dim', function (r) { return !keep.has(r); });
+      state.pts.classed('off', function (r) { return stage && r.stage !== stage; })
+        .classed('dim', function (r) { return !keep.has(r); });
     }
+    renderStageBoxes(filteredRows(true));
   }
+
+  // 단계별 통계 상자: 자치구·검색 필터는 반영, 단계 필터는 무시(선택 상태만 표시)
+  function renderStageBoxes(rows) {
+    var box = el('stageBoxes');
+    box.textContent = '';
+    var cur = el('fStage').value;
+    var by = {};
+    rows.forEach(function (r) {
+      var o = by[r.stage] || (by[r.stage] = { n: 0, hh: 0 });
+      o.n += 1; o.hh += r.supply_total;
+    });
+    var totalHH = rows.reduce(function (a, r) { return a + r.supply_total; }, 0);
+    var items = [{ key: '', label: '전체', n: rows.length, hh: totalHH }];
+    state.stagesShown.forEach(function (st, i) {
+      var o = by[st] || { n: 0, hh: 0 };
+      items.push({ key: st, label: st, step: i + 1, n: o.n, hh: o.hh });
+    });
+    items.forEach(function (it) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'sbox';
+      b.setAttribute('aria-pressed', String(cur === it.key));
+      var sn = document.createElement('div'); sn.className = 'sn';
+      if (it.key) {
+        var dot = document.createElement('i'); dot.style.background = state.color(it.key); sn.appendChild(dot);
+      }
+      sn.appendChild(document.createTextNode(it.label));
+      if (it.step) { var em = document.createElement('em'); em.textContent = it.step + '단계'; sn.appendChild(em); }
+      var sc = document.createElement('div'); sc.className = 'sc';
+      sc.appendChild(document.createTextNode(fmt(it.n)));
+      var sm = document.createElement('small'); sm.textContent = '곳'; sc.appendChild(sm);
+      var ss = document.createElement('div'); ss.className = 'ss';
+      var share = rows.length ? Math.round(it.n / rows.length * 100) : 0;
+      ss.textContent = (it.key ? share + '% · ' : '') + '공급 ' + fmt(it.hh) + '세대';
+      b.appendChild(sn); b.appendChild(sc); b.appendChild(ss);
+      if (it.key) {
+        var bar = document.createElement('div'); bar.className = 'sbar';
+        var fill = document.createElement('span'); fill.style.width = share + '%'; fill.style.background = state.color(it.key);
+        bar.appendChild(fill); b.appendChild(bar);
+      }
+      b.addEventListener('click', function () {
+        el('fStage').value = (cur === it.key) ? '' : it.key;
+        renderTable();
+      });
+      box.appendChild(b);
+    });
+  }
+
+  // ---------- 상세 팝업 ----------
+  var STAGE_KEYS = { '구역지정': 'zone', '추진위': 'committee', '조합설립': 'union', '건축심의': 'review',
+    '사업시행': 'permit', '관리처분': 'disposal', '이주': 'move', '착공': 'start' };
+
+  function addRow(dl, k, v) {
+    var dt = document.createElement('dt'); dt.textContent = k;
+    var dd = document.createElement('dd'); dd.textContent = (v === null || v === undefined || v === '') ? '–' : v;
+    dl.appendChild(dt); dl.appendChild(dd);
+  }
+  function h4(parent, t) { var h = document.createElement('h4'); h.textContent = t; parent.appendChild(h); }
+
+  function openDetail(r) {
+    var dlg = el('detail');
+    el('dTitle').textContent = r.name;
+    el('dSub').textContent = r.gu + ' ' + (r.dong || '');
+    var badge = el('dStage');
+    badge.textContent = '현재 단계 · ' + r.stage;
+    badge.style.background = state.color ? state.color(r.stage) : 'var(--accent)';
+    var body = el('dBody');
+    body.textContent = '';
+
+    h4(body, '공급 규모');
+    var sz = document.createElement('div'); sz.className = 'd-sizes';
+    [['기존 가구(멸실)', r.old_households], ['공급 총합계', r.supply_total], ['분양', r.supply_sale], ['임대', r.supply_rent]]
+      .forEach(function (x) {
+        var c = document.createElement('div');
+        var sp = document.createElement('span'); sp.textContent = x[0];
+        var b = document.createElement('b'); b.textContent = x[1] ? fmt(x[1]) : '–';
+        c.appendChild(sp); c.appendChild(b); sz.appendChild(c);
+      });
+    body.appendChild(sz);
+
+    h4(body, '기본 정보');
+    var dl = document.createElement('dl');
+    addRow(dl, '자치구 · 법정동', r.gu + ' ' + (r.dong || ''));
+    addRow(dl, '지번주소', r.addr_lot);
+    addRow(dl, '도로명주소', r.addr !== r.addr_lot ? r.addr : '');
+    addRow(dl, '사업유형', r.biz_type);
+    addRow(dl, '사업방법', r.owner);
+    addRow(dl, '일반 / 재촉지구', r.zone);
+    addRow(dl, '구역 코드', r.code);
+    body.appendChild(dl);
+
+    h4(body, '추진 경과');
+    var ul = document.createElement('ul'); ul.className = 'tl';
+    var curKey = STAGE_KEYS[r.stage] || '';
+    var dates = r.dates || {};
+    state.dateLabels.forEach(function (pair) {
+      var li = document.createElement('li');
+      var name = document.createElement('span'); name.textContent = pair[1];
+      var t = document.createElement('time');
+      var v = dates[pair[0]];
+      t.textContent = v || '–';
+      if (v) { t.dateTime = v; li.className = 'done'; } else { li.className = 'none'; }
+      if (curKey && pair[0].indexOf(curKey) === 0 && v) li.className += ' cur';
+      li.appendChild(name); li.appendChild(t); ul.appendChild(li);
+    });
+    body.appendChild(ul);
+
+    var note = document.createElement('p'); note.className = 'd-note';
+    note.textContent = '날짜가 없는 항목은 원본에 기재되지 않은 것입니다. 지도 위치는 법정동 단위 근사입니다. ' + state.notice;
+    body.appendChild(note);
+
+    if (state.pts) state.pts.classed('sel', function (x) { return x === r; });
+    el('tip').style.display = 'none';
+    if (typeof dlg.showModal === 'function') { if (!dlg.open) dlg.showModal(); } else { dlg.setAttribute('open', ''); }
+    body.scrollTop = 0;
+  }
+
+  (function wireDialog() {
+    var dlg = el('detail');
+    el('dClose').addEventListener('click', function () { dlg.close ? dlg.close() : dlg.removeAttribute('open'); });
+    dlg.addEventListener('click', function (ev) { if (ev.target === dlg) dlg.close(); }); // 바깥(배경) 누르면 닫기
+  })();
 
   // d3 구면 투영은 외곽 링이 시계 방향이어야 한다. 반대면 뒤집는다.
   function rewind(fc) {
@@ -297,8 +489,7 @@
       .on('mouseleave', function () { tip.style.display = 'none'; })
       .on('click', function (ev, r) {
         ev.stopPropagation();
-        state.pts.classed('sel', function (x) { return x === r; });
-        showTip(ev, r);
+        openDetail(r);
       });
     root.on('click', function () { tip.style.display = 'none'; state.pts.classed('sel', false); });
 
@@ -307,15 +498,10 @@
       .attr('transform', function (f) { return 'translate(' + path.centroid(f) + ')'; })
       .text(function (f) { return f.properties.SIG_KOR_NM; });
 
+    state.stagesShown = stages;
     var lg = el('legend');
-    stages.forEach(function (s) {
-      var span = document.createElement('span');
-      var dot = document.createElement('i'); dot.style.background = color(s);
-      span.appendChild(dot); span.appendChild(document.createTextNode(s));
-      lg.appendChild(span);
-    });
     var size = document.createElement('span');
-    size.textContent = '· 점 크기: 공급 세대 (300·1,000세대 기준)';
+    size.textContent = '점 색: 추진단계(위 상자 색) · 점 크기: 공급 세대 (300·1,000세대 기준)';
     lg.appendChild(size);
 
     // 확대: 버튼, 두 손가락 핀치, Ctrl/⌘+휠. 한 손가락 스크롤은 페이지 스크롤로 남겨 둔다.
@@ -347,6 +533,8 @@
   function init(d) {
     state.rows = d.rows;
     state.stageOrder = d.stage_order;
+    state.dateLabels = d.date_labels || [];
+    state.notice = d.notice || '';
 
     el('kCount').textContent = fmt(d.count);
     el('kGu').textContent = fmt(Object.keys(d.by_gu).length);

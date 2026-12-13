@@ -32,6 +32,14 @@ COL = {
     "zone_first": 11, "zone_final": 12,
     "supply_total": 23, "supply_sale": 24, "supply_rent": 25,
 }
+# 추진경과 날짜 열 (키, 열 인덱스, 표시 이름)
+DATE_COLS = [
+    ("zone_first", 11, "구역지정(최초)"), ("zone_final", 12, "구역지정(변경·최종)"),
+    ("committee", 13, "추진위원회 승인"), ("union", 14, "조합설립인가(사업시행자 지정)"),
+    ("review", 15, "건축심의"), ("permit_first", 16, "사업시행인가(최초)"), ("permit_final", 17, "사업시행인가(변경·최종)"),
+    ("disposal_first", 18, "관리처분계획인가(최초)"), ("disposal_final", 19, "관리처분계획인가(변경·최종)"),
+    ("move_start", 20, "이주 시작"), ("move_end", 21, "이주 종료"), ("start", 22, "착공"),
+]
 STAGE_ORDER = ["구역지정", "추진위", "조합설립", "건축심의", "사업시행", "관리처분", "이주", "착공", "준공"]
 
 # 지번주소에 행정동 이름이 쓰인 경우 → 법정동. (자치구, 행정동 접두어) : 법정동
@@ -179,6 +187,7 @@ def main():
             "supply_total": to_int(r[COL["supply_total"]]),
             "supply_sale": to_int(r[COL["supply_sale"]]),
             "supply_rent": to_int(r[COL["supply_rent"]]),
+            "dates": {k: to_iso(r[i]) for k, i, _ in DATE_COLS if to_iso(r[i])},
         })
 
     # 동별로 묶어 점 배치 (같은 입력이면 항상 같은 위치)
@@ -204,6 +213,7 @@ def main():
         "notice": "참고용 데이터이며 집계 시점·과정에 따라 실제 현황과 차이가 있을 수 있습니다.",
         "location_note": "지도의 점은 지번주소의 법정동 안에 배치한 근사 위치이며, 실제 구역 경계·위치와 다릅니다.",
         "stage_order": STAGE_ORDER,
+        "date_labels": [[k, label] for k, _, label in DATE_COLS],
         "count": len(rows),
         "located": len(rows) - len(unmatched),
         "by_gu": dict(sorted(by_gu_count.items(), key=lambda kv: -kv[1])),
