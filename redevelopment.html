@@ -440,7 +440,10 @@
     var px = document.getElementById('map').getBoundingClientRect().width || W;
     var f = Math.min(2, Math.max(1, (W / px) * 0.55));
     var labelSize = 11 * f;
-    function baseR(r) { return (r.supply_total >= 1000 ? 6.5 : r.supply_total >= 300 ? 5 : 4) * f; }
+    // 점 면적이 공급 세대수에 비례하도록 반지름은 √세대 기준으로 계산 (면적 ∝ 세대)
+    var maxHH = d3.max(d.rows, function (r) { return r.supply_total; }) || 1;
+    var rScale = d3.scaleSqrt().domain([0, maxHH]).range([3.5 * f, 20 * f]);
+    function baseR(r) { return r.supply_total > 0 ? rScale(r.supply_total) : 3 * f; }
     var root = d3.select('#map').attr('viewBox', '0 0 ' + W + ' ' + H);
     var svg = root.append('g');
     var proj = d3.geoMercator().fitExtent([[8, 8], [W - 8, H - 8]], gu);
@@ -460,8 +463,11 @@
       .attr('class', 'gu').attr('d', path);
 
     var stages = d.stage_order.filter(function (s) { return d.rows.some(function (r) { return r.stage === s; }); });
-    // 초기 단계(노랑) → 착공(짙은 보라): 진행 순서가 색 순서와 같게
-    var color = d3.scaleOrdinal(stages, d3.quantize(function (t) { return d3.interpolatePlasma(0.92 - t * 0.82); }, stages.length));
+    // 구역지정(빨강) → 착공(초록): RdYlGn을 뒤집어 진행 순서대로 스펙트럼 중간색을 배정
+    var n = stages.length;
+    var color = d3.scaleOrdinal(stages, stages.map(function (_, i) {
+      return d3.interpolateRdYlGn(n === 1 ? 1 : i / (n - 1));
+    }));
     state.color = color;
 
     var located = d.rows.filter(function (r) { return r.lon != null; });
@@ -501,7 +507,7 @@
     state.stagesShown = stages;
     var lg = el('legend');
     var size = document.createElement('span');
-    size.textContent = '점 색: 추진단계(위 상자 색) · 점 크기: 공급 세대 (300·1,000세대 기준)';
+    size.textContent = '점 색: 추진단계(구역지정 빨강 → 착공 초록) · 점 면적: 공급 세대에 비례';
     lg.appendChild(size);
 
     // 확대: 버튼, 두 손가락 핀치, Ctrl/⌘+휠. 한 손가락 스크롤은 페이지 스크롤로 남겨 둔다.
