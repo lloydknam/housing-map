@@ -419,7 +419,6 @@
     body.appendChild(note);
 
     highlight(r);
-    el('tip').style.display = 'none';
     if (typeof dlg.showModal === 'function') { if (!dlg.open) dlg.showModal(); } else { dlg.setAttribute('open', ''); }
     body.scrollTop = 0;
   }
@@ -490,6 +489,15 @@
     });
   }
 
+  // 자치구 클릭: 그 구만 보기(다시 누르면 전체). 구역 목록·단계 상자·지도가 함께 바뀐다.
+  function selectGu(name, layer, map) {
+    var sel = el('fGu');
+    sel.value = (sel.value === name) ? '' : name;
+    if (sel.value) map.fitBounds(layer.getBounds(), { padding: [20, 20] });
+    else map.fitBounds(state.fullBounds, { padding: [10, 10] });
+    renderTable();
+  }
+
   function highlight(r) {
     if (!state.markers) return;
     state.markers.forEach(function (m) {
@@ -536,7 +544,17 @@
       },
     }).addTo(map);
     // 자치구 경계와 이름
-    L.geoJSON(gu, { interactive: false, style: { color: '#3a4a63', weight: 1.2, opacity: 0.6, fillOpacity: 0 } }).addTo(map);
+    var guLayer = L.geoJSON(gu, {
+      style: { color: '#3a4a63', weight: 1.2, opacity: 0.6, fillColor: '#3a4a63', fillOpacity: 0 },
+      onEachFeature: function (f, layer) {
+        layer.on('mouseover', function () { layer.setStyle({ fillOpacity: 0.08 }); });
+        layer.on('mouseout', function () { layer.setStyle({ fillOpacity: 0 }); });
+        layer.on('click', function (ev) {
+          if (ev.originalEvent) ev.originalEvent.stopPropagation();
+          selectGu(f.properties.SIG_KOR_NM, layer, map);
+        });
+      },
+    }).addTo(map);
     gu.features.forEach(function (f) {
       var c = L.geoJSON(f).getBounds().getCenter();
       L.marker(c, { interactive: false, icon: L.divIcon({ className: 'gu-lbl', html: f.properties.SIG_KOR_NM, iconSize: null }) }).addTo(map);
@@ -570,7 +588,8 @@
     ensureSphereDefs(defsHost, stages, color);
     applyPoints(d.rows);
 
-    map.fitBounds(L.geoJSON(gu).getBounds(), { padding: [10, 10] });
+    state.fullBounds = guLayer.getBounds();
+    map.fitBounds(state.fullBounds, { padding: [10, 10] });
 
     var lg = el('legend');
     var size = document.createElement('span');
