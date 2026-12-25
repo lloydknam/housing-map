@@ -2,7 +2,7 @@ name: Update housing data
 
 on:
   schedule:
-    - cron: "30 0 * * *"   # 매일 09:30 KST — 국토부 발표는 월말이라 하루 한 번이면 충분
+    - cron: "30 0 1-7,25-31 * *"   # 매달 25일~다음 달 7일 09:30 KST — 국토부 발표는 월말
   push:
     paths:
       - config/sources.json
@@ -28,7 +28,15 @@ jobs:
         if: always()
         run: |
           git add data/housing.json data/_fetch_log.json 2>/dev/null || true
-          if ! git diff --cached --quiet; then
+          # 수집 날짜·기록만 바뀐 날은 커밋하지 않는다(커밋마다 사이트가 다시 배포됨)
+          if python3 - <<'PY'
+          import json, subprocess, sys
+          old = json.loads(subprocess.check_output(["git", "show", "HEAD:data/housing.json"]))
+          new = json.load(open("data/housing.json", encoding="utf-8"))
+          for d in (old, new): d.pop("updated", None)
+          sys.exit(old == new)
+          PY
+          then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -m "data: update housing stats"
